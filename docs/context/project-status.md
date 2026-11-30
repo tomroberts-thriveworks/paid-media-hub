@@ -83,7 +83,15 @@ TT/NP Spending Recos tabs are meant to track what's on/off by state. Checked aga
 - `PYTHONPATH=src python -m paidmedia.negatives` (dry run; `--apply`, `--no-validate`, `--editor-csv`). Config in `src/paidmedia/negatives/themes.py`: theme word lists (with plurals/spellings, since negatives don't use close variants) and a per-campaign priority order. Rules: phrase negatives for higher-priority themes' words (cities and carriers negate each other); PH groups get their EM twin's keywords as exact negatives; recent search terms that leaked into the wrong theme become exact negatives; never blocks a group's own keywords.
 - Managed groups: Geo_Michigan "EM | / PH |" test groups (32) and all enabled groups in Psych_GEO_California (27). Michigan priority: city > insurance > christian > identity > ADHD > trauma > anxiety/depression > child/teen > family > couples > psychologist > therapist > counseling. California: city > carriers > child > teen > psychiatry.
 - **2026-11-27 applied (Tom asked):** 1,000 of 1,449 Michigan negatives. Stopped by the developer token's daily operation limit ("Explorer access"; validate-only calls count too). Remaining 449 Michigan + 573 California: re-run after the daily reset (midnight Pacific) with `--apply --no-validate`, or import `data/negatives/editor_import_<date>.csv` in Google Ads Editor (no API quota).
+- **2026-11-30:** remaining 451 Michigan + 575 California negatives applied (`--apply --no-validate`); re-run finds 0 to add. All 2,024 in place.
 - Account-wide rollout will need Basic access for the developer token (Explorer allows only a few thousand operations a day) or Editor imports.
+
+## Week of Nov 23 review (2026-11-30; Thanksgiving week, Nov 26-27 low)
+- Brand (GGL_BRD_GSE_National): AI Max turned off in the UI Nov 23 08:58; Nov 25 bidding moved to Manual CPC, campaign/ad-group negatives removed, keyword bids edited (UI). Impressions ~15k/day -> ~300/day; Bookings* ~9/day -> <1/day. Nov 9-22: brand-keyword matches 27.9 Bookings* ($124 CPB), AI Max matches 27.6 ($186) - half of brand's bookings were non-brand searches via AI Max.
+- Account: Nov 16-22 $156k / 690 Bookings* ($226); Nov 23-29 $100k / 395 ($254). Mon-Tue vs prior Mon-Tue: -50 Bookings*, ~16 from brand.
+- CA psych: Nov 23-27 $2,037, 131 clicks, 0 Bookings* (15 calls); CPC cap $10 on the portfolio is NOT being honored (clicks up to $51; "psychiatric help" [phrase] $257 on 5 clicks Nov 27). Event 1/4 are offline uploads (UPLOAD_CLICKS), so recent days undercount.
+- Region: 8 new states Nov 23-27 = 383 clicks, $2.6k, 9 Bookings* ($290); FL 3, NC 3.5, IN 1.5, LA 1, OK/ID/NM/DE 0 yet.
+- Michigan Nov 25-29: new EM groups 20 impr, new PH groups 264 impr / 15 clicks; old groups 1,374 impr / 82 clicks. Duplicate keywords in the old groups keep winning the auctions.
 
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.
