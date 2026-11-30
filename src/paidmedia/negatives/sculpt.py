@@ -3,7 +3,7 @@
 Three rules, all at ad-group level, only for the groups a campaign config manages:
 1. Funneling: phrase negatives for the words of higher-priority themes in the same
    campaign (plus same-tier themes for mutual tiers such as cities and carriers).
-2. Exact/phrase twins: a "PH | X" group gets the keywords of "EM | X" as exact
+2. Exact twins: a "PH | X" or "BR | X" group gets the keywords of "EM | X" as exact
    negatives, so exact searches land in the exact group.
 3. Search terms: a recent search term that belongs to another managed theme and is
    not already blocked by rule 1 becomes an exact negative in the group it leaked into.
@@ -95,7 +95,7 @@ def plan(groups, tiers, search_terms=()):
                 for w in terms_of(other):
                     add(g, w, "PHRASE", f"funnel to {other}")
     for g in groups:                                    # rule 2
-        if g.name.startswith("PH | "):
+        if g.name[:5] in ("PH | ", "BR | "):
             twin = by_name.get("EM | " + g.name[5:])
             for k, m in (twin.keywords if twin else []):
                 if m == "EXACT":

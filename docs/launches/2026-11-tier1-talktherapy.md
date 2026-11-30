@@ -59,3 +59,19 @@ Gaps:
 - No campaign images/logo (ExactMatch_Tier 1 has 16 images + logo; account has logo, 20 sitelinks, 13 callouts, 2 snippets).
 - Phrase/Broad bid on account-level goals (calls/directions, like ExactMatch_Tier 1); Virtual on CG: Event 1 & Event 4. Decide before launch.
 - Location group name says "Update EVERY Launch": check it includes all current offices.
+
+## Build (2026-11-30, via API, campaigns PAUSED)
+Structure = "tight" themed groups: EM | (exact, top keywords) + PH | (phrase) or BR | (broad) twins.
+- Phrase (24470038974): 45 city pairs "EM/PH | Loc: City, ST" (PH = all 416 drafted phrase kws, EM = top 3 by 90d clicks), 17 theme pairs "EM/PH | <theme>" (same themes as Broad, phrase), 6 "PH | Ins - <carrier>" groups PAUSED (108 kws) until the coverage list. 130 RSAs: one city template per city (Therapists in / Counseling in {City}, Providers Across {ST}, city page URL; Augusta -> /find-counselor/, no city page) and theme ads copied from ExactMatch_Tier 1.
+- Broad (24470038980): 17 theme pairs "EM/BR | <theme>" (88 broad kws, 34 exact). 45 campaign-level phrase city negatives (from the draft's "Broad city negatives" tab). No geo or insurance groups.
+- Virtual (24470038992): exact only for now (Tom 2026-11-30: test exact, branch into phrase later; overlap with Broad is OK). 17 theme groups (top 3 keywords each) + "EM | Virtual & Online" (24 online/virtual/telehealth kws, /online-counseling/). Same 9 states, 138 office cities excluded as locations. Ad copy = theme ads minus in-person/near-you lines.
+- Conversion goal: all 3 on "CG: Event 1 & Event 4" (Phrase/Broad changed from account-level goals).
+- Negative funneling: configured in src/paidmedia/negatives/themes.py (T1_TIERS: city > insurance > virtual > christian > lgbtq > anger > addiction > grief > emdr > cbt > trauma > anx/dep > child > teen > family > couples > psychologist > mental health > therapist > counseling). 8,113 ad-group negatives (Phrase 6,869, Broad 1,244) exceed the API's daily Explorer limit -> Google Ads Editor import file data/negatives/editor_import_2026-11-30.csv.
+
+## Before enabling (2026-12-01)
+- [ ] Import the negatives file in Google Ads Editor and post
+- [ ] Ads and keywords approved (were under review at build)
+- [ ] Images + logo from ExactMatch_Tier 1 (API, 51 ops, after the daily limit resets)
+- [ ] CallRail confirmations (forward-to, TBDXYZ reset, QA swap, workflow branch) and NICE -> main IVR
+- [ ] Decide overlap with ExactMatch_Tier 1 / Geo / BroadMatch campaigns
+- [ ] Budgets (placeholders: Phrase $150, Broad $1,500, Virtual $300)

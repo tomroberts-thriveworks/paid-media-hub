@@ -33,6 +33,16 @@ VOCAB = {
     "psychiatry": ["psychiatrist", "psychiatrists", "psychiatry", "psychiatric"],
     "child": ["child", "children", "childrens", "children's", "kid", "kids", "pediatric"],
     "teen": ["teen", "teens", "teenage", "teenager", "teenagers", "adolescent", "adolescents", "youth"],
+    # Tier 1 talk therapy (Phrase / Broad)
+    "mental_health": ["mental health", "behavioral health"],
+    "cbt": ["cbt", "cognitive", "dbt", "dialectical"],
+    "emdr": ["emdr"],
+    "trauma_t1": ["trauma", "traumatic", "ptsd"],
+    "grief": ["grief", "grieving", "bereavement"],
+    "addiction": ["addiction", "addictions", "substance", "alcohol", "drug", "drugs"],
+    "anger": ["anger"],
+    "lgbtq": ["lgbtq", "lgbt", "lgbtq+", "gay", "queer", "transgender"],
+    "virtual": ["online", "virtual", "telehealth", "teletherapy"],
     "aetna": ["aetna"], "cigna": ["cigna"], "anthem": ["anthem"], "humana": ["humana"],
     "medicare": ["medicare"], "tricare": ["tricare"],
     "uhc": ["united healthcare", "unitedhealthcare", "uhc", "optum"],
@@ -77,6 +87,35 @@ def california_psych_theme(ag_name: str):
             "Service - Teen/Psychiatry": "teen"}.get(ag_name)
 
 
+T1_THEMES = {
+    "Svc - Therapist": "therapist", "Svc - Counseling": "counseling", "Svc - Psychologist": "psychologist",
+    "Svc - Mental Health": "mental_health", "Svc - Marriage & Couples": "couples", "Svc - Child": "child",
+    "Svc - Teen": "teen", "Svc - Family": "family", "Apprch - CBT & DBT": "cbt", "Apprch - EMDR": "emdr",
+    "Apprch - Christian": "christian", "Spec - Grief": "grief", "Spec - Addiction": "addiction",
+    "Spec - Anxiety, Depression & OCD": "anx_dep", "Spec - Trauma": "trauma_t1",
+    "Spec - Anger Management": "anger", "Spec - LGBTQ": "lgbtq",
+}
+
+
+def tier1_tt_theme(ag_name: str):
+    if ag_name[:5] not in ("EM | ", "PH | ", "BR | "):
+        return None
+    rest = ag_name[5:]
+    city = _city_from(rest)
+    if city:
+        return f"city:{city.lower()}"
+    if rest.startswith("Ins - "):
+        return "insurance"
+    return T1_THEMES.get(rest)
+
+
+T1_TIERS = [("city", True), (["insurance"], False), (["virtual"], False), (["christian"], False),
+            (["lgbtq"], False), (["anger"], False), (["addiction"], False), (["grief"], False),
+            (["emdr"], False), (["cbt"], False), (["trauma_t1"], False), (["anx_dep"], False),
+            (["child"], False), (["teen"], False), (["family"], False), (["couples"], False),
+            (["psychologist"], False), (["mental_health"], False), (["therapist"], False),
+            (["counseling"], False)]
+
 CAMPAIGNS = {
     "GGL_NBD_GSE_Geo_Michigan": {
         "theme_of": michigan_theme,
@@ -85,6 +124,8 @@ CAMPAIGNS = {
                   (["family"], False), (["couples"], False), (["psychologist"], False),
                   (["therapist"], False), (["counseling"], False)],
     },
+    "GGL_NBD_GSE_Tier 1_TalkTherapy_Phrase": {"theme_of": tier1_tt_theme, "tiers": T1_TIERS},
+    "GGL_NBD_GSE_Tier 1_TalkTherapy_Broad": {"theme_of": tier1_tt_theme, "tiers": T1_TIERS},
     "GGL_NBD_GSE_Psych_GEO_California": {
         "theme_of": california_psych_theme,
         "tiers": [("city", True), (["aetna", "anthem", "bcbs", "cigna", "humana", "medicare", "tricare", "uhc"], True),
