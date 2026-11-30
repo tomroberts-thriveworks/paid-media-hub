@@ -28,7 +28,7 @@ Confirmed 2026-11-20: "1" = pool number (CallRail pool and workflow branch forwa
 - [ ] City-name negatives on Broad
 - [ ] RSAs per ad group (Virtual: virtual-only copy + online counseling LP)
 - [ ] Campaign assets: image + logo (ExactMatch_Tier 1 has 16 images + logo), sitelinks/callouts come from account level
-- [ ] Call asset per campaign = the CallRail "- EXT" number above (same settings as ExactMatch_Tier 1: US, call conversion action 6794623911, resource-level reporting)
+- [x] (2026-11-30) Call asset per campaign = the CallRail "- EXT" number above (same settings as ExactMatch_Tier 1: US, call conversion action 6794623911, resource-level reporting); verified ENABLED on all 3
 - [ ] Final budgets / tCPA; observation audiences (ExactMatch_Tier 1 has 18) if wanted
 
 ## SOP checklist (per campaign x3)
@@ -45,3 +45,17 @@ Confirmed 2026-11-20: "1" = pool number (CallRail pool and workflow branch forwa
 - [x] (2026-11-30) Step 6: Paid Search Mapping tab (marketing_channel_mapping): rows 47-49 under ExactMatch_Tier 1; F = NICE 1 (pool), J = NICE 2 (EXT), names in G/K, State = National
 - [ ] Step 7: CallRail Workflow branch: Landing contains utm_campaign ID > Dial NICE pool number (not EXT)
 - [ ] Enable campaigns; pause ExactMatch_Tier 1 ~2 weeks later
+
+## SOP audit (2026-11-30)
+Verified:
+- Campaigns paused; names/IDs as above; Search only; Presence; 9 states; schedule; 12 shared negative lists; AI Max off; no campaign-level tracking template (account template sends utm_campaign={campaignid} + gclid).
+- Marketing Channel tab: all 6 rows present (now rows 2711-2716; rows were inserted above since Nov 20), D = Paid Search, E = 1.
+- Paid Search Mapping: rows 47-49; each of the 6 NICE numbers appears only once in F-M.
+- Call assets: 3 CallRail EXT numbers attached and enabled.
+- Phrase/Broad: "All Locations Practices (Update EVERY Launch)" location group attached. Virtual: account Business Profile locations excluded.
+Not verifiable from here (Tom to confirm): CallRail post-ticket steps (forward-to NICE, TBDXYZ reset, QA swap with ?utm_campaign=<ID>), CallRail workflow branch (Step 7), NICE numbers ringing to main IVR 10597447 MainEntry_PROD (NICE Numbers log last updated Oct 21, before these numbers).
+Gaps:
+- No ad groups, keywords or ads yet.
+- No campaign images/logo (ExactMatch_Tier 1 has 16 images + logo; account has logo, 20 sitelinks, 13 callouts, 2 snippets).
+- Phrase/Broad bid on account-level goals (calls/directions, like ExactMatch_Tier 1); Virtual on CG: Event 1 & Event 4. Decide before launch.
+- Location group name says "Update EVERY Launch": check it includes all current offices.
