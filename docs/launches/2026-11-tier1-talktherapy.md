@@ -28,7 +28,7 @@ Confirmed 2026-11-20: "1" = pool number (CallRail pool and workflow branch forwa
 - [ ] City-name negatives on Broad
 - [ ] RSAs per ad group (Virtual: virtual-only copy + online counseling LP)
 - [ ] Campaign assets: image + logo (ExactMatch_Tier 1 has 16 images + logo), sitelinks/callouts come from account level
-- [ ] Call asset per campaign = the CallRail "- EXT" number
+- [ ] Call asset per campaign = the CallRail "- EXT" number above (same settings as ExactMatch_Tier 1: US, call conversion action 6794623911, resource-level reporting)
 - [ ] Final budgets / tCPA; observation audiences (ExactMatch_Tier 1 has 18) if wanted
 
 ## SOP checklist (per campaign x3)
@@ -37,7 +37,10 @@ Confirmed 2026-11-20: "1" = pool number (CallRail pool and workflow branch forwa
 - [x] (2026-11-20) Step 3: CallRail pool, 804 for all 3, names GGL_NBD_GSE_Tier 1_TalkTherapy_<Phrase|Broad|Virtual> (On my website > Google Ad Pool > Landing page param above), 804 area code, forward to NICE pool number (or 855-204-2767 until ready), recording ON, delete auto-text, opt out of message routing, then turn texting OFF
 - [x] (2026-11-20) CallRail support ticket: New Swap Target Bulk Request listing all 3 pools (one ticket). Waiting on CallRail.
 - [?] (Tom: "CallRail finalized" 2026-11-30; confirm each item) After CallRail closes ticket: set forward-to NICE number; "TBDXYZ" landing-param reset trick; QA in a fresh browser with ?utm_campaign=<ID>
-- [ ] CallRail call asset: Somewhere else > Google Ads Assets, name + " - EXT"
+- [x] (2026-11-30) CallRail call asset numbers (Somewhere else > Google Ads Assets, 804):
+  - GGL_NBD_GSE_Tier 1_TalkTherapy_Phrase - EXT: 804-373-2461 -> 855-973-7422
+  - GGL_NBD_GSE_Tier 1_TalkTherapy_Broad - EXT: 804-373-4902 -> 855-973-7596
+  - GGL_NBD_GSE_Tier 1_TalkTherapy_Virtual - EXT: 804-696-5489 -> 855-973-7711
 - [x] Online Channel Mapping tab: not needed. No Google campaign has its own row; paid search maps through the generic "Paid Search (Nonbrand) (Search)" row (checked 2026-11-30)
 - [x] (2026-11-30) Step 6: Paid Search Mapping tab (marketing_channel_mapping): rows 47-49 under ExactMatch_Tier 1; F = NICE 1 (pool), J = NICE 2 (EXT), names in G/K, State = National
 - [ ] Step 7: CallRail Workflow branch: Landing contains utm_campaign ID > Dial NICE pool number (not EXT)
