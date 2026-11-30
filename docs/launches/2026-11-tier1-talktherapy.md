@@ -68,6 +68,12 @@ Structure = "tight" themed groups: EM | (exact, top keywords) + PH | (phrase) or
 - Conversion goal: all 3 on "CG: Event 1 & Event 4" (Phrase/Broad changed from account-level goals).
 - Negative funneling: configured in src/paidmedia/negatives/themes.py (T1_TIERS: city > insurance > virtual > christian > lgbtq > anger > addiction > grief > emdr > cbt > trauma > anx/dep > child > teen > family > couples > psychologist > mental health > therapist > counseling). 8,113 ad-group negatives (Phrase 6,869, Broad 1,244) exceed the API's daily Explorer limit -> Google Ads Editor import file data/negatives/editor_import_2026-11-30.csv.
 
+## Changes after build (2026-11-30)
+- Removed the 45 "EM | Loc" exact city groups (Tom: ad-group CPA targets would spread too thin); each city is one "PH | Loc" group.
+- Enabled the 5 carriers Tom cleared for all states: Aetna, Cigna, Humana, UnitedHealthcare & Optum, Blue Cross Blue Shield. "PH | Ins - BCBS regional plans" stays PAUSED (state-specific plans).
+- Negatives file regenerated: 6,979 rows (Phrase 5,591 + Broad 1,244 funneling/twins + 144 insurance negatives from the draft's "Insurance negatives" tab on the 6 Ins groups).
+- Location assets: account-level Business Profile locations (1,842 synced) apply to every campaign unless a campaign attaches a location group. Phrase and Broad use "All Locations Practices (Update EVERY Launch)" (325), same as ExactMatch_Tier 1; Virtual excludes them. Other groups exist: Tier 1 locations (81), Tier 1 & 2 (235), Tier 2 (171), Do Not Spend (66).
+
 ## Before enabling (2026-12-01)
 - [ ] Import the negatives file in Google Ads Editor and post
 - [ ] Ads and keywords approved (were under review at build)
