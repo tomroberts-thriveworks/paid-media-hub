@@ -75,9 +75,9 @@ Structure = "tight" themed groups: EM | (exact, top keywords) + PH | (phrase) or
 - Location assets: account-level Business Profile locations (1,842 synced) apply to every campaign unless a campaign attaches a location group. Phrase and Broad use "All Locations Practices (Update EVERY Launch)" (325), same as ExactMatch_Tier 1; Virtual excludes them. Other groups exist: Tier 1 locations (81), Tier 1 & 2 (235), Tier 2 (171), Do Not Spend (66).
 
 ## Before enabling (2026-12-01)
-- [ ] Import the negatives file in Google Ads Editor and post
-- [ ] Ads and keywords approved (were under review at build)
-- [ ] Images + logo from ExactMatch_Tier 1 (API, 51 ops, after the daily limit resets)
+- [x] (2026-12-01) Negatives imported via Editor by Tom; verified Phrase 5,735 / Broad 1,244 ad-group negatives, script dry run = 0 missing
+- [x] (2026-12-01) All keywords approved; ads approved except Addiction ads = approved (limited), ADDICTION_SERVICES, same as ExactMatch_Tier 1
+- [x] (2026-12-01) 16 images + logo linked from ExactMatch_Tier 1 on all 3
 - [ ] CallRail confirmations (forward-to, TBDXYZ reset, QA swap, workflow branch) and NICE -> main IVR
 - [ ] Decide overlap with ExactMatch_Tier 1 / Geo / BroadMatch campaigns
 - [ ] Budgets (placeholders: Phrase $150, Broad $1,500, Virtual $300)
