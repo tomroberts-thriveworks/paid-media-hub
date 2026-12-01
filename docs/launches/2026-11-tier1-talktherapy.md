@@ -84,6 +84,6 @@ Structure = "tight" themed groups: EM | (exact, top keywords) + PH | (phrase) or
 
 ## Launch (2026-12-01, via API, Tom approved)
 - Budgets set to $400/day each; all 3 campaigns ENABLED, serving status SERVING / ELIGIBLE (only reason: Addiction ads limited by policy).
-- Not confirmed before launch: CallRail post-ticket QA/workflow branches and NICE -> main IVR (Tom chose to launch).
+- CallRail tested by Tom 2026-12-01: OK. NICE -> main IVR confirmation from Carlos still open.
 - ExactMatch_Tier 1: paused all 31 enabled "EM | Loc:" ad groups (Nov spend $4,046). 24 have a matching Phrase city group; 7 do not: Bethlehem PA ($61), Fort Lauderdale FL ($69), Cypress TX ($24), Toms River NJ ($70), Not a TW City ($30) - partly covered by Phrase/Broad/Virtual theme groups; Grand Rapids MI ($122) and Joliet IL ($112) are outside the 9 states (Grand Rapids has PH | Loc in Geo_Michigan). 21 ExactMatch_Tier 1 ad groups (service/specialty/payer) still enabled.
 - Watch: Phrase city groups pick up the city traffic; ExactMatch_Tier 1 service groups vs Phrase/Broad theme groups (same keywords) - decide in ~1 week.
