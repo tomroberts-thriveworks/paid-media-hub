@@ -94,6 +94,14 @@ TT/NP Spending Recos tabs are meant to track what's on/off by state. Checked aga
 - Region: 8 new states Nov 23-27 = 383 clicks, $2.6k, 9 Bookings* ($290); FL 3, NC 3.5, IN 1.5, LA 1, OK/ID/NM/DE 0 yet.
 - Michigan Nov 25-29: new EM groups 20 impr, new PH groups 264 impr / 15 clicks; old groups 1,374 impr / 82 clicks. Duplicate keywords in the old groups keep winning the auctions.
 
+## ExactMatch_Tier 1 restructure (2026-12-02, via API, Tom asked)
+- Goal: tight exact layer, 5-10 keywords per ad group; high-volume terms in their own groups; low-volume exact keywords paused so Phrase picks them up.
+- Before: 21 enabled groups / 646 exact keywords (Therapy Grouped 235, Child/Teen Grouped 121, Marriage/Couples Grouped 86). After: 36 enabled groups / 214 exact keywords, max 10 per group, every group has an ad.
+- Single-term groups (kept Tom's existing: Therapist Near Me [+ therapists near me], Couples Therapy, Marriage Counseling Near Me, Therapy) plus new: Relationship Counseling, Couples Counseling, Child Therapist, Child Psychologist, Psychologist Near Me, Counseling Near Me, EMDR Therapy, Christian Counseling (each ~300+ clicks/90d).
+- Themed groups (top keywords by Bookings* then clicks; keep if 1+ booking, 15+ clicks, or a new gap keyword): CBT, Christian, DBT, EFT, EMDR, Humana, Tricare, Child, Teen, Counseling, Couples, Marriage, Divorce, Family, Find a Therapist, Mental Health, Psychologist, ADHD, Addiction, Anxiety & Depression (renamed from Special - Depression), Grief/Loss, plus reopened Trauma, Anger, LGBTQ. Added 32 gap keywords (13 top search terms not covered, e.g. "black therapist near me", "psychotherapist", and anxiety/trauma/anger/LGBTQ theme keywords).
+- Paused: 639 keyword instances (low volume; none had 3+ Bookings* in 90d) and 4 emptied groups (Therapy Grouped, Child/Teen Grouped, Marriage/Couples Grouped, Payers - UHC [3 kws, 0 bookings; Phrase has a UHC group]).
+- Phrase campaign: all 214 ExactMatch_Tier 1 exact keywords added as campaign-level exact negatives; Phrase's 17 "EM |" theme groups paused (would be blocked; ExactMatch_Tier 1 is now the exact layer). Broad not changed.
+
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.
 - CPB is flat across distance: $245-$273 in every band (Event 1-only CPB also flat, $760-$1,200, no trend). Same pattern for PMax and Search separately.
