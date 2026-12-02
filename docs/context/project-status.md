@@ -140,6 +140,11 @@ TT/NP Spending Recos tabs are meant to track what's on/off by state. Checked aga
 - Dropped "behavioral health clinic" keywords: Google flagged them under Recreational Drugs policy (not exempted).
 - Ads in review at creation.
 
+## Tier 1 TT search-term check #2 negatives (2026-12-02 ~4pm ET, via API, Tom approved)
+- 30 phrase campaign negatives x Phrase/Broad/Virtual (90): how to deal/treat/help/cure/get rid/stop/overcome/relax/heal/cope/control/get out, examples, worksheet, resources, what does, stand for; desta, blackbird health, true counseling, highland rivers, new directions, pillars, merakey, phoenix mental health, jefferson mental health, blue ridge behavioral; inpatient, residential, urgent care. Plain "how to" deliberately not blocked ("how to find a therapist near me").
+- Why: Virtual exact keywords were close-variant matching "how to" depression/anger searches ([get help for depression], [anger management]); Broad had 149 open informational terms and several other-practice names.
+- Open: Phrase Loc groups are getting person-name and street-address searches (may be Thriveworks clinicians/offices) - Tom to check before any blocking. Virtual spend is concentrated in EMDR/DBT exact on Max clicks ($1,746 on Dec 2, 1 Bookings* since launch) - watch.
+
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.
 - CPB is flat across distance: $245-$273 in every band (Event 1-only CPB also flat, $760-$1,200, no trend). Same pattern for PMax and Search separately.
