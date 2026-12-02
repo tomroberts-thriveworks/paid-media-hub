@@ -122,6 +122,12 @@ TT/NP Spending Recos tabs are meant to track what's on/off by state. Checked aga
 - Done: Tom posted the original 60-row Editor file (incl. the 9 drug names + "side effects" at campaign level on Phrase/Broad/Virtual). 70 terms added to the Psychiatry Terms list via API (Tom asked); list now 77 phrase terms, covering all 22 talk-only campaigns.
 - Virtual stays on Max clicks for now (Tom).
 
+## Tier 1 TalkTherapy tighten-up (2026-12-02, Tom asked)
+- Insurance qualifier rule (Tom): every insurance keyword must say therapy/counseling/psychologist/psychiatrist. Paused 26 Phrase "PH | Ins -" keywords without one ("take humana", "accept aetna", "covered by cigna"...), which were matching provider-directory searches. Enabled left: Aetna 8, Cigna 8, UHC/Optum 21, BCBS 16, Humana 7. EM T1 Payers groups already qualified.
+- EMDR 12-mo history (Dec 2025-Nov 2026, non-brand search terms containing "emdr"): 10.8k clicks, $41.9k, 285 Bookings*, CPB $147 vs non-brand $235. Service-intent terms CPB $144; bare "emdr" $200; informational ("what is emdr") $299 on small volume. April 2026 spike (CPB $53); excluding April, ~$178.
+- Behavioral health 12-mo: 11.3k clicks, $47.9k, 139 Bookings*, CPB $345 (worse than non-brand); heavy on other facilities' names (sentara, burrell, monarch, oceans...) and urgent care/facility searches.
+- Therapy vs counseling vs psychologist separation (Tom): most Tier 1 groups mix the words (all 45 PH | Loc groups have T+C+P keywords), so it needs group splits, not just negatives. Plan pending Tom's decisions.
+
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.
 - CPB is flat across distance: $245-$273 in every band (Event 1-only CPB also flat, $760-$1,200, no trend). Same pattern for PMax and Search separately.
