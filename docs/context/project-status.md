@@ -114,6 +114,13 @@ TT/NP Spending Recos tabs are meant to track what's on/off by state. Checked aga
 - 2026-12-02 11:57 ET: Broad moved back to Max conversions, tCPA $250, from the separate "Performance Analysis" session at Tom's request (Max clicks pulled informational/off-target terms, impressions 6.5k -> 18.2k). Phrase and Virtual stay on Max clicks at $8. Don't switch Broad back without Tom.
 - Budgets read after the switch: Phrase $1,000, Broad $3,000, Virtual $2,000 (Tom raised Broad and Virtual in the web UI on Dec 2; intentional).
 
+## Talk-only psychiatry exclusions + Tier 1 TT search-term negatives (2026-12-02, PENDING - Tom to post)
+- Finding: all 12 general negative lists are already on the Tier 1 TalkTherapy campaigns. The gap is that no list blocks common psych drug names: "We Don't Prescribe" only has non-prescribed drugs (xanax, ketamine, suboxone...), "Psychiatry Terms | Exclude Talk-Only" (shared set 11726907623, on 22 talk-only campaigns; not on brand or the 3 PsychMedication campaigns) only had 7 terms.
+- Decision (Tom): therapy campaigns must not match any psychiatry/medication terms; those go to psychiatry landing pages.
+- Prepared (API write blocked by session permission check; Tom to post): 70 phrase terms for the Psychiatry Terms list (antidepressants, anxiolytics, ADHD stimulants, mood stabilizers/antipsychotics, ssri/snri, meds/prescription/dosage/mg/side effects, pmhnp, psych np, medication management). File: data/negatives/psychiatry_list_additions_2026-12-02.txt (local, gitignored).
+- Prepared campaign negatives (30): Phrase/Broad/Virtual phrase "what is", "provider directory", "list of doctors", geode health, salience health, new directions mental health, homeward bound, emergence health network, mosaic pediatric therapy; Broad "symptoms"; Phrase exact [aetna], [cvs com aetna]. File: data/negatives/editor_import_2026-12-02_t1tt.csv.
+- Virtual stays on Max clicks for now (Tom).
+
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.
 - CPB is flat across distance: $245-$273 in every band (Event 1-only CPB also flat, $760-$1,200, no trend). Same pattern for PMax and Search separately.
