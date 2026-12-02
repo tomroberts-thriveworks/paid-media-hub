@@ -133,6 +133,13 @@ TT/NP Spending Recos tabs are meant to track what's on/off by state. Checked aga
 - Superseded list: Mental Health groups, EM T1 Service - Counseling and Service - Psychologist (contain mixed keywords), psychotherapy placement, Virtual & Online.
 - Earlier note: most Tier 1 groups mix the words (all 45 PH | Loc groups have T+C+P keywords), so it needs group splits, not just negatives. Plan pending Tom's decisions.
 
+## Tier 1 TT: Psychotherapy + Behavioral Health groups (2026-12-02, via API, Tom asked)
+- New enabled groups (ad copied from the Therapist group with psychotherapy / behavioral health wording, URL find-help/individual-therapy/): PH | Svc - Psychotherapy (6 phrase), BR | Svc - Psychotherapy (3 broad), Virtual EM | Svc - Psychotherapy (4 exact), EM T1 EM | Service - Psychotherapy (5 exact); PH | Svc - Behavioral Health (6 phrase), BR | Svc - Behavioral Health (4 broad), EM T1 EM | Service - Behavioral Health (5 exact).
+- Moved (paused at old location): psychotherapy keywords out of the Psychologist groups (PH/BR/Virtual/EM T1); behavioral health keywords out of the Mental Health groups (PH/BR/EM T1).
+- Negatives: psychotherapy/psychotherapist(s) on the 16 general Therapist/Counseling/Psychologist groups; PH/BR Psychotherapy groups exclude therapy/therapist/counseling/psychologist words + practice names (deep eddy, gulf coast/suffolk/quad city psychotherapy); BH groups exclude facility names (sentara, burrell, highland rivers, monarch, holcomb, oceans, carelon, comprehensive behavioral) + urgent care/inpatient/residential/hospital/facility/crisis/detox/rehab/jobs/careers/psychiatric/psychiatrist; "behavioral health" phrase negative on all 84 other enabled Phrase/Broad groups; 12 new EM T1 exact keywords added as exact negatives on Phrase and Broad.
+- Dropped "behavioral health clinic" keywords: Google flagged them under Recreational Drugs policy (not exempted).
+- Ads in review at creation.
+
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.
 - CPB is flat across distance: $245-$273 in every band (Event 1-only CPB also flat, $760-$1,200, no trend). Same pattern for PMax and Search separately.
