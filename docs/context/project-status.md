@@ -111,6 +111,7 @@ TT/NP Spending Recos tabs are meant to track what's on/off by state. Checked aga
 ## Tier 1 TalkTherapy -> Maximize clicks test (2026-12-02, via API, Tom approved)
 - Phrase, Broad, Virtual switched from Max conversions (tCPA $250) to Maximize clicks with campaign CPC caps: Phrase $8, Broad $6 (kept below Phrase so Phrase/exact win overlap), Virtual $8.
 - Why: tCPA with no booking history was bidding $20-37 CPCs on Phrase/Broad (Dec 2 avg $11.84 / $10.52 vs EM T1 $5.14). The portfolio Max conv cap leaked in CA, so we're testing Max clicks. Revisit target CPA at ~30 Bookings* per campaign.
+- 2026-12-02 11:57 ET: Broad moved back to Max conversions, tCPA $250, from the separate "Performance Analysis" session at Tom's request (Max clicks pulled informational/off-target terms, impressions 6.5k -> 18.2k). Phrase and Virtual stay on Max clicks at $8. Don't switch Broad back without Tom.
 - Budgets read after the switch: Phrase $1,000, Broad $3,000, Virtual $2,000 (Tom raised Broad and Virtual in the web UI on Dec 2; intentional).
 
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
