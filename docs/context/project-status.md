@@ -108,6 +108,11 @@ TT/NP Spending Recos tabs are meant to track what's on/off by state. Checked aga
 - Skipped "inexpensive"/"cheap" (Tom's call).
 - Noted: all three Tier 1 TalkTherapy budgets raised $400 -> $1,000 and ExactMatch_Tier 1 $4,800 -> $6,000 in the web UI on 2026-12-01 ~14:15.
 
+## Tier 1 TalkTherapy -> Maximize clicks test (2026-12-02, via API, Tom approved)
+- Phrase, Broad, Virtual switched from Max conversions (tCPA $250) to Maximize clicks with campaign CPC caps: Phrase $8, Broad $6 (kept below Phrase so Phrase/exact win overlap), Virtual $8.
+- Why: tCPA with no booking history was bidding $20-37 CPCs on Phrase/Broad (Dec 2 avg $11.84 / $10.52 vs EM T1 $5.14). The portfolio Max conv cap leaked in CA, so we're testing Max clicks. Revisit target CPA at ~30 Bookings* per campaign.
+- Budgets read after the switch: Phrase $1,000, Broad $3,000, Virtual $2,000 (Broad/Virtual were $1,000 earlier Dec 2; not changed by API). Confirm with Tom.
+
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.
 - CPB is flat across distance: $245-$273 in every band (Event 1-only CPB also flat, $760-$1,200, no trend). Same pattern for PMax and Search separately.
