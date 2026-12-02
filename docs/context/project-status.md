@@ -102,6 +102,12 @@ TT/NP Spending Recos tabs are meant to track what's on/off by state. Checked aga
 - Paused: 639 keyword instances (low volume; none had 3+ Bookings* in 90d) and 4 emptied groups (Therapy Grouped, Child/Teen Grouped, Marriage/Couples Grouped, Payers - UHC [3 kws, 0 bookings; Phrase has a UHC group]).
 - Phrase campaign: all 214 ExactMatch_Tier 1 exact keywords added as campaign-level exact negatives; Phrase's 17 "EM |" theme groups paused (would be blocked; ExactMatch_Tier 1 is now the exact layer). Same for Broad (Tom asked): 214 exact negatives added, its 17 "EM |" groups paused; Broad = 17 "BR |" groups.
 
+## Tier 1 TalkTherapy search-term negatives (2026-12-02, via API, Tom approved)
+- Campaign-level negatives on Tier 1_TalkTherapy_Phrase, _Broad and _Virtual (24 total): phrase "open path collective", "associated behavioral", "next steps worldwide", "sunrise canyon", "clarvida", "bon secours", "certificate"; exact [greenville mental health greenville sc] (exact, not phrase, so generic "greenville mental health" searches still serve).
+- Ad-group negative phrase "tx" on PH | Loc: Midlothian, VA (Midlothian TX searches were matching).
+- Skipped "inexpensive"/"cheap" (Tom's call).
+- Noted: all three Tier 1 TalkTherapy budgets raised $400 -> $1,000 and ExactMatch_Tier 1 $4,800 -> $6,000 in the web UI on 2026-12-01 ~14:15.
+
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.
 - CPB is flat across distance: $245-$273 in every band (Event 1-only CPB also flat, $760-$1,200, no trend). Same pattern for PMax and Search separately.
