@@ -153,6 +153,13 @@ TT/NP Spending Recos tabs are meant to track what's on/off by state. Checked aga
 - Same day, Tom: don't let spend drop, bid more on top converters. Raised tiers: $7->$10, $6->$8, $4.50->$5.50, $3->$3.50 (80 keywords). Watch overlap with EM T1 (same exact keywords, overlapping non-office geos): higher Virtual bids can pull traffic from EM T1 rather than add new.
 - Review bids every 2-3 days on CPB.
 
+## Tier 1 TT Broad -> portfolio with CPC cap (2026-12-03 ~4:50pm ET, via API, Tom asked)
+- Broad hit its $3,000 budget by 4pm at $10.04 avg CPC (Dec 2: $4.40); single clicks $30-62; BR | Svc - Behavioral Health was the top spender ($779, 69 clk, $11.29 CPC).
+- New portfolio "TW Non-brand | Tier 1 TalkTherapy Broad | tCPA $250 | E1+E4 | $10 cap" (biddingStrategies/12374759252): Max conversions, target CPA $250, CPC ceiling $10. Broad attached. Verified goal unchanged: campaign-level custom goal 6454999336 (E1+E4), 0 biddable account goals.
+- Watch: the CA Max-conversions portfolio cap leaked before (clicks above cap); EM T1's $13-cap portfolio is holding (avg $6.90). Check Broad's max CPCs tomorrow.
+- BR | Svc - Behavioral Health left enabled (pause recommended, not decided).
+- **Conversion timing (Tom):** Bookings* are uploaded offline and show in the interface 24-48h late. Judge CPB only on days at least 2 days old.
+
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.
 - CPB is flat across distance: $245-$273 in every band (Event 1-only CPB also flat, $760-$1,200, no trend). Same pattern for PMax and Search separately.

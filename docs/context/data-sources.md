@@ -30,3 +30,6 @@ Tiers are supply tiers and differ by service line. The sheet also routes each st
 - **Psychiatry Tier 1:** FL, NC, TX, VA. **NP Tier 2:** CA, GA, MA, NJ, PA. **NP Tier 3:** DE, IL, MD, MI, SC. **NP Tier 4:** AZ, CO, CT, DC, ID, IN, LA, NM, OH, OK, TN.
 - Campaign names don't track tiers: GGL_NBD_GSE_ExactMatch_Tier 1 = TT Tier 1 minus SC, plus IL and MI (Tier 2). SC exact sits in ExactMatch_Tier 2. PMAX_TalkTherapy V2 = TT Tier 1 minus MA and PA, plus CT.
 - Broad talk therapy Search is PAUSED for NJ and IL per the sheet (NJ is covered by PMax V2; IL has no broad or PMax).
+
+## Conversion timing
+- Bookings* (Event 1 + Event 4) are offline conversion uploads and appear in Google Ads 24-48 hours after the click/booking (Tom, 2026-12-03). The last 2 days always look short on bookings; judge CPB only on days at least 2 days old.
