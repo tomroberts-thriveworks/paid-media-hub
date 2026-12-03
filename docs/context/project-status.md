@@ -145,6 +145,13 @@ TT/NP Spending Recos tabs are meant to track what's on/off by state. Checked aga
 - Why: Virtual exact keywords were close-variant matching "how to" depression/anger searches ([get help for depression], [anger management]); Broad had 149 open informational terms and several other-practice names.
 - Open: Phrase Loc groups are getting person-name and street-address searches (may be Thriveworks clinicians/offices) - Tom to check before any blocking. Virtual spend is concentrated in EMDR/DBT exact on Max clicks ($1,746 on Dec 2, 1 Bookings* since launch) - watch.
 
+## Tier 1 TT Virtual -> Manual CPC (2026-12-03, via API, Tom approved)
+- Virtual switched from Maximize clicks ($8 cap) to Manual CPC (no enhanced CPC). Why: Max clicks bought cheap EMDR/DBT exact clicks ($1,746 on Dec 2, 1 Bookings* since launch) and almost none of the top-converting general terms.
+- Tiered keyword bids (Tom: highest on top converters): $7 therapist near me, therapy near me, therapist, therapists near me, therapy, marriage counseling; $6 psychologist near me, couples therapy, counseling, counseling near me, family therapy (near me); $4.50 emdr therapy, dbt therapy, cbt, grief counseling, anger management, child/pediatric therapist, ocd therapist near me, mental health therapist near me, christian counseling, psychotherapy (near me), children psychologist, therapy for teens, teen counseling; $3 everything else (incl. emdr, psychotherapist, mental health doctors near me, online/telehealth terms). Ad group default bids $3.
+- 90-day account data: [therapist near me] is the top converter (5,006 clk, 166 Bookings*, CPB $150); [therapy near me] 50 Bookings*, CPB $183. Neither was in Virtual.
+- New group EM | Svc - Therapist Near Me (Tom asked for its own group): [therapist near me], [therapy near me], [therapists near me] at $7, copy of the Virtual Therapist ad (path Therapy/Near Me), counseling/psychologist/psychotherapy negatives. Old copies paused in EM | Svc - Therapist.
+- Review bids every 2-3 days on CPB.
+
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.
 - CPB is flat across distance: $245-$273 in every band (Event 1-only CPB also flat, $760-$1,200, no trend). Same pattern for PMax and Search separately.
