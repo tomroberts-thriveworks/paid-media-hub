@@ -156,6 +156,7 @@ TT/NP Spending Recos tabs are meant to track what's on/off by state. Checked aga
 ## Tier 1 TT Broad -> portfolio with CPC cap (2026-12-03 ~4:50pm ET, via API, Tom asked)
 - Broad hit its $3,000 budget by 4pm at $10.04 avg CPC (Dec 2: $4.40); single clicks $30-62; BR | Svc - Behavioral Health was the top spender ($779, 69 clk, $11.29 CPC).
 - New portfolio "TW Non-brand | Tier 1 TalkTherapy Broad | tCPA $250 | E1+E4 | $10 cap" (biddingStrategies/12374759252): Max conversions, target CPA $250, CPC ceiling $10. Broad attached. Verified goal unchanged: campaign-level custom goal 6454999336 (E1+E4), 0 biddable account goals.
+- Same evening, Tom: lowered cap $10 -> $6 to match other campaigns' averages (EM T1 ~$4.90-6.90, Broad Dec 2 $4.40); portfolio renamed "... | $6 cap".
 - Watch: the CA Max-conversions portfolio cap leaked before (clicks above cap); EM T1's $13-cap portfolio is holding (avg $6.90). Check Broad's max CPCs tomorrow.
 - BR | Svc - Behavioral Health left enabled (pause recommended, not decided).
 - **Conversion timing (Tom):** Bookings* are uploaded offline and show in the interface 24-48h late. Judge CPB only on days at least 2 days old.
