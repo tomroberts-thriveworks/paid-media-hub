@@ -172,6 +172,18 @@ TT/NP Spending Recos tabs are meant to track what's on/off by state. Checked aga
 - Watch: the old groups held the conversion history, so expect about a week of learning. PH Loc CPCs ($34 Troy, $18 Psychologist): consider a portfolio CPC cap after a week.
 - **Open: ExactMatch Tier 1 overlap.** EM T1 has the same exact keywords and serves Michigan ($3.5k/29d of MI user spend). It has been winning those auctions; the Michigan EM groups got about $11 since Nov 24. Proposed: exclude Michigan from EM T1 (awaiting Tom).
 
+## Pennsylvania state restructure: exact + phrase, no broad (2026-12-04, via API, Tom asked)
+- Campaign GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania (23634570361). Same rules as Michigan. EM keywords chosen by estimated PA volume (EM T1 exact impressions x PA share 7.4% / ~15% IS, cross-checked with the PA campaign's own exact-query impressions).
+- Built 38 new groups (12 EM + 26 PH), 241 keywords, one RSA each (copied from the existing PA ads by theme):
+  - General groups separated (therapist/therapy vs counseling vs psychologist), with phrase cross-negatives; a separate Mixed group holds two-word mixes (counseling psychologist, psychologist and therapist, ...).
+  - New Psychotherapy groups; Mental Health groups stay mixed; insurance keywords all carry a therapy word.
+  - 7 city groups for PA offices: Philadelphia, Pittsburgh, Allentown, Bethlehem, Bensalem, Media (uses "media pa"), Wyomissing & Reading.
+  - Exact negatives in each PH group for its EM twin. EM ad-group tCPA $290 (campaign $240).
+  - Left out: online-therapy terms (the Virtual campaign covers them), "anxiety and depression doctors" (psychiatry intent), the bare phrase "counselor".
+  - Not in EM (near-zero exact volume): find a couples therapist (PA's top converter, 31 bk/90d), mental health counseling services, mental therapist. They are phrase only.
+- Old groups (121 broad + 22 phrase): Others - Mental Health, Service - Child/Kid/Pediatric, Service - Counseling, Service - Couples, Service - Psychology, Service - Family, Payers - Insurance. **To be paused once the new ads are approved** (all 38 were in review at build). Script: scratchpad st4/pa_pause_old.py.
+- Same open item as Michigan: EM T1 serves PA users ($2.8k/29d) with the same exact keywords. Exclusion on hold (Tom).
+
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.
 - CPB is flat across distance: $245-$273 in every band (Event 1-only CPB also flat, $760-$1,200, no trend). Same pattern for PMax and Search separately.
