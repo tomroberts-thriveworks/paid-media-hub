@@ -161,6 +161,17 @@ TT/NP Spending Recos tabs are meant to track what's on/off by state. Checked aga
 - BR | Svc - Behavioral Health left enabled (pause recommended, not decided).
 - **Conversion timing (Tom):** Bookings* are uploaded offline and show in the interface 24-48h late. Judge CPB only on days at least 2 days old.
 
+## Michigan state restructure: exact + phrase, no broad (2026-12-04, via API, Tom approved)
+- Structure rule (Tom): state campaigns get EM (exact) + PH (phrase) ad groups for the top keywords and phrase only for the rest. No broad; the Tier campaigns cover broad. EM groups exist so CPA targets can be raised on key terms when we want more traffic.
+- Keep or remove EM exact keywords by **search volume, not performance** (Tom). Keyword Planner is blocked (explorer-access dev token), so MI volume was estimated from EM T1 exact impressions x Michigan share (8.7%) / ~15% IS.
+- Paused 8 old groups (all 33 broad keywords plus duplicate phrase): Service - Psychology, Service - Couples, Service - Child/Teen Psychology, Payers - Insurances, Special - Trauma, Special - Depression, Apprch - DBT, Apprch - EMDR. Also paused the EM | Ins group (no exact volume).
+- EM keeps 13 exact keywords: therapist near me (new; est. ~9k/mo), marriage counseling, therapist, couples therapy, psychologist, therapists near me, counseling, child psychologist, child psychologist near me, dbt therapy near me, family counseling near me, trauma therapy, christian psychologist near me. Paused 17 low-volume EM exact keywords; their PH versions stay live.
+- Added phrase keywords: best therapist near me, therapist that accept aetna, therapists near me that take medicare.
+- Added 13 exact negatives in the matching PH groups so exact searches route to EM.
+- EM ad-group tCPA $240 (campaign stays Max conv $200 on E1+E4).
+- Watch: the old groups held the conversion history, so expect about a week of learning. PH Loc CPCs ($34 Troy, $18 Psychologist): consider a portfolio CPC cap after a week.
+- **Open: ExactMatch Tier 1 overlap.** EM T1 has the same exact keywords and serves Michigan ($3.5k/29d of MI user spend). It has been winning those auctions; the Michigan EM groups got about $11 since Nov 24. Proposed: exclude Michigan from EM T1 (awaiting Tom).
+
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.
 - CPB is flat across distance: $245-$273 in every band (Event 1-only CPB also flat, $760-$1,200, no trend). Same pattern for PMax and Search separately.
