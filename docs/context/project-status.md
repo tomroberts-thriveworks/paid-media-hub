@@ -184,6 +184,15 @@ TT/NP Spending Recos tabs are meant to track what's on/off by state. Checked aga
 - Old groups (121 broad + 22 phrase): Others - Mental Health, Service - Child/Kid/Pediatric, Service - Counseling, Service - Couples, Service - Psychology, Service - Family, Payers - Insurance. **Paused 2026-12-04 ~5:05pm ET** after all 38 new ads were approved.
 - Same open item as Michigan: EM T1 serves PA users ($2.8k/29d) with the same exact keywords. Exclusion on hold (Tom).
 
+## PMax Psychiatry: therapy + informational negatives (2026-12-03/04)
+- 2026-12-03 11:46 (API, not from this session): 11 phrase negatives on GGL_NBD_PMAX_Psychiatry (22191979658): therapist, therapy, counseling, counselor, couples, marriage, marital, relationship, psychologists, psychology, psychotherapy. Effect: searches with therapy words fell from 7% of insight clicks (Dec 1-2) to 2% (Dec 3-4). Spend unchanged (~$7.3-7.6k/day on a $6k budget).
+- Dec 3-4 search-term insights: informational drug/condition searches ("wellbutrin side effects", "lexapro vs zoloft", "stages of grief", "levels of autism", bare drug names) were >=36% of categorized clicks with 0 conversions; provider intent ("psychiatrist near me", city + psychiatrist) was 15% of clicks with 18 of 31 conversions.
+- **2026-12-04 ~1:30pm ET, via API (Tom approved): 81 campaign negatives added.**
+  - 6 phrase for the gaps (negatives don't match plurals/variants): psychologist, therapists, counselors, counselling, psychotherapist, couple.
+  - 15 informational phrase: side effects, vs, versus, list, uses, dosage, mg, withdrawal, what is, stages, levels, level, symptoms, signs, traits.
+  - 60 exact drug names (the drug names from the Psychiatry Terms list plus gabapentin, doxepin, propranolol, antidepressant(s), ssri, snri). Exact so "lexapro psychiatrist near me" still serves.
+- tCPA stays $250 (Tom). Watch: spend vs the $6k budget, Bookings* CPB from Dec 5 onward (judge from Dec 7).
+
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.
 - CPB is flat across distance: $245-$273 in every band (Event 1-only CPB also flat, $760-$1,200, no trend). Same pattern for PMax and Search separately.
