@@ -203,6 +203,17 @@ TT/NP Spending Recos tabs are meant to track what's on/off by state. Checked aga
   - Generic medical: 19 campaign negatives on each of the 4 enabled psych campaigns (Region, PMax Psychiatry, EM T1 Psych, EM T2 Psych): exact [doctors near me], [doctor office near me], [primary care], [family doctor near me]...; phrase "urgent care", "esa letter". Not in a shared list because the account is at the 20-list limit.
   - Person-name searches NOT blocked: may be Thriveworks providers; Tom to check against the roster.
 
+## Weekly search-term check (built 2026-12-04, Tom asked)
+- Run weekly: `PYTHONPATH=src python -m paidmedia.searchterms` (dry run; `--days 7`, `--campaign TEXT`, `--min-cost 20`, `--apply`). Excludes the last 2 days (conversion lag). Writes data/searchterms/report_<date>.csv (every term with intent and verdict) and plan_<date>.csv (drafted negatives).
+- Classifies each search term (PMax: search-term insight categories, clicks only): psychiatry / therapy / mixed / generic medical / informational / jobs / provider name / mental health / other. Rules in src/paidmedia/searchterms/classify.py; tests in tests/test_searchterms.py.
+  - Psychiatry campaigns: therapy and mixed terms are wrong campaign, so the therapy word goes on "Therapy Terms | Exclude Psych-only Campaigns".
+  - Talk-only campaigns: psychiatry and mixed terms are wrong campaign, so the psychiatry word goes on "Psychiatry Terms | Exclude Talk-Only Campaigns".
+  - Generic medical, informational and jobs terms become campaign negatives. Exception: off-target terms with a booking are skipped.
+  - Provider names are listed for review only.
+  - Care-seeking questions ("how to get an adhd prescription", "how to find a psychiatrist") are not informational.
+- Skips terms already blocked by a campaign or shared-list negative (whole-word match, no close variants).
+- First run (Nov 26-Dec 2): 39 drafted. 33 informational on the 3 PMax campaigns ("how to", "symptoms", "stages", "vs", "what is", "level(s)", "traits", ...); 4 for the talk-only Psychiatry list (psych, gabapentin, doxepin, propranolol); Texas "urgent care"; SC "vs". Region's $1.8k of therapy-word spend that week is already blocked by today's list. Not applied yet.
+
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.
 - CPB is flat across distance: $245-$273 in every band (Event 1-only CPB also flat, $760-$1,200, no trend). Same pattern for PMax and Search separately.
