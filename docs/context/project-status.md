@@ -193,6 +193,16 @@ TT/NP Spending Recos tabs are meant to track what's on/off by state. Checked aga
   - 60 exact drug names (the drug names from the Psychiatry Terms list plus gabapentin, doxepin, propranolol, antidepressant(s), ssri, snri). Exact so "lexapro psychiatrist near me" still serves.
 - tCPA stays $250 (Tom). Watch: spend vs the $6k budget, Bookings* CPB from Dec 5 onward (judge from Dec 7).
 
+## Region PsychMedication CPC cap + psychiatry/therapy separation (2026-12-04 ~2pm ET, via API, Tom approved)
+- Why: Region hit its $4,300 budget by noon Dec 4 at a $10.25 avg CPC (Dec 1-3: $8.45-8.96). "online psychiatrist" broad was $3k of $4.4k at $10.67 CPC (was $7.51). No CPC changes had been made to Region before this; the Dec 3 fixes were only recommendations.
+- New portfolio "TW Non-brand | Region PsychMedication | tCPA $250 | E1+E4 | $9 cap" (biddingStrategies/12372899004), Region attached. Goal verified: campaign-level custom goal 6454999336 (E1+E4).
+- Search terms, Region Nov 21-Dec 4 (visible $18.4k): psychiatry/medication 56% ($325 CPB); therapy/psychologist 17% ($708); names/places/misc 14% ($530); unspecified mental health 10% ($300); generic doctor/medical 3% ($611).
+- **Rule (Tom): strict separation.** Psychiatry campaigns never match therapy words, mixed searches included ("psychiatrist and therapist near me" goes to the therapy campaigns). Google doesn't separate these, so keep the negatives current.
+  - Shared list "Therapy Terms | Exclude Psych-only Campaigns" (11722879266, on all 11 psych campaigns incl. paused TX/VA/GA psych) +20 phrase terms: therapy, therapies, therapist, counseling, counselling, counsellor, psychologist(s), psychology, psychotherapy, psychotherapist(s), couples, couple, marriage, marital, relationship, emdr, dbt, cbt. It already had counselor(s), therapists, child/kids/children('s), anger management.
+  - Paused 22 enabled keywords containing those words in Region (incl. psychiatric therapist, therapist near me virtual, therapist and psychiatrist near me), EM T1 Psych and EM T2 Psych. The paused TX/VA/GA psych campaigns still contain ~150 mixed keywords; the list blocks them if those campaigns are re-enabled.
+  - Generic medical: 19 campaign negatives on each of the 4 enabled psych campaigns (Region, PMax Psychiatry, EM T1 Psych, EM T2 Psych): exact [doctors near me], [doctor office near me], [primary care], [family doctor near me]...; phrase "urgent care", "esa letter". Not in a shared list because the account is at the 20-list limit.
+  - Person-name searches NOT blocked: may be Thriveworks providers; Tom to check against the roster.
+
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.
 - CPB is flat across distance: $245-$273 in every band (Event 1-only CPB also flat, $760-$1,200, no trend). Same pattern for PMax and Search separately.
