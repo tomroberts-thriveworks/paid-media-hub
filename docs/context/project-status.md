@@ -181,7 +181,7 @@ TT/NP Spending Recos tabs are meant to track what's on/off by state. Checked aga
   - Exact negatives in each PH group for its EM twin. EM ad-group tCPA $290 (campaign $240).
   - Left out: online-therapy terms (the Virtual campaign covers them), "anxiety and depression doctors" (psychiatry intent), the bare phrase "counselor".
   - Not in EM (near-zero exact volume): find a couples therapist (PA's top converter, 31 bk/90d), mental health counseling services, mental therapist. They are phrase only.
-- Old groups (121 broad + 22 phrase): Others - Mental Health, Service - Child/Kid/Pediatric, Service - Counseling, Service - Couples, Service - Psychology, Service - Family, Payers - Insurance. **To be paused once the new ads are approved** (all 38 were in review at build). Script: scratchpad st4/pa_pause_old.py.
+- Old groups (121 broad + 22 phrase): Others - Mental Health, Service - Child/Kid/Pediatric, Service - Counseling, Service - Couples, Service - Psychology, Service - Family, Payers - Insurance. **Paused 2026-12-04 ~5:05pm ET** after all 38 new ads were approved.
 - Same open item as Michigan: EM T1 serves PA users ($2.8k/29d) with the same exact keywords. Exclusion on hold (Tom).
 
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
