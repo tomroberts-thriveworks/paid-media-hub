@@ -214,6 +214,16 @@ TT/NP Spending Recos tabs are meant to track what's on/off by state. Checked aga
 - Skips terms already blocked by a campaign or shared-list negative (whole-word match, no close variants).
 - First run (Nov 26-Dec 2): 39 drafted. 33 informational on the 3 PMax campaigns ("how to", "symptoms", "stages", "vs", "what is", "level(s)", "traits", ...); 4 for the talk-only Psychiatry list (psych, gabapentin, doxepin, propranolol); Texas "urgent care"; SC "vs". Region's $1.8k of therapy-word spend that week is already blocked by today's list. Not applied yet.
 
+## Tier 1 TT: Phrase + Virtual onto the Broad portfolio, BH paused, Phrase cleanup (2026-12-06, Tom approved)
+Dec 1-3 (most conversions in): Broad $8.2K / 22.5 Bookings* / $366 CPB; Phrase $6.6K / 6.3 / $1,043; Virtual $6.1K / 4.7 / $1,292.
+Tom cut budgets Dec 6 (Phrase $2.5K->$1.5K, Broad $3K->$1.5K, Virtual $3K) and lowered Virtual EMDR bids.
+- DONE via API: Phrase (24470038974) and Virtual moved to portfolio 12374759252 "TW Non-brand | Tier 1 TalkTherapy Broad | tCPA $250 | E1+E4 | $6 cap", next to Broad. All three verified: Maximize conversions, campaign goal 6454999336 (E1+E4).
+- DONE via API: paused PH | Svc - Behavioral Health ($1.85K, 0 bookings) and BR | Svc - Behavioral Health.
+- Phrase cleanup (rule from Tom: phrase search terms should mainly contain the keyword words; Broad covers the rest). 89% of Phrase's visible Dec 1-6 spend ($2.3K of $2.6K) was on terms with words that aren't in the group's keywords.
+  Drafted 1,694 ad-group phrase negatives across 68 groups: 909 words that belong to another group (routes the term there), 463 generic words (dr, services, clinic, treatment, what, does, online/virtual...), 265 state/city words in non-location groups, 59 other words with $10+ or 3+ clicks.
+  Never blocked: the group's own keyword words and close variants (therapist/therapists, counselor/counseling...), location groups' own state, price words (affordable, cheap, low cost), insurance words in Ins groups, any word with a booking.
+  NOT YET APPLIED: the validate pass used up the day's API operation quota. Editor import file made; apply via Editor, or via API after the quota resets.
+
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.
 - CPB is flat across distance: $245-$273 in every band (Event 1-only CPB also flat, $760-$1,200, no trend). Same pattern for PMax and Search separately.
