@@ -76,7 +76,11 @@ def main():
     groups = [("All", allids), ("Non-brand", allids - brand), ("Brand", brand)]
     y, l = agg(allids, day, day), agg(allids, lw, lw)
     print(f"Yesterday check: {day:%a %b %d, %Y} ({tz})")
-    print(f"Bookings* are ~{a.complete:.0%} in the morning after; 'est' = raw / {a.complete}. Final tomorrow.")
+    now = dt.datetime.now(ZoneInfo(tz))
+    print(f"Bookings*: 'est' = raw / {a.complete}. The previous day's Event 4 is uploaded at 10:48am and shows "
+          f"in Google ~3h later; run after ~2pm ET (now {now:%-I:%M%p}).")
+    if day == now.date() - dt.timedelta(days=1) and now.hour < 14:
+        print("  ! Before ~2pm ET: this morning's upload may not be in Google yet, so bookings read low.")
     for name, (ok, bad) in uploads.items():
         print(f"  Uploaded that day via {name}: {ok} rows (all conversion actions)" + (f", {bad} failed" if bad else ""))
     for warn in flags(y[2], l[2], uploads):
