@@ -64,7 +64,7 @@ function main() {
 
   // 3. Spend by campaign for each day, then the tables.
   var html = '<div style="font-family:Arial,sans-serif;font-size:13px">';
-  var text = '';
+  var text = '', detail = '';
   days.forEach(function (d, idx) {
     var spend = {};
     var it = AdsApp.search("SELECT campaign.name, metrics.cost_micros FROM campaign WHERE segments.date = '" + d +
@@ -90,15 +90,23 @@ function main() {
     html += '<h3>' + label + '</h3>' + table(list, groups);
     if (unmatched) html += '<p>' + unmatched + ' booking(s) not matched to a click (looked back to ' + searchedTo + ').</p>';
     text += label + ': ' + money(groups.All.spend) + ', ' + groups.All.bk + ' Bookings*, CPB ' + cpb(groups.All) + '\n';
+    detail += '\n' + label + '\n' + pad('Campaign', 48) + lpad('Spend', 9) + lpad('E1', 4) + lpad('E4', 4) +
+              lpad('Bk*', 5) + lpad('CPB', 8) + '\n';
+    ['All', 'Non-brand', 'Brand'].forEach(function (g) { detail += line(g.toUpperCase(), groups[g]) + '\n'; });
+    list.forEach(function (r) { detail += line(r.name, r) + '\n'; });
+    if (unmatched) detail += unmatched + ' booking(s) not matched to a click\n';
   });
   html += '<p style="color:#666">Bookings* = Event 1 + Event 4 from the offline upload sheet, by booking time, ' +
           'matched to the clicked campaign (last click). Google\'s own columns can differ slightly ' +
           '(data-driven attribution, click date). Late-entered bookings can still be added to a day.</p></div>';
 
-  if (PREVIEW) { Logger.log(text); Logger.log(html); return; }
-  MailApp.sendEmail({to: RECIPIENTS, subject: 'Paid search bookings: ' + text.split('\n')[0], body: text, htmlBody: html});
+  if (PREVIEW) { Logger.log('PREVIEW (no email sent). The email has these tables:\n' + detail); return; }
+  MailApp.sendEmail({to: RECIPIENTS, subject: 'Paid search bookings: ' + text.split('\n')[0], body: text + detail, htmlBody: html});
 }
 
+function pad(s, n) { s = String(s); return s.length >= n ? s.substring(0, n - 1) + ' ' : s + new Array(n - s.length + 1).join(' '); }
+function lpad(s, n) { s = String(s); return s.length >= n ? s : new Array(n - s.length + 1).join(' ') + s; }
+function line(name, r) { var b = r.e1 + r.e4; return pad(name, 48) + lpad(money(r.spend), 9) + lpad(r.e1, 4) + lpad(r.e4, 4) + lpad(b, 5) + lpad(cpb(r), 8); }
 function isBrand(n) { return n.toUpperCase().indexOf('_BRD_') >= 0; }
 function tot(list, f) {
   var t = {spend: 0, e1: 0, e4: 0, bk: 0};
