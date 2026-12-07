@@ -222,7 +222,10 @@ Tom cut budgets Dec 6 (Phrase $2.5K->$1.5K, Broad $3K->$1.5K, Virtual $3K) and l
 - Phrase cleanup (rule from Tom: phrase search terms should mainly contain the keyword words; Broad covers the rest). 89% of Phrase's visible Dec 1-6 spend ($2.3K of $2.6K) was on terms with words that aren't in the group's keywords.
   Drafted 1,694 ad-group phrase negatives across 68 groups: 909 words that belong to another group (routes the term there), 463 generic words (dr, services, clinic, treatment, what, does, online/virtual...), 265 state/city words in non-location groups, 59 other words with $10+ or 3+ clicks.
   Never blocked: the group's own keyword words and close variants (therapist/therapists, counselor/counseling...), location groups' own state, price words (affordable, cheap, low cost), insurance words in Ins groups, any word with a booking.
-  NOT YET APPLIED: the validate pass used up the day's API operation quota. Editor import file made; apply via Editor, or via API after the quota resets.
+  APPLIED via API 2026-12-07 ~1:50pm ET (1,694 ad-group phrase negatives; 909 other-group, 463 generic, 265 location, 57 costly).
+- Virtual REVERTED 2026-12-07 ~1:55pm ET (Tom: only test Phrase on target CPA for now): back to Manual CPC, no enhanced CPC, keyword bids as stored. On the portfolio (from Dec 6 6:34pm) it nearly stopped serving: ~15 impressions/hour vs ~400 before.
+- Phrase on the portfolio, first weekday (Dec 7, to 1pm): $793, 230 clicks, $3.45 CPC, 6.4K impressions vs ~$1K / 480 clicks / $2.08 / 18.8K the Friday before: the bidder is buying fewer, pricier clicks. Judge on bookings from Dec 8's 11am email. Budgets as of Dec 7 morning (Tom): Phrase $2.5K, Broad $3K, Virtual $3K.
+- Bookings from the upload sheet: Sat Dec 5 Phrase $2,854 / 1, Virtual $1,897 / 0; Sun Dec 6 Phrase $1,671 / 0, Virtual $1,863 / 0; Broad 10 ($159) and 2 ($715).
 
 ## Brand outage: pure "thriveworks" keywords not serving (Nov 24 - Dec 3; Google issue)
 - GGL_BRD_GSE_National: [thriveworks] exact (Keyword group) and the EM group's thriveworks / thriveworks counseling / thrivework keywords got ~0 impressions Nov 24 - Dec 3. Tom: an account-side serving issue that Google was looking into; no campaign changes in change history.
