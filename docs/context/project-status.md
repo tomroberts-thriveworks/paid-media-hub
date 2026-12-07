@@ -242,6 +242,12 @@ Tom cut budgets Dec 6 (Phrase $2.5K->$1.5K, Broad $3K->$1.5K, Virtual $3K) and l
 - Previous day spend, clicks, CPC and Bookings* (raw, and est = raw / 0.9) by campaign and for all / non-brand / brand, against the same day last week and the prior 7-day average (both final). Flags a missing or failed nightly upload for Event 1 / Event 4, and Bookings* under half the same day last week. Writes data/yesterday/yesterday_<date>.csv.
 - First run (Sun Dec 6) flagged a missing upload; false alarm (it read the per-conversion-action summary, which trails a day). Now uses the per-source summary, which shows API and web uploads on Dec 6. Sunday's 8.3 Bookings* on $9.1K is low but weekends are normally ~10-25. Same-day-last-week comparisons are weak this week (Thanksgiving weekend).
 
+## Upload sheet -> campaign match test (2026-12-07)
+- Upload sheet "Google Ads Offline Conversions Master Log" (tabs Event1, Event2, Event4, Event5; columns: Google Click ID, Conversion Time, Conversion Name, Value, Currency, Script_Sent_At; no patient fields).
+- Send timing: the upload script runs at 10:48, 16:48 and 22:48 and only sends bookings at least ~6 hours old: bookings up to ~5pm go at 22:48, evening bookings the next morning at 10:48, the 16:48 run rarely has any. That holdback is most of why the current day is blank.
+- Test on Dec 4 (98 Event 4 + 31 Event 1 rows; some early-morning Event 1 rows not pulled): 129/129 click IDs matched to a campaign via click_view (looked back to Nov 13). 92% of bookings were same-day clicks; the rest 1-21 days. Per-campaign counts match Google's Dec 4 numbers by conversion date (e.g. PMax Psychiatry 25 vs 25.0, Region 13 vs 13.9, EM T1 10 vs 10.6).
+- Click-ID rows were kept in the session scratchpad only, never in the repo.
+
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.
 - CPB is flat across distance: $245-$273 in every band (Event 1-only CPB also flat, $760-$1,200, no trend). Same pattern for PMax and Search separately.
