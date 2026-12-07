@@ -9,7 +9,7 @@ type or off target, and drafts negatives that aren't already in place:
    psychiatry words -> "Psychiatry Terms | Exclude Talk-Only Campaigns")
 - generic medical / informational / jobs -> campaign negative
 - provider names -> listed for review only (may be Thriveworks providers)
-Performance Max has no search-term costs; its search categories are classified by clicks.
+Performance Max search terms come from campaign_search_term_view (actual searches, with cost).
 
 Dry run by default. Writes data/searchterms/report_<date>.csv and plan_<date>.csv.
 --apply validates with Google, then adds the planned negatives.
@@ -78,15 +78,21 @@ def search_rows(client, cid, start, end, campaign_filter):
                                 f"metrics.all_conversions FROM search_term_view WHERE {w} "
                                 f"AND segments.conversion_action_name IN ({names})"):
             agg[(r["campaign"]["id"], r["searchTermView"]["searchTerm"])][2] += float(r["metrics"].get("allConversions", 0))
-    for k, (name, ch) in camps.items():
-        if ch != "PERFORMANCE_MAX":
-            continue
-        for r in q(client, cid, f"SELECT campaign_search_term_insight.category_label, campaign_search_term_insight.id, "
-                                f"metrics.clicks FROM campaign_search_term_insight WHERE "
-                                f"campaign_search_term_insight.campaign_id = '{k}' AND segments.date BETWEEN '{start}' AND '{end}'"):
-            label = r["campaignSearchTermInsight"].get("categoryLabel")
-            if label:
-                agg[(k, label)][0] += int(r["metrics"].get("clicks", 0))
+    pmax_ids = [k for k, v in camps.items() if v[1] == "PERFORMANCE_MAX"]
+    if pmax_ids:
+        # Performance Max: actual search terms with cost (campaign_search_term_view).
+        w = f"campaign.id IN ({','.join(pmax_ids)}) AND segments.date BETWEEN '{start}' AND '{end}'"
+        for r in q(client, cid, f"SELECT campaign.id, campaign_search_term_view.search_term, metrics.clicks, "
+                                f"metrics.cost_micros FROM campaign_search_term_view WHERE {w}"):
+            a = agg[(r["campaign"]["id"], r["campaignSearchTermView"]["searchTerm"])]
+            a[0] += int(r["metrics"].get("clicks", 0))
+            a[1] += int(r["metrics"].get("costMicros", 0)) / 1e6
+        names = ",".join(f"'{b}'" for b in BOOKINGS)
+        for r in q(client, cid, f"SELECT campaign.id, campaign_search_term_view.search_term, "
+                                f"segments.conversion_action_name, metrics.all_conversions FROM campaign_search_term_view "
+                                f"WHERE {w} AND segments.conversion_action_name IN ({names})"):
+            agg[(r["campaign"]["id"], r["campaignSearchTermView"]["searchTerm"])][2] += float(
+                r["metrics"].get("allConversions", 0))
     return [(k, camps[k][0], camps[k][1], t, *v) for (k, t), v in agg.items()]
 
 
@@ -95,7 +101,7 @@ def main():
     p.add_argument("--days", type=int, default=7)
     p.add_argument("--campaign", help="only campaigns whose name contains this text")
     p.add_argument("--min-cost", type=float, default=20.0,
-                   help="draft a negative only if its terms cost at least this much (PMax: 10 clicks)")
+                   help="draft a negative only if its terms cost at least this much (or 10+ clicks)")
     p.add_argument("--apply", action="store_true", help="add the planned negatives (default: dry run)")
     a = p.parse_args()
     client = AdsClient()
