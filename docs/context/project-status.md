@@ -250,6 +250,11 @@ Tom cut budgets Dec 6 (Phrase $2.5K->$1.5K, Broad $3K->$1.5K, Virtual $3K) and l
 - Sat Dec 5 test: 28/28 matched (Google: 27.0). Phrase $2,854 / 1 Bookings*; Virtual $1,897 / 0; Broad $1,588 / 10 ($159); brand $1,714 / 6; total $11.0K / 28 ($393).
 - Timing: Event 4 (~70% of Bookings*) is sent once a day, at 10:48 the next morning; Event 1 at 22:48 (bookings to ~5pm) and 10:48 (the rest). So the previous day is complete in the sheet after the 10:48 run: pull at ~11am ET. In Google it shows ~3h after upload, so ~2pm ET. Before 10:48 the previous day is missing nearly all Event 4. Run the yesterday check after ~2pm, or match from the sheet from ~11am.
 
+## Daily bookings email: Google Ads script (built 2026-12-07, not yet installed)
+- `scripts/google_ads/daily_bookings_email.js`: runs inside Google Ads, daily at 11am account time (after the 10:48am upload). Emails yesterday and the day before: spend, Event 1, Event 4, Bookings* and CPB by campaign, plus All / Non-brand / Brand. Bookings come from the upload sheet by Conversion Time (rows are in upload order, so it filters by date), matched to campaigns with click_view (walks back up to 45 days). Read-only; click IDs stay in Google, the email has totals only.
+- Tested offline against Dec 5-6 data with mocked Ads/Sheets calls: reproduces the by-hand match (Sun 30 Bookings* / $304 CPB; Sat 28 / $393).
+- To install (Tom): Google Ads > Tools > Bulk actions > Scripts, paste, set RECIPIENTS, authorize, run Preview (PREVIEW = true logs only), then PREVIEW = false and schedule daily 11:00.
+
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.
 - CPB is flat across distance: $245-$273 in every band (Event 1-only CPB also flat, $760-$1,200, no trend). Same pattern for PMax and Search separately.
