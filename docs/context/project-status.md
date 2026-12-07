@@ -230,6 +230,13 @@ Tom cut budgets Dec 6 (Phrase $2.5K->$1.5K, Broad $3K->$1.5K, Virtual $3K) and l
 - Treat Nov 24 - Dec 3 brand numbers (and any account totals that include brand) as an outage, not a baseline. Other Search and PMax campaigns didn't pick up the brand traffic.
 - Open: negatives for login / log in / portal / patient portal (existing clients, ~$100-180/day); brand budget $2.5K vs ~$2K/day spend.
 
+## Conversion lag check (2026-12-07; after Google support's reply)
+- Bookings* counted by conversion date (all_conversions_by_conversion_date, the API version of "Conversions (by conv. time)") are as incomplete as by click date for recent days, so switching columns doesn't help.
+- Snapshot pulled Dec 4 ~6pm ET vs now: Dec 2 was already 100% in, Dec 3 ~90% (113.7 -> 126.3), Dec 4 0% (same day). In practice a day is ~90% in by the next evening and complete by day 2.
+- Upload logs (offline_conversion_upload_conversion_action_summary) show about one upload job a day (~22:48), each carrying both Event 1 and Event 4, not several a day. More frequent uploads would be the main lever for same-day visibility.
+- Weekend days are normally ~10-25 Bookings* (Nov 7-22), so low Sat/Sun numbers aren't lag.
+- Account tracking template already passes campaignid, adgroupid, keyword and gclid; Google's Final URL suffix suggestion would duplicate it. click_view (gclid -> campaign/ad group/keyword, one day per query) only helps if joined to our own booking records; do that join inside the booking system and bring only aggregates here (HIPAA).
+
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.
 - CPB is flat across distance: $245-$273 in every band (Event 1-only CPB also flat, $760-$1,200, no trend). Same pattern for PMax and Search separately.
