@@ -80,10 +80,11 @@ def search_rows(client, cid, start, end, campaign_filter):
             agg[(r["campaign"]["id"], r["searchTermView"]["searchTerm"])][2] += float(r["metrics"].get("allConversions", 0))
     pmax_ids = [k for k, v in camps.items() if v[1] == "PERFORMANCE_MAX"]
     if pmax_ids:
-        # Performance Max: actual search terms with cost (campaign_search_term_view).
+        # Performance Max: actual search terms with cost (campaign_search_term_view); clicked terms only
+        # (a week is ~70k terms, mostly impressions-only, and classifying them all takes too long).
         w = f"campaign.id IN ({','.join(pmax_ids)}) AND segments.date BETWEEN '{start}' AND '{end}'"
         for r in q(client, cid, f"SELECT campaign.id, campaign_search_term_view.search_term, metrics.clicks, "
-                                f"metrics.cost_micros FROM campaign_search_term_view WHERE {w}"):
+                                f"metrics.cost_micros FROM campaign_search_term_view WHERE {w} AND metrics.clicks > 0"):
             a = agg[(r["campaign"]["id"], r["campaignSearchTermView"]["searchTerm"])]
             a[0] += int(r["metrics"].get("clicks", 0))
             a[1] += int(r["metrics"].get("costMicros", 0)) / 1e6

@@ -258,6 +258,12 @@ Tom cut budgets Dec 6 (Phrase $2.5K->$1.5K, Broad $3K->$1.5K, Virtual $3K) and l
 - Tested offline against Dec 5-6 data with mocked Ads/Sheets calls: reproduces the by-hand match (Sun 30 Bookings* / $304 CPB; Sat 28 / $393).
 - To install (Tom): Google Ads > Tools > Bulk actions > Scripts, paste, set RECIPIENTS, authorize, run Preview (PREVIEW = true logs only), then PREVIEW = false and schedule daily 11:00.
 
+## PMax Psychiatry therapy blocking check (2026-12-07)
+- PMax actual search terms with cost are in the API (campaign_search_term_view); the weekly check now uses them instead of category labels (clicked terms only; ~2 min per run).
+- Therapy/mixed share of PMax Psychiatry's visible spend: Nov 30 29% ($1,580), Dec 1 30%, Dec 2 27%, Dec 3 8% (therapy negatives added that day), Dec 4 0.1% ($5), Dec 7 0%. Blocking works. Category-label view still shows ~1% therapy: those are Google's group labels, not real searches.
+- Nov 29 - Dec 5, therapy searches had 16 Bookings* on $4,139 (CPB ~$259). Kept blocked per Tom's strict separation rule; Broad/Phrase/EM therapy campaigns should pick these up.
+- Remaining leak, Dec 4 + Dec 7 visible: other practices' names and person names ~1/3 ("other" $1,641, provider names $550). Person names: Tom to check against the roster. Weekly run also drafts broad informational phrases (how to, what does, why...): ~$100/week; "how to"/"how do" would also block care-seeking searches ("how to get adhd medication"), so not recommended.
+
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.
 - CPB is flat across distance: $245-$273 in every band (Event 1-only CPB also flat, $760-$1,200, no trend). Same pattern for PMax and Search separately.
