@@ -1,8 +1,9 @@
 """python -m paidmedia.yesterday [--date YYYY-MM-DD] [--complete 0.9] [--min-spend 50]
 
 Morning check of the previous day (read-only). Bookings* = Event 1 + Event 4; CPB = spend / Bookings*.
-Bookings are uploaded several times a day (API and web upload); the morning after, a day is
-~90% in and final a day later. The report shows the raw count, an estimate (raw / --complete), and
+Run after ~2pm ET. The upload script sends Event 4 once a day at 10:48am for the previous day,
+and Event 1 at 10:48pm (bookings to ~5pm) and 10:48am (the rest); Google shows uploads ~3h later.
+Before then the previous day is missing nearly all Event 4. The report shows the raw count, an estimate (raw / --complete), and
 compares with the same day last week and the 7 days before (both final).
 It also checks the offline upload log per source, so a missed upload isn't read as a bad day.
 Writes data/yesterday/yesterday_<date>.csv.
