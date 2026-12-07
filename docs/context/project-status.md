@@ -224,6 +224,12 @@ Tom cut budgets Dec 6 (Phrase $2.5K->$1.5K, Broad $3K->$1.5K, Virtual $3K) and l
   Never blocked: the group's own keyword words and close variants (therapist/therapists, counselor/counseling...), location groups' own state, price words (affordable, cheap, low cost), insurance words in Ins groups, any word with a booking.
   NOT YET APPLIED: the validate pass used up the day's API operation quota. Editor import file made; apply via Editor, or via API after the quota resets.
 
+## Brand outage: pure "thriveworks" keywords not serving (Nov 24 - Dec 3; Google issue)
+- GGL_BRD_GSE_National: [thriveworks] exact (Keyword group) and the EM group's thriveworks / thriveworks counseling / thrivework keywords got ~0 impressions Nov 24 - Dec 3. Tom: an account-side serving issue that Google was looking into; no campaign changes in change history.
+- Back from Dec 4: brand $749 (Dec 4), $1,714 (Dec 5, 7.0 Bookings* so far), $1,998 (Dec 6). CPC fell ($3.60 -> $2.90): the jump is volume, not price. About back to the pre-Nov 23 level ($1-2K/day, ~9 Bookings*/day).
+- Treat Nov 24 - Dec 3 brand numbers (and any account totals that include brand) as an outage, not a baseline. Other Search and PMax campaigns didn't pick up the brand traffic.
+- Open: negatives for login / log in / portal / patient portal (existing clients, ~$100-180/day); brand budget $2.5K vs ~$2K/day spend.
+
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.
 - CPB is flat across distance: $245-$273 in every band (Event 1-only CPB also flat, $760-$1,200, no trend). Same pattern for PMax and Search separately.
