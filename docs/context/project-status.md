@@ -233,14 +233,14 @@ Tom cut budgets Dec 6 (Phrase $2.5K->$1.5K, Broad $3K->$1.5K, Virtual $3K) and l
 ## Conversion lag check (2026-12-07; after Google support's reply)
 - Bookings* counted by conversion date (all_conversions_by_conversion_date, the API version of "Conversions (by conv. time)") are as incomplete as by click date for recent days, so switching columns doesn't help.
 - Snapshot pulled Dec 4 ~6pm ET vs now: Dec 2 was already 100% in, Dec 3 ~90% (113.7 -> 126.3), Dec 4 0% (same day). In practice a day is ~90% in by the next evening and complete by day 2.
-- Upload logs (offline_conversion_upload_conversion_action_summary) show about one upload job a day (~22:48), each carrying both Event 1 and Event 4, not several a day. More frequent uploads would be the main lever for same-day visibility.
+- Upload logs: CORRECTED same day. The API's upload summaries have one row per day per source, timestamped when Google tallies the day (~22:48 for the web upload), so they can't show how many uploads ran; Tom sees several a day in the UI. Two sources: Google Ads API (~80-110 rows/day) and web upload (~270-300 rows/day). The per-conversion-action summary trails ~1 day; use offline_conversion_upload_client_summary.
 - Weekend days are normally ~10-25 Bookings* (Nov 7-22), so low Sat/Sun numbers aren't lag.
 - Account tracking template already passes campaignid, adgroupid, keyword and gclid; Google's Final URL suffix suggestion would duplicate it. click_view (gclid -> campaign/ad group/keyword, one day per query) only helps if joined to our own booking records; do that join inside the booking system and bring only aggregates here (HIPAA).
 
 ## Yesterday check (built 2026-12-07)
 - `PYTHONPATH=src python -m paidmedia.yesterday [--date YYYY-MM-DD] [--complete 0.9] [--min-spend 50]`, read-only. Run each morning.
 - Previous day spend, clicks, CPC and Bookings* (raw, and est = raw / 0.9) by campaign and for all / non-brand / brand, against the same day last week and the prior 7-day average (both final). Flags a missing or failed nightly upload for Event 1 / Event 4, and Bookings* under half the same day last week. Writes data/yesterday/yesterday_<date>.csv.
-- First run (Sun Dec 6): no Event 1 or Event 4 upload logged for Sunday night, so Sunday reads 8.3 Bookings* on $9.1K. Recheck once the upload catches up. Same-day-last-week comparisons are weak this week (Thanksgiving weekend).
+- First run (Sun Dec 6) flagged a missing upload; false alarm (it read the per-conversion-action summary, which trails a day). Now uses the per-source summary, which shows API and web uploads on Dec 6. Sunday's 8.3 Bookings* on $9.1K is low but weekends are normally ~10-25. Same-day-last-week comparisons are weak this week (Thanksgiving weekend).
 
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.

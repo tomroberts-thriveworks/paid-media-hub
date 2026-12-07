@@ -1,10 +1,10 @@
 """python -m paidmedia.yesterday [--date YYYY-MM-DD] [--complete 0.9] [--min-spend 50]
 
 Morning check of the previous day (read-only). Bookings* = Event 1 + Event 4; CPB = spend / Bookings*.
-Bookings go up in one nightly upload (~10:48pm ET), so the morning after, a day is ~90% in
-and final a day later. The report shows the raw count, an estimate (raw / --complete), and
+Bookings are uploaded several times a day (API and web upload); the morning after, a day is
+~90% in and final a day later. The report shows the raw count, an estimate (raw / --complete), and
 compares with the same day last week and the 7 days before (both final).
-It also checks the offline upload log, so a missed upload isn't read as a bad day.
+It also checks the offline upload log per source, so a missed upload isn't read as a bad day.
 Writes data/yesterday/yesterday_<date>.csv.
 """
 import argparse
@@ -55,14 +55,12 @@ def main():
         m[k][2] += float(r["metrics"].get("allConversions", 0))
 
     summ = defaultdict(list)
-    for r in c.search(cid, "SELECT offline_conversion_upload_conversion_action_summary.conversion_action_name, "
-                           "offline_conversion_upload_conversion_action_summary.daily_summaries "
-                           "FROM offline_conversion_upload_conversion_action_summary"):
-        s = r["offlineConversionUploadConversionActionSummary"]
-        if s.get("conversionActionName") in BOOKINGS:
-            summ[s["conversionActionName"]] += s.get("dailySummaries", [])
-    for b in BOOKINGS:
-        summ.setdefault(b, [])
+    # Per upload source (API, web upload...). The per-conversion-action summary trails by ~a day.
+    for r in c.search(cid, "SELECT offline_conversion_upload_client_summary.client, "
+                           "offline_conversion_upload_client_summary.daily_summaries "
+                           "FROM offline_conversion_upload_client_summary"):
+        s = r["offlineConversionUploadClientSummary"]
+        summ[s.get("client", "?").replace("GOOGLE_ADS_", "").replace("_", " ").lower()] += s.get("dailySummaries", [])
     uploads = upload_status(summ, str(day))
 
     def agg(ids, d0, d1):
@@ -79,7 +77,7 @@ def main():
     print(f"Yesterday check: {day:%a %b %d, %Y} ({tz})")
     print(f"Bookings* are ~{a.complete:.0%} in the morning after; 'est' = raw / {a.complete}. Final tomorrow.")
     for name, (ok, bad) in uploads.items():
-        print(f"  Upload {name}: {ok} rows" + (f", {bad} failed" if bad else ""))
+        print(f"  Uploaded that day via {name}: {ok} rows (all conversion actions)" + (f", {bad} failed" if bad else ""))
     for warn in flags(y[2], l[2], uploads):
         print(f"  ! {warn}")
 
