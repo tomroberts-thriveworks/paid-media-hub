@@ -264,6 +264,19 @@ Tom cut budgets Dec 6 (Phrase $2.5K->$1.5K, Broad $3K->$1.5K, Virtual $3K) and l
 - Nov 29 - Dec 5, therapy searches had 16 Bookings* on $4,139 (CPB ~$259). Kept blocked per Tom's strict separation rule; Broad/Phrase/EM therapy campaigns should pick these up.
 - Remaining leak, Dec 4 + Dec 7 visible: other practices' names and person names ~1/3 ("other" $1,641, provider names $550). Person names: Tom to check against the roster. Weekly run also drafts broad informational phrases (how to, what does, why...): ~$100/week; "how to"/"how do" would also block care-seeking searches ("how to get adhd medication"), so not recommended.
 
+## Unqualified search-term cut, clean set (2026-12-07 ~3pm ET, via API, Tom approved)
+Goal: lower CPA by cutting search terms that don't qualify. Based on 30 days of visible terms: $353,814 / 1,468 Bookings* = $241 CPB. Search spend comes from search_term_view; PMax from campaign_search_term_view.
+- APPLIED: 918 campaign-level negatives across 26 enabled non-brand Search+PMax campaigns (510 EXACT, 408 PHRASE), skipping anything already blocked.
+  - Therapy campaigns, informational PHRASE: what is/are/does, symptoms, signs of, vs/versus, stages of, quotes, worksheet(s), definition, meaning, examples of, quiz.
+  - Psych campaigns, bare drug-name searches: EXACT.
+  - Everywhere: generic medical EXACT; jobs/other services PHRASE (primary care, career counseling/counselor/coach/advisor, esa letter).
+  - Evidence: 116 terms, $2,084 in 30 days, 0 Bookings*. "urgent care" was dropped because it had 3.5 bookings.
+- DRAFT, not applied: other-practice-name negatives, in docs/drafts/practice_negatives_draft_2026-12-07.csv. No single practice reached $150 in 30 days (the most was $125), because spend is a long tail of 860 terms totalling $9.4K and 24.8 Bookings*. Patterns:
+  - PHRASE "psychiatric services" (psych): $479, 0 bk, nothing booked would be blocked.
+  - PHRASE "and wellness" (therapy): $435, 0 bk, nothing booked would be blocked.
+  - Named "clinic" practices with 0 bk, as EXACT: 97 psych terms ($1,097) and 73 therapy terms ($674). A PHRASE "clinic" negative would block "adhd/mental health clinic near me", which booked.
+  - Not proposed: "associates" (psych $226 CPB, therapy $426) and "pllc" (~$400).
+
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.
 - CPB is flat across distance: $245-$273 in every band (Event 1-only CPB also flat, $760-$1,200, no trend). Same pattern for PMax and Search separately.
