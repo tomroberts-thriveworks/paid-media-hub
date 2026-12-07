@@ -237,6 +237,11 @@ Tom cut budgets Dec 6 (Phrase $2.5K->$1.5K, Broad $3K->$1.5K, Virtual $3K) and l
 - Weekend days are normally ~10-25 Bookings* (Nov 7-22), so low Sat/Sun numbers aren't lag.
 - Account tracking template already passes campaignid, adgroupid, keyword and gclid; Google's Final URL suffix suggestion would duplicate it. click_view (gclid -> campaign/ad group/keyword, one day per query) only helps if joined to our own booking records; do that join inside the booking system and bring only aggregates here (HIPAA).
 
+## Yesterday check (built 2026-12-07)
+- `PYTHONPATH=src python -m paidmedia.yesterday [--date YYYY-MM-DD] [--complete 0.9] [--min-spend 50]`, read-only. Run each morning.
+- Previous day spend, clicks, CPC and Bookings* (raw, and est = raw / 0.9) by campaign and for all / non-brand / brand, against the same day last week and the prior 7-day average (both final). Flags a missing or failed nightly upload for Event 1 / Event 4, and Bookings* under half the same day last week. Writes data/yesterday/yesterday_<date>.csv.
+- First run (Sun Dec 6): no Event 1 or Event 4 upload logged for Sunday night, so Sunday reads 8.3 Bookings* on $9.1K. Recheck once the upload catches up. Same-day-last-week comparisons are weak this week (Thanksgiving weekend).
+
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.
 - CPB is flat across distance: $245-$273 in every band (Event 1-only CPB also flat, $760-$1,200, no trend). Same pattern for PMax and Search separately.
