@@ -284,6 +284,16 @@ Goal: lower CPA by cutting search terms that don't qualify. Based on 30 days of 
   - Geo campaigns also have "psychiatric services" keywords. They are therapy-typed, so they got only "and wellness".
 - Evidence (30 days): "psychiatric services" $479, 0 Bookings*; "and wellness" $435, 0 Bookings*. The named-clinic exact list in docs/drafts/ is still not applied.
 
+## Insurance ad groups: non-therapy search terms (2026-12-08, via API, Tom asked)
+Scope: the 6 enabled insurance ad groups. Payers - Insurance in Geo_Florida, Geo_Virginia and BroadMatch_Tier 1_North Carolina; Payers - All Insurances in Region_PsychMedication_LC; PH | Ins - Insurance & Carriers in Geo_Michigan (created Nov 24) and BroadMatch_Tier 1_Pennsylvania (created Dec 4).
+30 days: 3,475 search terms, about $1.8K, 9.2 Bookings*. 2,363 terms contain a therapy, mental-health or psych-drug word and are kept. 1,111 have none, with $471 cost and 0 Bookings*.
+- APPLIED: 139 campaign-level EXACT negatives for insurance-only searches: carrier names, "doctors/pcp that accept X", provider search, agents, phone numbers. Region_PsychMedication 76, Geo_Florida 36, Geo_Virginia 21, BroadMatch NC 6.
+  - Left out: terms that name a competitor (headway, telemynd), a person, or a mental-health org (geode).
+- NOT applied, for review:
+  - Other healthcare and mental-health org names, about 290 terms and $194. Listed in docs/drafts/insurance_adgroup_orgs_review_2026-12-08.csv. That file also has Spanish therapy searches such as "psicólogos cerca de mi", which should be kept.
+  - Person names, about 590 terms and $198, and street addresses and phone numbers, 34 terms and $36. These may be Thriveworks providers or offices, so Tom should check them against the roster. The list stays in the session scratchpad, not the repo.
+- Michigan and PA PH Ins ad groups are new and small: $41 and $18 so far.
+
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.
 - CPB is flat across distance: $245-$273 in every band (Event 1-only CPB also flat, $760-$1,200, no trend). Same pattern for PMax and Search separately.
