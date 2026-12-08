@@ -307,6 +307,22 @@ Scope: the 6 enabled insurance ad groups. Payers - Insurance in Geo_Florida, Geo
   - Other states keep the older "Payers - X" groups: TX BCBS/Humana/Tricare/Medicare, VA Sentara/CareFirst/Medicare/Insurance, GA Medicare, FL Aetna/Insurance, NC Insurance; plus Region Psych Anthem/Medicare/All, and EM T1-T4 Humana/Tricare/UHC/BCBS.
   - Per-carrier groups need the in-network carrier list (none in the repo).
 
+## Per-carrier insurance groups: Tier 1 Phrase + 9 state campaigns (2026-12-08, via API, Tom approved)
+- Carriers we market (site logo bar): BCBS, Cigna, Aetna, Humana, Medicare, UnitedHealthcare. Per Tom, these run in every state, so they go in the tier and state campaigns.
+- BUILT, all ad groups PAUSED until their ads are approved: 55 groups, 914 phrase keywords, 55 RSAs. Keyword list: docs/drafts/insurance_carrier_groups_draft_2026-12-08.csv.
+  - Tier 1 Phrase: + PH | Ins - Medicare, with 8 keywords (medicare therapist/therapy/counseling/counselor/psychologist/mental health/couples therapy/marriage counseling). The other 5 carriers were already there.
+  - FL, GA, MA, MI, VA, TX, PA, SC, NC: PH | Ins - Aetna / Cigna / Humana / Medicare / UnitedHealthcare & Optum / Blue Cross Blue Shield.
+  - Keywords per carrier: the 8 carrier+service phrases, plus 5 reversed forms ("therapist that accepts X", "therapists near me that accept X", "therapy covered by X", "counselor/psychologist that accepts X"). Every keyword has a therapy word.
+  - UHC variants: unitedhealthcare, uhc, optum. BCBS variants: bcbs, blue cross. Local Blue plans: florida blue (FL), anthem (VA, GA), highmark / independence / capital blue cross (PA).
+  - Ads: the Tier 1 Phrase carrier RSA plus state headlines ("Aetna Therapists in Texas", "Therapists in Texas") and a state description. Final URL is the carrier page; Medicare uses /insurance-self-pay/ (Tom). Paths are Insurance/<carrier>.
+  - No cross-carrier negatives, because every keyword includes its carrier name.
+  - Existing exact negatives from the "EM Negatives | Exclude on Tier 1 States" list and campaign lists still route [therapy covered by humana] and [therapists near me that accept blue cross blue shield] to EM T1. That is expected.
+- NEXT, once the ads are approved:
+  - Enable the 55 groups.
+  - Pause the old groups for these six carriers: TX Payers - BCBS/Humana/Medicare, FL Payers - Aetna, GA and VA Payers - Medicare.
+  - In the combined groups (FL/VA/NC Payers - Insurance, MI/PA PH | Ins - Insurance & Carriers), pause the six-carrier keywords. Their other plans stay live: Tricare, Sentara, CareFirst, Priority Health, UPMC, Florida Blue (FL group; also in the new BCBS group) and generic "insurance".
+- Open: Tier 1 Phrase carrier groups also serve these states (overlap, like EM T1).
+
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.
 - CPB is flat across distance: $245-$273 in every band (Event 1-only CPB also flat, $760-$1,200, no trend). Same pattern for PMax and Search separately.
