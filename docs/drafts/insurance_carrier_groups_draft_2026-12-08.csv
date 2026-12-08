@@ -1,0 +1,915 @@
+campaign,ad_group,keyword,match
+GGL_NBD_GSE_Tier 1_TalkTherapy_Phrase,PH | Ins - Medicare,medicare therapist,PHRASE
+GGL_NBD_GSE_Tier 1_TalkTherapy_Phrase,PH | Ins - Medicare,medicare therapy,PHRASE
+GGL_NBD_GSE_Tier 1_TalkTherapy_Phrase,PH | Ins - Medicare,medicare counseling,PHRASE
+GGL_NBD_GSE_Tier 1_TalkTherapy_Phrase,PH | Ins - Medicare,medicare counselor,PHRASE
+GGL_NBD_GSE_Tier 1_TalkTherapy_Phrase,PH | Ins - Medicare,medicare psychologist,PHRASE
+GGL_NBD_GSE_Tier 1_TalkTherapy_Phrase,PH | Ins - Medicare,medicare mental health,PHRASE
+GGL_NBD_GSE_Tier 1_TalkTherapy_Phrase,PH | Ins - Medicare,medicare couples therapy,PHRASE
+GGL_NBD_GSE_Tier 1_TalkTherapy_Phrase,PH | Ins - Medicare,medicare marriage counseling,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Aetna,aetna therapist,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Aetna,aetna therapy,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Aetna,aetna counseling,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Aetna,aetna counselor,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Aetna,aetna psychologist,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Aetna,aetna mental health,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Aetna,aetna couples therapy,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Aetna,aetna marriage counseling,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Aetna,therapist that accepts aetna,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Aetna,therapists near me that accept aetna,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Aetna,therapy covered by aetna,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Aetna,counselor that accepts aetna,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Aetna,psychologist that accepts aetna,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Cigna,cigna therapist,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Cigna,cigna therapy,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Cigna,cigna counseling,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Cigna,cigna counselor,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Cigna,cigna psychologist,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Cigna,cigna mental health,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Cigna,cigna couples therapy,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Cigna,cigna marriage counseling,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Cigna,therapist that accepts cigna,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Cigna,therapists near me that accept cigna,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Cigna,therapy covered by cigna,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Cigna,counselor that accepts cigna,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Cigna,psychologist that accepts cigna,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Humana,humana therapist,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Humana,humana therapy,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Humana,humana counseling,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Humana,humana counselor,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Humana,humana psychologist,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Humana,humana mental health,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Humana,humana couples therapy,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Humana,humana marriage counseling,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Humana,therapist that accepts humana,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Humana,therapists near me that accept humana,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Humana,therapy covered by humana,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Humana,counselor that accepts humana,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Humana,psychologist that accepts humana,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Medicare,medicare therapist,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Medicare,medicare therapy,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Medicare,medicare counseling,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Medicare,medicare counselor,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Medicare,medicare psychologist,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Medicare,medicare mental health,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Medicare,medicare couples therapy,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Medicare,medicare marriage counseling,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Medicare,therapist that accepts medicare,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Medicare,therapists near me that accept medicare,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Medicare,therapy covered by medicare,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Medicare,counselor that accepts medicare,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Medicare,psychologist that accepts medicare,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - UnitedHealthcare & Optum,united healthcare therapist,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - UnitedHealthcare & Optum,united healthcare therapy,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - UnitedHealthcare & Optum,united healthcare counseling,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - UnitedHealthcare & Optum,united healthcare counselor,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - UnitedHealthcare & Optum,united healthcare psychologist,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - UnitedHealthcare & Optum,united healthcare mental health,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - UnitedHealthcare & Optum,united healthcare couples therapy,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - UnitedHealthcare & Optum,united healthcare marriage counseling,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - UnitedHealthcare & Optum,therapist that accepts united healthcare,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - UnitedHealthcare & Optum,therapists near me that accept united healthcare,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - UnitedHealthcare & Optum,therapy covered by united healthcare,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - UnitedHealthcare & Optum,counselor that accepts united healthcare,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - UnitedHealthcare & Optum,psychologist that accepts united healthcare,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - UnitedHealthcare & Optum,unitedhealthcare therapist,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - UnitedHealthcare & Optum,unitedhealthcare therapy,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - UnitedHealthcare & Optum,unitedhealthcare counseling,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - UnitedHealthcare & Optum,unitedhealthcare mental health,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - UnitedHealthcare & Optum,uhc therapist,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - UnitedHealthcare & Optum,uhc therapy,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - UnitedHealthcare & Optum,uhc counseling,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - UnitedHealthcare & Optum,uhc mental health,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - UnitedHealthcare & Optum,optum therapist,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - UnitedHealthcare & Optum,optum therapy,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - UnitedHealthcare & Optum,optum counseling,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - UnitedHealthcare & Optum,optum mental health,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Blue Cross Blue Shield,blue cross blue shield therapist,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Blue Cross Blue Shield,blue cross blue shield therapy,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Blue Cross Blue Shield,blue cross blue shield counseling,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Blue Cross Blue Shield,blue cross blue shield counselor,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Blue Cross Blue Shield,blue cross blue shield psychologist,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Blue Cross Blue Shield,blue cross blue shield mental health,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Blue Cross Blue Shield,blue cross blue shield couples therapy,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Blue Cross Blue Shield,blue cross blue shield marriage counseling,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Blue Cross Blue Shield,therapist that accepts blue cross blue shield,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Blue Cross Blue Shield,therapists near me that accept blue cross blue shield,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Blue Cross Blue Shield,therapy covered by blue cross blue shield,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Blue Cross Blue Shield,counselor that accepts blue cross blue shield,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Blue Cross Blue Shield,psychologist that accepts blue cross blue shield,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Blue Cross Blue Shield,bcbs therapist,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Blue Cross Blue Shield,bcbs therapy,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Blue Cross Blue Shield,bcbs counseling,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Blue Cross Blue Shield,bcbs mental health,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Blue Cross Blue Shield,blue cross therapist,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Blue Cross Blue Shield,blue cross therapy,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Blue Cross Blue Shield,blue cross counseling,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Blue Cross Blue Shield,blue cross mental health,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Blue Cross Blue Shield,florida blue therapist,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Blue Cross Blue Shield,florida blue therapy,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Blue Cross Blue Shield,florida blue counseling,PHRASE
+GGL_NBD_GSE_Geo_Florida,PH | Ins - Blue Cross Blue Shield,florida blue mental health,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Aetna,aetna therapist,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Aetna,aetna therapy,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Aetna,aetna counseling,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Aetna,aetna counselor,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Aetna,aetna psychologist,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Aetna,aetna mental health,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Aetna,aetna couples therapy,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Aetna,aetna marriage counseling,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Aetna,therapist that accepts aetna,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Aetna,therapists near me that accept aetna,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Aetna,therapy covered by aetna,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Aetna,counselor that accepts aetna,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Aetna,psychologist that accepts aetna,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Cigna,cigna therapist,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Cigna,cigna therapy,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Cigna,cigna counseling,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Cigna,cigna counselor,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Cigna,cigna psychologist,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Cigna,cigna mental health,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Cigna,cigna couples therapy,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Cigna,cigna marriage counseling,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Cigna,therapist that accepts cigna,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Cigna,therapists near me that accept cigna,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Cigna,therapy covered by cigna,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Cigna,counselor that accepts cigna,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Cigna,psychologist that accepts cigna,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Humana,humana therapist,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Humana,humana therapy,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Humana,humana counseling,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Humana,humana counselor,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Humana,humana psychologist,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Humana,humana mental health,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Humana,humana couples therapy,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Humana,humana marriage counseling,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Humana,therapist that accepts humana,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Humana,therapists near me that accept humana,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Humana,therapy covered by humana,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Humana,counselor that accepts humana,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Humana,psychologist that accepts humana,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Medicare,medicare therapist,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Medicare,medicare therapy,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Medicare,medicare counseling,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Medicare,medicare counselor,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Medicare,medicare psychologist,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Medicare,medicare mental health,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Medicare,medicare couples therapy,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Medicare,medicare marriage counseling,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Medicare,therapist that accepts medicare,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Medicare,therapists near me that accept medicare,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Medicare,therapy covered by medicare,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Medicare,counselor that accepts medicare,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Medicare,psychologist that accepts medicare,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - UnitedHealthcare & Optum,united healthcare therapist,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - UnitedHealthcare & Optum,united healthcare therapy,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - UnitedHealthcare & Optum,united healthcare counseling,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - UnitedHealthcare & Optum,united healthcare counselor,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - UnitedHealthcare & Optum,united healthcare psychologist,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - UnitedHealthcare & Optum,united healthcare mental health,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - UnitedHealthcare & Optum,united healthcare couples therapy,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - UnitedHealthcare & Optum,united healthcare marriage counseling,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - UnitedHealthcare & Optum,therapist that accepts united healthcare,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - UnitedHealthcare & Optum,therapists near me that accept united healthcare,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - UnitedHealthcare & Optum,therapy covered by united healthcare,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - UnitedHealthcare & Optum,counselor that accepts united healthcare,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - UnitedHealthcare & Optum,psychologist that accepts united healthcare,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - UnitedHealthcare & Optum,unitedhealthcare therapist,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - UnitedHealthcare & Optum,unitedhealthcare therapy,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - UnitedHealthcare & Optum,unitedhealthcare counseling,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - UnitedHealthcare & Optum,unitedhealthcare mental health,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - UnitedHealthcare & Optum,uhc therapist,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - UnitedHealthcare & Optum,uhc therapy,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - UnitedHealthcare & Optum,uhc counseling,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - UnitedHealthcare & Optum,uhc mental health,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - UnitedHealthcare & Optum,optum therapist,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - UnitedHealthcare & Optum,optum therapy,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - UnitedHealthcare & Optum,optum counseling,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - UnitedHealthcare & Optum,optum mental health,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Blue Cross Blue Shield,blue cross blue shield therapist,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Blue Cross Blue Shield,blue cross blue shield therapy,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Blue Cross Blue Shield,blue cross blue shield counseling,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Blue Cross Blue Shield,blue cross blue shield counselor,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Blue Cross Blue Shield,blue cross blue shield psychologist,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Blue Cross Blue Shield,blue cross blue shield mental health,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Blue Cross Blue Shield,blue cross blue shield couples therapy,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Blue Cross Blue Shield,blue cross blue shield marriage counseling,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Blue Cross Blue Shield,therapist that accepts blue cross blue shield,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Blue Cross Blue Shield,therapists near me that accept blue cross blue shield,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Blue Cross Blue Shield,therapy covered by blue cross blue shield,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Blue Cross Blue Shield,counselor that accepts blue cross blue shield,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Blue Cross Blue Shield,psychologist that accepts blue cross blue shield,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Blue Cross Blue Shield,bcbs therapist,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Blue Cross Blue Shield,bcbs therapy,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Blue Cross Blue Shield,bcbs counseling,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Blue Cross Blue Shield,bcbs mental health,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Blue Cross Blue Shield,blue cross therapist,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Blue Cross Blue Shield,blue cross therapy,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Blue Cross Blue Shield,blue cross counseling,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Blue Cross Blue Shield,blue cross mental health,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Blue Cross Blue Shield,anthem therapist,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Blue Cross Blue Shield,anthem therapy,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Blue Cross Blue Shield,anthem counseling,PHRASE
+GGL_NBD_GSE_Geo_Georgia,PH | Ins - Blue Cross Blue Shield,anthem mental health,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Aetna,aetna therapist,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Aetna,aetna therapy,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Aetna,aetna counseling,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Aetna,aetna counselor,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Aetna,aetna psychologist,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Aetna,aetna mental health,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Aetna,aetna couples therapy,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Aetna,aetna marriage counseling,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Aetna,therapist that accepts aetna,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Aetna,therapists near me that accept aetna,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Aetna,therapy covered by aetna,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Aetna,counselor that accepts aetna,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Aetna,psychologist that accepts aetna,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Cigna,cigna therapist,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Cigna,cigna therapy,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Cigna,cigna counseling,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Cigna,cigna counselor,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Cigna,cigna psychologist,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Cigna,cigna mental health,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Cigna,cigna couples therapy,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Cigna,cigna marriage counseling,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Cigna,therapist that accepts cigna,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Cigna,therapists near me that accept cigna,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Cigna,therapy covered by cigna,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Cigna,counselor that accepts cigna,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Cigna,psychologist that accepts cigna,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Humana,humana therapist,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Humana,humana therapy,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Humana,humana counseling,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Humana,humana counselor,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Humana,humana psychologist,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Humana,humana mental health,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Humana,humana couples therapy,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Humana,humana marriage counseling,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Humana,therapist that accepts humana,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Humana,therapists near me that accept humana,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Humana,therapy covered by humana,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Humana,counselor that accepts humana,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Humana,psychologist that accepts humana,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Medicare,medicare therapist,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Medicare,medicare therapy,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Medicare,medicare counseling,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Medicare,medicare counselor,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Medicare,medicare psychologist,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Medicare,medicare mental health,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Medicare,medicare couples therapy,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Medicare,medicare marriage counseling,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Medicare,therapist that accepts medicare,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Medicare,therapists near me that accept medicare,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Medicare,therapy covered by medicare,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Medicare,counselor that accepts medicare,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Medicare,psychologist that accepts medicare,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - UnitedHealthcare & Optum,united healthcare therapist,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - UnitedHealthcare & Optum,united healthcare therapy,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - UnitedHealthcare & Optum,united healthcare counseling,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - UnitedHealthcare & Optum,united healthcare counselor,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - UnitedHealthcare & Optum,united healthcare psychologist,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - UnitedHealthcare & Optum,united healthcare mental health,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - UnitedHealthcare & Optum,united healthcare couples therapy,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - UnitedHealthcare & Optum,united healthcare marriage counseling,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - UnitedHealthcare & Optum,therapist that accepts united healthcare,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - UnitedHealthcare & Optum,therapists near me that accept united healthcare,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - UnitedHealthcare & Optum,therapy covered by united healthcare,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - UnitedHealthcare & Optum,counselor that accepts united healthcare,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - UnitedHealthcare & Optum,psychologist that accepts united healthcare,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - UnitedHealthcare & Optum,unitedhealthcare therapist,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - UnitedHealthcare & Optum,unitedhealthcare therapy,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - UnitedHealthcare & Optum,unitedhealthcare counseling,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - UnitedHealthcare & Optum,unitedhealthcare mental health,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - UnitedHealthcare & Optum,uhc therapist,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - UnitedHealthcare & Optum,uhc therapy,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - UnitedHealthcare & Optum,uhc counseling,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - UnitedHealthcare & Optum,uhc mental health,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - UnitedHealthcare & Optum,optum therapist,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - UnitedHealthcare & Optum,optum therapy,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - UnitedHealthcare & Optum,optum counseling,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - UnitedHealthcare & Optum,optum mental health,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Blue Cross Blue Shield,blue cross blue shield therapist,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Blue Cross Blue Shield,blue cross blue shield therapy,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Blue Cross Blue Shield,blue cross blue shield counseling,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Blue Cross Blue Shield,blue cross blue shield counselor,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Blue Cross Blue Shield,blue cross blue shield psychologist,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Blue Cross Blue Shield,blue cross blue shield mental health,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Blue Cross Blue Shield,blue cross blue shield couples therapy,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Blue Cross Blue Shield,blue cross blue shield marriage counseling,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Blue Cross Blue Shield,therapist that accepts blue cross blue shield,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Blue Cross Blue Shield,therapists near me that accept blue cross blue shield,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Blue Cross Blue Shield,therapy covered by blue cross blue shield,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Blue Cross Blue Shield,counselor that accepts blue cross blue shield,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Blue Cross Blue Shield,psychologist that accepts blue cross blue shield,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Blue Cross Blue Shield,bcbs therapist,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Blue Cross Blue Shield,bcbs therapy,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Blue Cross Blue Shield,bcbs counseling,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Blue Cross Blue Shield,bcbs mental health,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Blue Cross Blue Shield,blue cross therapist,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Blue Cross Blue Shield,blue cross therapy,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Blue Cross Blue Shield,blue cross counseling,PHRASE
+GGL_NBD_GSE_Geo_Massachusetts,PH | Ins - Blue Cross Blue Shield,blue cross mental health,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Aetna,aetna therapist,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Aetna,aetna therapy,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Aetna,aetna counseling,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Aetna,aetna counselor,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Aetna,aetna psychologist,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Aetna,aetna mental health,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Aetna,aetna couples therapy,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Aetna,aetna marriage counseling,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Aetna,therapist that accepts aetna,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Aetna,therapists near me that accept aetna,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Aetna,therapy covered by aetna,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Aetna,counselor that accepts aetna,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Aetna,psychologist that accepts aetna,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Cigna,cigna therapist,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Cigna,cigna therapy,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Cigna,cigna counseling,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Cigna,cigna counselor,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Cigna,cigna psychologist,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Cigna,cigna mental health,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Cigna,cigna couples therapy,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Cigna,cigna marriage counseling,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Cigna,therapist that accepts cigna,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Cigna,therapists near me that accept cigna,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Cigna,therapy covered by cigna,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Cigna,counselor that accepts cigna,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Cigna,psychologist that accepts cigna,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Humana,humana therapist,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Humana,humana therapy,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Humana,humana counseling,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Humana,humana counselor,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Humana,humana psychologist,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Humana,humana mental health,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Humana,humana couples therapy,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Humana,humana marriage counseling,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Humana,therapist that accepts humana,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Humana,therapists near me that accept humana,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Humana,therapy covered by humana,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Humana,counselor that accepts humana,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Humana,psychologist that accepts humana,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Medicare,medicare therapist,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Medicare,medicare therapy,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Medicare,medicare counseling,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Medicare,medicare counselor,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Medicare,medicare psychologist,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Medicare,medicare mental health,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Medicare,medicare couples therapy,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Medicare,medicare marriage counseling,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Medicare,therapist that accepts medicare,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Medicare,therapists near me that accept medicare,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Medicare,therapy covered by medicare,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Medicare,counselor that accepts medicare,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Medicare,psychologist that accepts medicare,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - UnitedHealthcare & Optum,united healthcare therapist,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - UnitedHealthcare & Optum,united healthcare therapy,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - UnitedHealthcare & Optum,united healthcare counseling,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - UnitedHealthcare & Optum,united healthcare counselor,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - UnitedHealthcare & Optum,united healthcare psychologist,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - UnitedHealthcare & Optum,united healthcare mental health,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - UnitedHealthcare & Optum,united healthcare couples therapy,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - UnitedHealthcare & Optum,united healthcare marriage counseling,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - UnitedHealthcare & Optum,therapist that accepts united healthcare,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - UnitedHealthcare & Optum,therapists near me that accept united healthcare,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - UnitedHealthcare & Optum,therapy covered by united healthcare,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - UnitedHealthcare & Optum,counselor that accepts united healthcare,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - UnitedHealthcare & Optum,psychologist that accepts united healthcare,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - UnitedHealthcare & Optum,unitedhealthcare therapist,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - UnitedHealthcare & Optum,unitedhealthcare therapy,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - UnitedHealthcare & Optum,unitedhealthcare counseling,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - UnitedHealthcare & Optum,unitedhealthcare mental health,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - UnitedHealthcare & Optum,uhc therapist,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - UnitedHealthcare & Optum,uhc therapy,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - UnitedHealthcare & Optum,uhc counseling,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - UnitedHealthcare & Optum,uhc mental health,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - UnitedHealthcare & Optum,optum therapist,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - UnitedHealthcare & Optum,optum therapy,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - UnitedHealthcare & Optum,optum counseling,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - UnitedHealthcare & Optum,optum mental health,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Blue Cross Blue Shield,blue cross blue shield therapist,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Blue Cross Blue Shield,blue cross blue shield therapy,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Blue Cross Blue Shield,blue cross blue shield counseling,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Blue Cross Blue Shield,blue cross blue shield counselor,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Blue Cross Blue Shield,blue cross blue shield psychologist,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Blue Cross Blue Shield,blue cross blue shield mental health,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Blue Cross Blue Shield,blue cross blue shield couples therapy,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Blue Cross Blue Shield,blue cross blue shield marriage counseling,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Blue Cross Blue Shield,therapist that accepts blue cross blue shield,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Blue Cross Blue Shield,therapists near me that accept blue cross blue shield,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Blue Cross Blue Shield,therapy covered by blue cross blue shield,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Blue Cross Blue Shield,counselor that accepts blue cross blue shield,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Blue Cross Blue Shield,psychologist that accepts blue cross blue shield,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Blue Cross Blue Shield,bcbs therapist,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Blue Cross Blue Shield,bcbs therapy,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Blue Cross Blue Shield,bcbs counseling,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Blue Cross Blue Shield,bcbs mental health,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Blue Cross Blue Shield,blue cross therapist,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Blue Cross Blue Shield,blue cross therapy,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Blue Cross Blue Shield,blue cross counseling,PHRASE
+GGL_NBD_GSE_Geo_Michigan,PH | Ins - Blue Cross Blue Shield,blue cross mental health,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Aetna,aetna therapist,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Aetna,aetna therapy,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Aetna,aetna counseling,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Aetna,aetna counselor,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Aetna,aetna psychologist,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Aetna,aetna mental health,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Aetna,aetna couples therapy,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Aetna,aetna marriage counseling,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Aetna,therapist that accepts aetna,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Aetna,therapists near me that accept aetna,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Aetna,therapy covered by aetna,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Aetna,counselor that accepts aetna,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Aetna,psychologist that accepts aetna,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Cigna,cigna therapist,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Cigna,cigna therapy,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Cigna,cigna counseling,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Cigna,cigna counselor,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Cigna,cigna psychologist,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Cigna,cigna mental health,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Cigna,cigna couples therapy,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Cigna,cigna marriage counseling,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Cigna,therapist that accepts cigna,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Cigna,therapists near me that accept cigna,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Cigna,therapy covered by cigna,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Cigna,counselor that accepts cigna,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Cigna,psychologist that accepts cigna,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Humana,humana therapist,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Humana,humana therapy,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Humana,humana counseling,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Humana,humana counselor,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Humana,humana psychologist,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Humana,humana mental health,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Humana,humana couples therapy,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Humana,humana marriage counseling,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Humana,therapist that accepts humana,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Humana,therapists near me that accept humana,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Humana,therapy covered by humana,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Humana,counselor that accepts humana,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Humana,psychologist that accepts humana,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Medicare,medicare therapist,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Medicare,medicare therapy,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Medicare,medicare counseling,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Medicare,medicare counselor,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Medicare,medicare psychologist,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Medicare,medicare mental health,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Medicare,medicare couples therapy,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Medicare,medicare marriage counseling,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Medicare,therapist that accepts medicare,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Medicare,therapists near me that accept medicare,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Medicare,therapy covered by medicare,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Medicare,counselor that accepts medicare,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Medicare,psychologist that accepts medicare,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - UnitedHealthcare & Optum,united healthcare therapist,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - UnitedHealthcare & Optum,united healthcare therapy,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - UnitedHealthcare & Optum,united healthcare counseling,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - UnitedHealthcare & Optum,united healthcare counselor,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - UnitedHealthcare & Optum,united healthcare psychologist,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - UnitedHealthcare & Optum,united healthcare mental health,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - UnitedHealthcare & Optum,united healthcare couples therapy,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - UnitedHealthcare & Optum,united healthcare marriage counseling,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - UnitedHealthcare & Optum,therapist that accepts united healthcare,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - UnitedHealthcare & Optum,therapists near me that accept united healthcare,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - UnitedHealthcare & Optum,therapy covered by united healthcare,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - UnitedHealthcare & Optum,counselor that accepts united healthcare,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - UnitedHealthcare & Optum,psychologist that accepts united healthcare,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - UnitedHealthcare & Optum,unitedhealthcare therapist,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - UnitedHealthcare & Optum,unitedhealthcare therapy,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - UnitedHealthcare & Optum,unitedhealthcare counseling,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - UnitedHealthcare & Optum,unitedhealthcare mental health,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - UnitedHealthcare & Optum,uhc therapist,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - UnitedHealthcare & Optum,uhc therapy,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - UnitedHealthcare & Optum,uhc counseling,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - UnitedHealthcare & Optum,uhc mental health,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - UnitedHealthcare & Optum,optum therapist,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - UnitedHealthcare & Optum,optum therapy,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - UnitedHealthcare & Optum,optum counseling,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - UnitedHealthcare & Optum,optum mental health,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Blue Cross Blue Shield,blue cross blue shield therapist,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Blue Cross Blue Shield,blue cross blue shield therapy,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Blue Cross Blue Shield,blue cross blue shield counseling,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Blue Cross Blue Shield,blue cross blue shield counselor,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Blue Cross Blue Shield,blue cross blue shield psychologist,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Blue Cross Blue Shield,blue cross blue shield mental health,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Blue Cross Blue Shield,blue cross blue shield couples therapy,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Blue Cross Blue Shield,blue cross blue shield marriage counseling,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Blue Cross Blue Shield,therapist that accepts blue cross blue shield,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Blue Cross Blue Shield,therapists near me that accept blue cross blue shield,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Blue Cross Blue Shield,therapy covered by blue cross blue shield,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Blue Cross Blue Shield,counselor that accepts blue cross blue shield,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Blue Cross Blue Shield,psychologist that accepts blue cross blue shield,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Blue Cross Blue Shield,bcbs therapist,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Blue Cross Blue Shield,bcbs therapy,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Blue Cross Blue Shield,bcbs counseling,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Blue Cross Blue Shield,bcbs mental health,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Blue Cross Blue Shield,blue cross therapist,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Blue Cross Blue Shield,blue cross therapy,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Blue Cross Blue Shield,blue cross counseling,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Blue Cross Blue Shield,blue cross mental health,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Blue Cross Blue Shield,anthem therapist,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Blue Cross Blue Shield,anthem therapy,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Blue Cross Blue Shield,anthem counseling,PHRASE
+GGL_NBD_GSE_Geo_Virginia,PH | Ins - Blue Cross Blue Shield,anthem mental health,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Aetna,aetna therapist,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Aetna,aetna therapy,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Aetna,aetna counseling,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Aetna,aetna counselor,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Aetna,aetna psychologist,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Aetna,aetna mental health,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Aetna,aetna couples therapy,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Aetna,aetna marriage counseling,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Aetna,therapist that accepts aetna,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Aetna,therapists near me that accept aetna,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Aetna,therapy covered by aetna,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Aetna,counselor that accepts aetna,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Aetna,psychologist that accepts aetna,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Cigna,cigna therapist,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Cigna,cigna therapy,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Cigna,cigna counseling,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Cigna,cigna counselor,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Cigna,cigna psychologist,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Cigna,cigna mental health,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Cigna,cigna couples therapy,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Cigna,cigna marriage counseling,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Cigna,therapist that accepts cigna,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Cigna,therapists near me that accept cigna,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Cigna,therapy covered by cigna,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Cigna,counselor that accepts cigna,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Cigna,psychologist that accepts cigna,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Humana,humana therapist,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Humana,humana therapy,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Humana,humana counseling,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Humana,humana counselor,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Humana,humana psychologist,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Humana,humana mental health,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Humana,humana couples therapy,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Humana,humana marriage counseling,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Humana,therapist that accepts humana,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Humana,therapists near me that accept humana,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Humana,therapy covered by humana,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Humana,counselor that accepts humana,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Humana,psychologist that accepts humana,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Medicare,medicare therapist,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Medicare,medicare therapy,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Medicare,medicare counseling,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Medicare,medicare counselor,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Medicare,medicare psychologist,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Medicare,medicare mental health,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Medicare,medicare couples therapy,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Medicare,medicare marriage counseling,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Medicare,therapist that accepts medicare,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Medicare,therapists near me that accept medicare,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Medicare,therapy covered by medicare,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Medicare,counselor that accepts medicare,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Medicare,psychologist that accepts medicare,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - UnitedHealthcare & Optum,united healthcare therapist,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - UnitedHealthcare & Optum,united healthcare therapy,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - UnitedHealthcare & Optum,united healthcare counseling,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - UnitedHealthcare & Optum,united healthcare counselor,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - UnitedHealthcare & Optum,united healthcare psychologist,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - UnitedHealthcare & Optum,united healthcare mental health,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - UnitedHealthcare & Optum,united healthcare couples therapy,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - UnitedHealthcare & Optum,united healthcare marriage counseling,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - UnitedHealthcare & Optum,therapist that accepts united healthcare,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - UnitedHealthcare & Optum,therapists near me that accept united healthcare,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - UnitedHealthcare & Optum,therapy covered by united healthcare,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - UnitedHealthcare & Optum,counselor that accepts united healthcare,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - UnitedHealthcare & Optum,psychologist that accepts united healthcare,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - UnitedHealthcare & Optum,unitedhealthcare therapist,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - UnitedHealthcare & Optum,unitedhealthcare therapy,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - UnitedHealthcare & Optum,unitedhealthcare counseling,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - UnitedHealthcare & Optum,unitedhealthcare mental health,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - UnitedHealthcare & Optum,uhc therapist,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - UnitedHealthcare & Optum,uhc therapy,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - UnitedHealthcare & Optum,uhc counseling,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - UnitedHealthcare & Optum,uhc mental health,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - UnitedHealthcare & Optum,optum therapist,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - UnitedHealthcare & Optum,optum therapy,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - UnitedHealthcare & Optum,optum counseling,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - UnitedHealthcare & Optum,optum mental health,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Blue Cross Blue Shield,blue cross blue shield therapist,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Blue Cross Blue Shield,blue cross blue shield therapy,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Blue Cross Blue Shield,blue cross blue shield counseling,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Blue Cross Blue Shield,blue cross blue shield counselor,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Blue Cross Blue Shield,blue cross blue shield psychologist,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Blue Cross Blue Shield,blue cross blue shield mental health,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Blue Cross Blue Shield,blue cross blue shield couples therapy,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Blue Cross Blue Shield,blue cross blue shield marriage counseling,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Blue Cross Blue Shield,therapist that accepts blue cross blue shield,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Blue Cross Blue Shield,therapists near me that accept blue cross blue shield,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Blue Cross Blue Shield,therapy covered by blue cross blue shield,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Blue Cross Blue Shield,counselor that accepts blue cross blue shield,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Blue Cross Blue Shield,psychologist that accepts blue cross blue shield,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Blue Cross Blue Shield,bcbs therapist,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Blue Cross Blue Shield,bcbs therapy,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Blue Cross Blue Shield,bcbs counseling,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Blue Cross Blue Shield,bcbs mental health,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Blue Cross Blue Shield,blue cross therapist,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Blue Cross Blue Shield,blue cross therapy,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Blue Cross Blue Shield,blue cross counseling,PHRASE
+GGL_NBD_GSE_Geo_Texas,PH | Ins - Blue Cross Blue Shield,blue cross mental health,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Aetna,aetna therapist,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Aetna,aetna therapy,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Aetna,aetna counseling,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Aetna,aetna counselor,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Aetna,aetna psychologist,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Aetna,aetna mental health,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Aetna,aetna couples therapy,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Aetna,aetna marriage counseling,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Aetna,therapist that accepts aetna,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Aetna,therapists near me that accept aetna,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Aetna,therapy covered by aetna,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Aetna,counselor that accepts aetna,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Aetna,psychologist that accepts aetna,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Cigna,cigna therapist,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Cigna,cigna therapy,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Cigna,cigna counseling,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Cigna,cigna counselor,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Cigna,cigna psychologist,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Cigna,cigna mental health,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Cigna,cigna couples therapy,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Cigna,cigna marriage counseling,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Cigna,therapist that accepts cigna,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Cigna,therapists near me that accept cigna,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Cigna,therapy covered by cigna,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Cigna,counselor that accepts cigna,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Cigna,psychologist that accepts cigna,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Humana,humana therapist,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Humana,humana therapy,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Humana,humana counseling,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Humana,humana counselor,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Humana,humana psychologist,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Humana,humana mental health,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Humana,humana couples therapy,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Humana,humana marriage counseling,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Humana,therapist that accepts humana,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Humana,therapists near me that accept humana,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Humana,therapy covered by humana,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Humana,counselor that accepts humana,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Humana,psychologist that accepts humana,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Medicare,medicare therapist,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Medicare,medicare therapy,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Medicare,medicare counseling,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Medicare,medicare counselor,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Medicare,medicare psychologist,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Medicare,medicare mental health,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Medicare,medicare couples therapy,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Medicare,medicare marriage counseling,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Medicare,therapist that accepts medicare,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Medicare,therapists near me that accept medicare,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Medicare,therapy covered by medicare,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Medicare,counselor that accepts medicare,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Medicare,psychologist that accepts medicare,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - UnitedHealthcare & Optum,united healthcare therapist,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - UnitedHealthcare & Optum,united healthcare therapy,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - UnitedHealthcare & Optum,united healthcare counseling,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - UnitedHealthcare & Optum,united healthcare counselor,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - UnitedHealthcare & Optum,united healthcare psychologist,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - UnitedHealthcare & Optum,united healthcare mental health,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - UnitedHealthcare & Optum,united healthcare couples therapy,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - UnitedHealthcare & Optum,united healthcare marriage counseling,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - UnitedHealthcare & Optum,therapist that accepts united healthcare,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - UnitedHealthcare & Optum,therapists near me that accept united healthcare,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - UnitedHealthcare & Optum,therapy covered by united healthcare,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - UnitedHealthcare & Optum,counselor that accepts united healthcare,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - UnitedHealthcare & Optum,psychologist that accepts united healthcare,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - UnitedHealthcare & Optum,unitedhealthcare therapist,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - UnitedHealthcare & Optum,unitedhealthcare therapy,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - UnitedHealthcare & Optum,unitedhealthcare counseling,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - UnitedHealthcare & Optum,unitedhealthcare mental health,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - UnitedHealthcare & Optum,uhc therapist,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - UnitedHealthcare & Optum,uhc therapy,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - UnitedHealthcare & Optum,uhc counseling,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - UnitedHealthcare & Optum,uhc mental health,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - UnitedHealthcare & Optum,optum therapist,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - UnitedHealthcare & Optum,optum therapy,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - UnitedHealthcare & Optum,optum counseling,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - UnitedHealthcare & Optum,optum mental health,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Blue Cross Blue Shield,blue cross blue shield therapist,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Blue Cross Blue Shield,blue cross blue shield therapy,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Blue Cross Blue Shield,blue cross blue shield counseling,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Blue Cross Blue Shield,blue cross blue shield counselor,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Blue Cross Blue Shield,blue cross blue shield psychologist,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Blue Cross Blue Shield,blue cross blue shield mental health,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Blue Cross Blue Shield,blue cross blue shield couples therapy,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Blue Cross Blue Shield,blue cross blue shield marriage counseling,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Blue Cross Blue Shield,therapist that accepts blue cross blue shield,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Blue Cross Blue Shield,therapists near me that accept blue cross blue shield,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Blue Cross Blue Shield,therapy covered by blue cross blue shield,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Blue Cross Blue Shield,counselor that accepts blue cross blue shield,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Blue Cross Blue Shield,psychologist that accepts blue cross blue shield,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Blue Cross Blue Shield,bcbs therapist,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Blue Cross Blue Shield,bcbs therapy,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Blue Cross Blue Shield,bcbs counseling,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Blue Cross Blue Shield,bcbs mental health,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Blue Cross Blue Shield,blue cross therapist,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Blue Cross Blue Shield,blue cross therapy,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Blue Cross Blue Shield,blue cross counseling,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Blue Cross Blue Shield,blue cross mental health,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Blue Cross Blue Shield,highmark therapist,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Blue Cross Blue Shield,highmark therapy,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Blue Cross Blue Shield,highmark counseling,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Blue Cross Blue Shield,highmark mental health,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Blue Cross Blue Shield,independence blue cross therapist,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Blue Cross Blue Shield,independence blue cross therapy,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Blue Cross Blue Shield,independence blue cross counseling,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Blue Cross Blue Shield,independence blue cross mental health,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Blue Cross Blue Shield,capital blue cross therapist,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Blue Cross Blue Shield,capital blue cross therapy,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Blue Cross Blue Shield,capital blue cross counseling,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_Pennsylvania,PH | Ins - Blue Cross Blue Shield,capital blue cross mental health,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Aetna,aetna therapist,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Aetna,aetna therapy,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Aetna,aetna counseling,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Aetna,aetna counselor,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Aetna,aetna psychologist,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Aetna,aetna mental health,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Aetna,aetna couples therapy,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Aetna,aetna marriage counseling,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Aetna,therapist that accepts aetna,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Aetna,therapists near me that accept aetna,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Aetna,therapy covered by aetna,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Aetna,counselor that accepts aetna,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Aetna,psychologist that accepts aetna,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Cigna,cigna therapist,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Cigna,cigna therapy,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Cigna,cigna counseling,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Cigna,cigna counselor,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Cigna,cigna psychologist,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Cigna,cigna mental health,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Cigna,cigna couples therapy,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Cigna,cigna marriage counseling,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Cigna,therapist that accepts cigna,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Cigna,therapists near me that accept cigna,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Cigna,therapy covered by cigna,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Cigna,counselor that accepts cigna,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Cigna,psychologist that accepts cigna,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Humana,humana therapist,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Humana,humana therapy,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Humana,humana counseling,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Humana,humana counselor,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Humana,humana psychologist,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Humana,humana mental health,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Humana,humana couples therapy,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Humana,humana marriage counseling,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Humana,therapist that accepts humana,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Humana,therapists near me that accept humana,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Humana,therapy covered by humana,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Humana,counselor that accepts humana,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Humana,psychologist that accepts humana,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Medicare,medicare therapist,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Medicare,medicare therapy,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Medicare,medicare counseling,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Medicare,medicare counselor,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Medicare,medicare psychologist,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Medicare,medicare mental health,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Medicare,medicare couples therapy,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Medicare,medicare marriage counseling,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Medicare,therapist that accepts medicare,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Medicare,therapists near me that accept medicare,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Medicare,therapy covered by medicare,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Medicare,counselor that accepts medicare,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Medicare,psychologist that accepts medicare,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - UnitedHealthcare & Optum,united healthcare therapist,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - UnitedHealthcare & Optum,united healthcare therapy,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - UnitedHealthcare & Optum,united healthcare counseling,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - UnitedHealthcare & Optum,united healthcare counselor,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - UnitedHealthcare & Optum,united healthcare psychologist,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - UnitedHealthcare & Optum,united healthcare mental health,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - UnitedHealthcare & Optum,united healthcare couples therapy,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - UnitedHealthcare & Optum,united healthcare marriage counseling,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - UnitedHealthcare & Optum,therapist that accepts united healthcare,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - UnitedHealthcare & Optum,therapists near me that accept united healthcare,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - UnitedHealthcare & Optum,therapy covered by united healthcare,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - UnitedHealthcare & Optum,counselor that accepts united healthcare,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - UnitedHealthcare & Optum,psychologist that accepts united healthcare,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - UnitedHealthcare & Optum,unitedhealthcare therapist,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - UnitedHealthcare & Optum,unitedhealthcare therapy,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - UnitedHealthcare & Optum,unitedhealthcare counseling,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - UnitedHealthcare & Optum,unitedhealthcare mental health,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - UnitedHealthcare & Optum,uhc therapist,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - UnitedHealthcare & Optum,uhc therapy,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - UnitedHealthcare & Optum,uhc counseling,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - UnitedHealthcare & Optum,uhc mental health,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - UnitedHealthcare & Optum,optum therapist,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - UnitedHealthcare & Optum,optum therapy,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - UnitedHealthcare & Optum,optum counseling,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - UnitedHealthcare & Optum,optum mental health,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Blue Cross Blue Shield,blue cross blue shield therapist,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Blue Cross Blue Shield,blue cross blue shield therapy,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Blue Cross Blue Shield,blue cross blue shield counseling,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Blue Cross Blue Shield,blue cross blue shield counselor,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Blue Cross Blue Shield,blue cross blue shield psychologist,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Blue Cross Blue Shield,blue cross blue shield mental health,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Blue Cross Blue Shield,blue cross blue shield couples therapy,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Blue Cross Blue Shield,blue cross blue shield marriage counseling,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Blue Cross Blue Shield,therapist that accepts blue cross blue shield,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Blue Cross Blue Shield,therapists near me that accept blue cross blue shield,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Blue Cross Blue Shield,therapy covered by blue cross blue shield,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Blue Cross Blue Shield,counselor that accepts blue cross blue shield,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Blue Cross Blue Shield,psychologist that accepts blue cross blue shield,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Blue Cross Blue Shield,bcbs therapist,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Blue Cross Blue Shield,bcbs therapy,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Blue Cross Blue Shield,bcbs counseling,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Blue Cross Blue Shield,bcbs mental health,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Blue Cross Blue Shield,blue cross therapist,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Blue Cross Blue Shield,blue cross therapy,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Blue Cross Blue Shield,blue cross counseling,PHRASE
+GGL_NBD_GSE_BroadMatch_South Carolina,PH | Ins - Blue Cross Blue Shield,blue cross mental health,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Aetna,aetna therapist,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Aetna,aetna therapy,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Aetna,aetna counseling,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Aetna,aetna counselor,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Aetna,aetna psychologist,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Aetna,aetna mental health,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Aetna,aetna couples therapy,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Aetna,aetna marriage counseling,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Aetna,therapist that accepts aetna,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Aetna,therapists near me that accept aetna,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Aetna,therapy covered by aetna,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Aetna,counselor that accepts aetna,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Aetna,psychologist that accepts aetna,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Cigna,cigna therapist,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Cigna,cigna therapy,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Cigna,cigna counseling,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Cigna,cigna counselor,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Cigna,cigna psychologist,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Cigna,cigna mental health,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Cigna,cigna couples therapy,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Cigna,cigna marriage counseling,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Cigna,therapist that accepts cigna,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Cigna,therapists near me that accept cigna,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Cigna,therapy covered by cigna,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Cigna,counselor that accepts cigna,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Cigna,psychologist that accepts cigna,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Humana,humana therapist,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Humana,humana therapy,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Humana,humana counseling,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Humana,humana counselor,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Humana,humana psychologist,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Humana,humana mental health,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Humana,humana couples therapy,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Humana,humana marriage counseling,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Humana,therapist that accepts humana,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Humana,therapists near me that accept humana,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Humana,therapy covered by humana,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Humana,counselor that accepts humana,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Humana,psychologist that accepts humana,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Medicare,medicare therapist,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Medicare,medicare therapy,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Medicare,medicare counseling,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Medicare,medicare counselor,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Medicare,medicare psychologist,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Medicare,medicare mental health,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Medicare,medicare couples therapy,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Medicare,medicare marriage counseling,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Medicare,therapist that accepts medicare,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Medicare,therapists near me that accept medicare,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Medicare,therapy covered by medicare,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Medicare,counselor that accepts medicare,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Medicare,psychologist that accepts medicare,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - UnitedHealthcare & Optum,united healthcare therapist,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - UnitedHealthcare & Optum,united healthcare therapy,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - UnitedHealthcare & Optum,united healthcare counseling,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - UnitedHealthcare & Optum,united healthcare counselor,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - UnitedHealthcare & Optum,united healthcare psychologist,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - UnitedHealthcare & Optum,united healthcare mental health,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - UnitedHealthcare & Optum,united healthcare couples therapy,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - UnitedHealthcare & Optum,united healthcare marriage counseling,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - UnitedHealthcare & Optum,therapist that accepts united healthcare,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - UnitedHealthcare & Optum,therapists near me that accept united healthcare,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - UnitedHealthcare & Optum,therapy covered by united healthcare,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - UnitedHealthcare & Optum,counselor that accepts united healthcare,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - UnitedHealthcare & Optum,psychologist that accepts united healthcare,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - UnitedHealthcare & Optum,unitedhealthcare therapist,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - UnitedHealthcare & Optum,unitedhealthcare therapy,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - UnitedHealthcare & Optum,unitedhealthcare counseling,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - UnitedHealthcare & Optum,unitedhealthcare mental health,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - UnitedHealthcare & Optum,uhc therapist,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - UnitedHealthcare & Optum,uhc therapy,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - UnitedHealthcare & Optum,uhc counseling,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - UnitedHealthcare & Optum,uhc mental health,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - UnitedHealthcare & Optum,optum therapist,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - UnitedHealthcare & Optum,optum therapy,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - UnitedHealthcare & Optum,optum counseling,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - UnitedHealthcare & Optum,optum mental health,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Blue Cross Blue Shield,blue cross blue shield therapist,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Blue Cross Blue Shield,blue cross blue shield therapy,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Blue Cross Blue Shield,blue cross blue shield counseling,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Blue Cross Blue Shield,blue cross blue shield counselor,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Blue Cross Blue Shield,blue cross blue shield psychologist,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Blue Cross Blue Shield,blue cross blue shield mental health,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Blue Cross Blue Shield,blue cross blue shield couples therapy,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Blue Cross Blue Shield,blue cross blue shield marriage counseling,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Blue Cross Blue Shield,therapist that accepts blue cross blue shield,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Blue Cross Blue Shield,therapists near me that accept blue cross blue shield,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Blue Cross Blue Shield,therapy covered by blue cross blue shield,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Blue Cross Blue Shield,counselor that accepts blue cross blue shield,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Blue Cross Blue Shield,psychologist that accepts blue cross blue shield,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Blue Cross Blue Shield,bcbs therapist,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Blue Cross Blue Shield,bcbs therapy,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Blue Cross Blue Shield,bcbs counseling,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Blue Cross Blue Shield,bcbs mental health,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Blue Cross Blue Shield,blue cross therapist,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Blue Cross Blue Shield,blue cross therapy,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Blue Cross Blue Shield,blue cross counseling,PHRASE
+GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina,PH | Ins - Blue Cross Blue Shield,blue cross mental health,PHRASE
