@@ -277,6 +277,13 @@ Goal: lower CPA by cutting search terms that don't qualify. Based on 30 days of 
   - Named "clinic" practices with 0 bk, as EXACT: 97 psych terms ($1,097) and 73 therapy terms ($674). A PHRASE "clinic" negative would block "adhd/mental health clinic near me", which booked.
   - Not proposed: "associates" (psych $226 CPB, therapy $426) and "pllc" (~$400).
 
+## Practice-name phrase negatives (2026-12-08, via API, Tom approved)
+- APPLIED: campaign-level PHRASE "and wellness" on all 22 enabled non-brand therapy campaigns. No enabled keyword contains the phrase, so it doesn't block any of our own keywords.
+- APPLIED: PHRASE "psychiatric services" on 3 psych campaigns: ExactMatch_Tier 1_PsychMedication, Region_PsychMedication_LC and PMAX_Psychiatry.
+  - Also added to ExactMatch_Tier 2_PsychMedication, then removed right away, because that campaign bids on "psychiatric services near me".
+  - Geo campaigns also have "psychiatric services" keywords. They are therapy-typed, so they got only "and wellness".
+- Evidence (30 days): "psychiatric services" $479, 0 Bookings*; "and wellness" $435, 0 Bookings*. The named-clinic exact list in docs/drafts/ is still not applied.
+
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.
 - CPB is flat across distance: $245-$273 in every band (Event 1-only CPB also flat, $760-$1,200, no trend). Same pattern for PMax and Search separately.
