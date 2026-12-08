@@ -294,6 +294,19 @@ Scope: the 6 enabled insurance ad groups. Payers - Insurance in Geo_Florida, Geo
   - Person names, about 590 terms and $198, and street addresses and phone numbers, 34 terms and $36. These may be Thriveworks providers or offices, so Tom should check them against the roster. The list stays in the session scratchpad, not the repo.
 - Michigan and PA PH Ins ad groups are new and small: $41 and $18 so far.
 
+## Insurance ad groups, part 2: the groups missed earlier (2026-12-08, via API, Tom asked)
+- The first pass searched ad-group names for "insurance" and so missed the "PH | Ins - <carrier>" and "Payers - <carrier>" groups. All 28 enabled insurance groups in enabled campaigns are now covered.
+- Remaining 22 groups: 2,021 terms in 30 days; 536 have no therapy word ($182, 0 Bookings*).
+- APPLIED: 340 more campaign EXACT negatives for insurance-only searches. Texas 124, Tier 1 Phrase 121, Region Psych 61, Virginia 19, Florida 11, Georgia 4.
+  - Kept: Aetna "resources for living" (its EAP), "united healthcare calm", headway, and person/org names.
+  - Total across both passes: 479.
+- Where the insurance groups are:
+  - Tier 1 Phrase, built Nov 30: PH | Ins - Aetna, Cigna, Humana, UnitedHealthcare & Optum, Blue Cross Blue Shield. "PH | Ins - BCBS regional plans" (Anthem, Florida Blue, Highmark, CareFirst, Horizon, IBX) was created but never enabled.
+  - Tier 1 Phrase has no groups for Medicare, Tricare, Carelon/Lucet, Medicaid plans or the state plans (Sentara, Priority Health...).
+  - MI (Nov 24) and PA (Dec 4) each got one combined "PH | Ins - Insurance & Carriers" group, not one per carrier. MI "EM | Ins" is paused (no exact volume).
+  - Other states keep the older "Payers - X" groups: TX BCBS/Humana/Tricare/Medicare, VA Sentara/CareFirst/Medicare/Insurance, GA Medicare, FL Aetna/Insurance, NC Insurance; plus Region Psych Anthem/Medicare/All, and EM T1-T4 Humana/Tricare/UHC/BCBS.
+  - Per-carrier groups need the in-network carrier list (none in the repo).
+
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.
 - CPB is flat across distance: $245-$273 in every band (Event 1-only CPB also flat, $760-$1,200, no trend). Same pattern for PMax and Search separately.
