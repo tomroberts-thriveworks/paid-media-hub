@@ -358,6 +358,20 @@ Bookings for Dec 7-8 are still filling in (upload lag), so CPBs here run a littl
 - **APPLIED 2026-12-09 via API (Tom approved):** 135 more ad-group phrase negatives (85 other-group words, 29 generic, 14 location, 7 costly), covering $135 of Dec 8-9 visible spend. Same rules as Dec 7: never the group's own keyword words, price words or anything that booked. List: scratchpad ph/plan2.json. Then removed "men" from PH | Spec - Anger Management (Tom: keep men's anger management), so 134 remain.
 - Phrase on the tCPA portfolio: impressions down from ~48-54K/day (Dec 3-4) to ~15K (Dec 7-8); spend ~$2K/day.
 
+## Restructured states: spend check, Michigan tCPA raise, campaigns still on account goals (2026-12-09)
+- Weekday spend per day, pre-restructure (Nov 2-20) vs after (Dec 7-9):
+  - Michigan: ~$590-1,085 down to ~$354 (budget $2,000). CPB ~$212. Search IS 24%, 76% lost to rank.
+  - Pennsylvania: ~$1,130-1,690 vs ~$1,437 (budget $1,600). CPB ~$499 (Dec 7-9 bookings still filling in). 76% lost to rank.
+- **APPLIED via API (Tom: raise tCPAs if spend hasn't increased):** Michigan campaign tCPA $200 -> $240; 8 EM ad-group tCPAs $240 -> $290. PH groups use the campaign target.
+  - Pennsylvania held: spend is back near pre-Thanksgiving levels and close to budget.
+  - Michigan's EM groups also lose exact auctions to EM T1 (open item: exclude MI/PA from EM T1).
+- Campaigns still bidding on ACCOUNT goals instead of E1+E4 (account default includes Event 1, Phone Call, and CallRail / mobile / smart click-to-calls; Event 4 is not in it):
+  - GGL_NBD_GSE_ExactMatch_Tier 1: $47.9K/30d. Portfolio "EM Tier 1 Only | tCPA | Account Goals", tCPA $50. 970 "conversions", of which 763 are CallRail click-to-calls. E1+E4: 232.8 = $206 CPB.
+  - GGL_NBD_GSE_ExactMatch_Tier 1_PsychMedication: $19.4K. Portfolio "EM Tier 1 Psychiatry | Account Goals", tCPA $38. 470 conversions. E1+E4: 99.4 = $195 CPB.
+  - GGL_NBD_GSE_Geo_Massachusetts: $7.4K. Campaign tCPA $40. 180 conversions. E1+E4: 15 = $490 CPB.
+  - The 4 GGL_NBD_GSE_Geo_USA_Therapy_LC campaigns are also on account goals, but are enabled with $0 spend in 30 days.
+  - Proposed (awaiting Tom): move to custom goal 6454999336 (E1+E4) with E1+E4-based targets. Expect a learning reset.
+
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.
 - CPB is flat across distance: $245-$273 in every band (Event 1-only CPB also flat, $760-$1,200, no trend). Same pattern for PMax and Search separately.
