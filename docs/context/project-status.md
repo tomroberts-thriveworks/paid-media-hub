@@ -328,6 +328,26 @@ Scope: the 6 enabled insurance ad groups. Payers - Insurance in Geo_Florida, Geo
   - Still live in those groups: Tricare West (FL, NC, VA, PA), MI anthem + Priority Health (MI's new BCBS group has no anthem keywords), PA UPMC, generic "insurance" phrases, and FL "caring therapists davie" (a broad keyword with no carrier in an insurance group).
   - Resource names for undo: session scratchpad build/paused_old.json.
 
+## Search-term review: Tier 1 TT campaigns + new MI/PA groups (2026-12-09, Nov 24-Dec 8, read-only)
+Bookings for Dec 7-8 are still filling in (upload lag), so CPBs here run a little high.
+| Scope | Clicks | Spend | Bookings* | CPB | Terms visible |
+|---|---|---|---|---|---|
+| Tier 1 TT Broad | 4,711 | $19,896 | 66.6 | $299 | 41% |
+| Tier 1 TT Phrase | 6,359 | $15,770 | 24.3 | $649 | 30% |
+| Tier 1 TT Virtual (from Dec 1) | 3,391 | $21,124 | 11.7 | $1,803 | 94% |
+| Michigan new EM/PH groups | 272 | $1,921 | 10.0 | $192 | 33% |
+| Pennsylvania new EM/PH groups (from Dec 4) | 414 | $3,703 | 9.6 | $384 | 48% |
+- Search terms are mostly on target. Visible spend on therapy-intent terms: Virtual 94%, Broad ~70%, MI/PA ~85%.
+  - Not yet blocked, zero-booking, non-therapy terms (>=$5): 217 terms, $2,048 in total. These are competitor names, person names and vague mental-health searches.
+  - Phrase had $1,050 on terms that the Dec 7 cleanup now blocks.
+- The CPA problem is Virtual's ad groups, not junk terms:
+  - EM | Apprch - EMDR: $7,262 / 1 Bookings*. "emdr therapy" alone is $5,652 for 1,147 clicks and 0 Bookings*.
+  - EM | Svc - Therapist Near Me: $3,663 / 1 (in-person intent; EM T1 also covers these terms).
+  - EM | Apprch - CBT & DBT: $2,876 / 1.
+  - EM | Svc - Marriage & Couples: $1,848 / 5.7 ($324 CPB).
+  - Dec 8: Virtual spent $4,973 against its $3K budget.
+- Proposed (awaiting Tom): pause Virtual EMDR, CBT & DBT and Therapist Near Me (~$1.7K/day, ~3 Bookings* in 8 days); add exact negatives for clear competitor names (headway, thrivecare, new directions mental health, bluebonnet trails, spindletop, ...). Person names: roster check.
+
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.
 - CPB is flat across distance: $245-$273 in every band (Event 1-only CPB also flat, $760-$1,200, no trend). Same pattern for PMax and Search separately.
