@@ -371,6 +371,9 @@ Bookings for Dec 7-8 are still filling in (upload lag), so CPBs here run a littl
   - GGL_NBD_GSE_Geo_Massachusetts: $7.4K. Campaign tCPA $40. 180 conversions. E1+E4: 15 = $490 CPB.
   - The 4 GGL_NBD_GSE_Geo_USA_Therapy_LC campaigns are also on account goals, but are enabled with $0 spend in 30 days.
   - Proposed (awaiting Tom): move to custom goal 6454999336 (E1+E4) with E1+E4-based targets. Expect a learning reset.
+  - **Tom (2026-12-09): leave EM Tier 1 and EM Tier 1 Psych on account goals for now; change Massachusetts.**
+  - **APPLIED via API:** Geo_Massachusetts moved to campaign-level goal "CG: Event 1 & Event 4" (6454999336); tCPA $40 -> $250 (E1+E4 basis; recent CPB $490, so expect lower spend). Verified.
+  - Note: the repo client always sends partialFailure, which conversionGoalCampaignConfigs:mutate rejects, so this call was sent directly.
 
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.
