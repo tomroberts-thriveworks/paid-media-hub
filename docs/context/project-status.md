@@ -355,7 +355,7 @@ Bookings for Dec 7-8 are still filling in (upload lag), so CPBs here run a littl
   - About 95% of visible spend sits in the ad group whose keywords match the term (city terms in the city group, the service/specialty word in its group).
   - The ~5% flagged were mostly ties between two groups ("children's trauma therapy": Trauma vs Child). No clear misroutes.
   - Terms with words outside the group's keywords: 71% of visible spend, down from 89% on Dec 1-6. Most are harmless (cities, modifiers, the other service word in Loc groups).
-- **APPLIED 2026-12-09 via API (Tom approved):** 135 more ad-group phrase negatives (85 other-group words, 29 generic, 14 location, 7 costly), covering $135 of Dec 8-9 visible spend. Same rules as Dec 7: never the group's own keyword words, price words or anything that booked. List: scratchpad ph/plan2.json.
+- **APPLIED 2026-12-09 via API (Tom approved):** 135 more ad-group phrase negatives (85 other-group words, 29 generic, 14 location, 7 costly), covering $135 of Dec 8-9 visible spend. Same rules as Dec 7: never the group's own keyword words, price words or anything that booked. List: scratchpad ph/plan2.json. Then removed "men" from PH | Spec - Anger Management (Tom: keep men's anger management), so 134 remain.
 - Phrase on the tCPA portfolio: impressions down from ~48-54K/day (Dec 3-4) to ~15K (Dec 7-8); spend ~$2K/day.
 
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
