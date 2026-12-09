@@ -346,6 +346,7 @@ Bookings for Dec 7-8 are still filling in (upload lag), so CPBs here run a littl
   - EM | Apprch - CBT & DBT: $2,876 / 1.
   - EM | Svc - Marriage & Couples: $1,848 / 5.7 ($324 CPB).
   - Dec 8: Virtual spent $4,973 against its $3K budget.
+- **Tom (2026-12-09): hold all Virtual changes; needs more data.** Re-check Virtual by ad group once Dec 9+ bookings are in.
 - Proposed (awaiting Tom): pause Virtual EMDR, CBT & DBT and Therapist Near Me (~$1.7K/day, ~3 Bookings* in 8 days); add exact negatives for clear competitor names (headway, thrivecare, new directions mental health, bluebonnet trails, spindletop, ...). Person names: roster check.
 
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
