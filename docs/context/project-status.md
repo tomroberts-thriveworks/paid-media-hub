@@ -349,6 +349,15 @@ Bookings for Dec 7-8 are still filling in (upload lag), so CPBs here run a littl
 - **Tom (2026-12-09): hold all Virtual changes; needs more data.** Re-check Virtual by ad group once Dec 9+ bookings are in.
 - Proposed (awaiting Tom): pause Virtual EMDR, CBT & DBT and Therapist Near Me (~$1.7K/day, ~3 Bookings* in 8 days); add exact negatives for clear competitor names (headway, thrivecare, new directions mental health, bluebonnet trails, spindletop, ...). Person names: roster check.
 
+## Tier 1 TT Phrase routing check after the Dec 7 cleanup (2026-12-09, read-only)
+- Tom: keep Broad broad for now; for Phrase, make sure search terms land in the right ad groups.
+- Dec 8-9 (Dec 9 partial): $2,897 spend, of which $1,043 has visible search terms.
+  - About 95% of visible spend sits in the ad group whose keywords match the term (city terms in the city group, the service/specialty word in its group).
+  - The ~5% flagged were mostly ties between two groups ("children's trauma therapy": Trauma vs Child). No clear misroutes.
+  - Terms with words outside the group's keywords: 71% of visible spend, down from 89% on Dec 1-6. Most are harmless (cities, modifiers, the other service word in Loc groups).
+- Drafted, not applied: 135 more ad-group phrase negatives (85 other-group words, 29 generic, 14 location, 7 costly) covering $135. Scratchpad ph/plan2.json.
+- Phrase on the tCPA portfolio: impressions down from ~48-54K/day (Dec 3-4) to ~15K (Dec 7-8); spend ~$2K/day.
+
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.
 - CPB is flat across distance: $245-$273 in every band (Event 1-only CPB also flat, $760-$1,200, no trend). Same pattern for PMax and Search separately.
