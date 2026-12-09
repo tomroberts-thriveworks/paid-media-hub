@@ -322,6 +322,11 @@ Scope: the 6 enabled insurance ad groups. Payers - Insurance in Geo_Florida, Geo
   - Pause the old groups for these six carriers: TX Payers - BCBS/Humana/Medicare, FL Payers - Aetna, GA and VA Payers - Medicare.
   - In the combined groups (FL/VA/NC Payers - Insurance, MI/PA PH | Ins - Insurance & Carriers), pause the six-carrier keywords. Their other plans stay live: Tricare, Sentara, CareFirst, Priority Health, UPMC, Florida Blue (FL group; also in the new BCBS group) and generic "insurance".
 - Open: Tier 1 Phrase carrier groups also serve these states (overlap, like EM T1).
+- **2026-12-09, via API (Tom approved): all 55 ads APPROVED, all 55 groups ENABLED.**
+  - Paused 6 old groups: TX Payers - BCBS / Humana / Medicare, FL Payers - Aetna, GA Payers - Medicare, VA Payers - Medicare.
+  - Paused 40 six-carrier keywords in the combined groups: FL Payers - Insurance 14 (incl. 6 Florida Blue), NC Payers - Insurance 4, VA Payers - Insurance 3 (incl. anthem), MI PH | Ins 7, PA PH | Ins 12.
+  - Still live in those groups: Tricare West (FL, NC, VA, PA), MI anthem + Priority Health (MI's new BCBS group has no anthem keywords), PA UPMC, generic "insurance" phrases, and FL "caring therapists davie" (a broad keyword with no carrier in an insurance group).
+  - Resource names for undo: session scratchpad build/paused_old.json.
 
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.
