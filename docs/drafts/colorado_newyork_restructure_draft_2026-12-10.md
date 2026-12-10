@@ -11,8 +11,7 @@ PAUSED and switched on after ad approval. Keyword list: `colorado_newyork_restru
 - 30 groups, 587 keywords: 19 service/specialty, 7 insurance (6 carriers + general; BCBS adds Anthem variants), 5 location:
   Denver Metro (Aurora, Centennial, Littleton, Westminster + Denver suburbs), Boulder & Longmont, Fort Collins/Loveland/
   Greeley, Colorado Springs, Pueblo — covering all 12 CO offices.
-- Bidding: already on the Event 1 + Event 4 goal with tCPA. Proposed: Maximize Conversions, tCPA $250, budget $250/day
-  (was $500; CO TT spend is ~$95/day today across the Tier campaigns).
+- Bidding (Tom, 2026-12-10): Target CPA on the Event 1 + Event 4 goal only (already set), tCPA $250, budget $1,500/day.
 - Exact match: CO carries the "EM Negatives | Exclude on Tier 2 States" list, so exact searches stay with ExactMatch
   Tier 2 (same pattern as TX/FL with EM T1). No EM groups.
 - Old structure: 120+ ad groups, 9 still enabled (Find Therapy, Therapy, Counseling, Couples, Marriage, Psychology,
@@ -24,14 +23,19 @@ PAUSED and switched on after ad approval. Keyword list: `colorado_newyork_restru
 - 26 groups, 523 keywords: 19 service/specialty, 7 insurance (BCBS adds Excellus, Highmark, Anthem, Empire Blue Cross —
   please confirm which NY plans we're in-network with), 1 location: Buffalo (Amherst, Cheektowaga, Tonawanda,
   Williamsville).
-- Bidding must change: currently Target ROAS on the account-default goals. Proposed: switch to the Event 1 + Event 4
-  custom goal (6454999336), Maximize Conversions with no tCPA for the first 2-3 weeks, budget $100/day (was $1,000).
+- Bidding (Tom, 2026-12-10): switch from Target ROAS / account-default goals to Target CPA on the Event 1 + Event 4
+  custom goal (6454999336) only, tCPA $250, budget $1,500/day.
+- Exact match (Tom: NY isn't covered elsewhere, so add top terms as exact): 16 "EM |" groups, ~130 exact keywords taken
+  from ExactMatch Tier 1's top booking/volume non-location keywords (state/city-specific, psych-prescribing and
+  Tricare terms removed). Each EM keyword is added as an exact negative in the matching PH group so exact queries
+  route to the EM group.
 - Nothing else targets NY non-brand, so no overlap; no EM negatives list attached, phrase keywords also catch exact
   queries.
 - Old structure: ~53 enabled legacy groups — pause all at the switch.
 - Tracking ready: pool "Geo_New York" -> 855-524-9221; EXT 804-637-3649 -> 855-601-7195 (attach as call asset).
 
 ## Open questions
-1. Budgets/targets above OK?
-2. NY carriers: which BCBS plans (Excellus / Highmark WNY / Empire-Anthem) and is Medicare accepted in NY?
+1. tCPA $250 for both OK?
+2. NY + CO carriers: check thriveworks.com state dropdown (thriveworks.com is blocked from this environment). Which BCBS
+   plans in NY (Excellus / Highmark WNY / Empire-Anthem), and Medicare in NY/CO?
 3. Colorado: also exclude CO from PMax TalkTherapy Tier 3 Tier 4 ($2.9K / 90d there), or leave PMax alone?
