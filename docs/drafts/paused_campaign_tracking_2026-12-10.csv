@@ -1,0 +1,46 @@
+campaign,campaign_id,spend_12mo,bookings_12mo,cpb_12mo,last_spend_date,callrail_pool,callrail_ext (via call asset),paid_search_mapping_row
+GGL_NBD_GSE_BroadMatch_Tier 1_ Massachusetts,23608393847,98724,313.7,315,2026-10-29,NONE,GGL_NBD_GSE_BroadMatch_Tier 1_Massachusetts- EXT,yes
+GGL_NBD_GSE_BroadMatch_B2B Focus,23613035512,89811,347.0,259,2026-08-24,GGL_NBD_GSE_BroadMatch_B2B Focus,GGL_NBD_GSE_BroadMatch_B2B Focus - EXT,yes
+GGL_NBD_GSE_Geo_Pennsylvania,12173045026,70254,361.2,194,2026-03-10,NONE,NONE,yes
+GGL_NBD_GSE_Geo_New Jersey,17807864120,61463,250.5,245,2026-08-20,Paid Search - GGL - NB Search - NJ,Paid Search - GGL_NBD_GSE_Geo_New Jersey - EXT,yes
+GGL_NBD_GSE_Geo_North Carolina,12079161587,55125,263.4,209,2026-02-18,NONE,NONE,yes
+GGL_NBD_GSE_Geo_California,14069276836,54267,184.3,294,2026-08-20,Paid Search - GGL - NB Search - CA,Paid Search - GGL_NBD_GSE_Geo_California - EXT,yes
+GGL_NBD_GSE_Geo_Illinois,18000999309,46724,168.1,278,2026-08-20,Paid Search - GGL - NB Search - IL,NONE,yes
+GGL_NBD_GSE_BroadMatch_Tier 1_Virginia,23624514876,42854,156.9,273,2026-04-29,NONE,GGL_NBD_GSE_BroadMatch_Tier 1_Virginia - EXT,yes
+GGL_NBD_GSE_Geo_North Carolina_mobile,23469509990,42234,182.5,231,2026-06-16,GGL_NBD_GSE_Geo_North Carolina_mobile-tablet,GGL_NBD_GSE_Geo_North Carolina_mobile-tablet - Call Asset,yes
+GGL_NBD_GSE_Geo_South Carolina,12079161593,34625,162.4,213,2026-04-29,Paid Search - GGL - NB Search - SC,GGL_NBD_GSE_BroadMatch_South Carolina - EXT,yes
+GGL_NBD_DEMANDGEN_TalkTherapy,23811974866,32355,3.0,10785,2026-06-16,GGL_NBD_DEMANDGEN_TalkTherapy,NONE,yes
+GGL_NBD_GSE_Geo_Connecticut,12079161566,26698,113.7,235,2026-08-20,Paid Search - GGL - NB Search - CT,NONE,yes
+GGL_NBD_GSE_Geo_Maryland,12079161575,20845,88.6,235,2026-03-05,Paid Search - GGL - NB Search - MD,NONE,yes
+GGL_NBD_GSE_Geo_Mississippi,17801503630,18076,94.8,191,2026-03-05,Paid Search - GGL - NB Search - MS,NONE,yes
+GGL_NBD_GSE_Geo_Alabama,20925047914,16635,66.4,251,2026-03-06,Paid Search - GGL - NB Search - AL,NONE,yes
+GGL_NBD_GSE_Geo_Colorado,15151357663,16393,64.3,255,2026-08-20,Paid Search - GGL - NB Search - CO,NONE,yes
+GGL_NBD_GSE_ExactMatch_Tier 1_OFFHOURS,23664361335,15099,8.3,1822,2026-05-05,GGL_NBD_GSE_ExactMatch_Tier 1_OFFHOURS,GGL_NBD_GSE_ExactMatch_Tier 1_OFFHOURS - EXT,yes
+GGL_NBD_GSE_Geo_Tennessee,20394222909,14986,69.0,217,2026-03-06,Paid Search - GGL - NB Search - TN,NONE,yes
+GGL_NBD_GSE_Geo_Ohio,12079161590,14181,64.4,220,2026-03-06,Paid Search - GGL - NB Search - OH,NONE,yes
+GGL_NBD_GSE_Geo_Arizona,13923996949,12692,39.0,326,2026-03-05,Paid Search - GGL - NB Search - AZ,NONE,yes
+GGL_NBD_GSE_Geo_Louisiana,20925047923,12506,52.1,240,2026-03-05,Paid Search - GGL - NB Search - LA,NONE,yes
+GGL_NBD_GSE_Geo_Arkansas,17801428524,11587,57.0,203,2026-02-19,Paid Search - GGL - NB Search - AR,NONE,yes
+GGL_NBD_GSE_Geo_Indiana,21102011164,11580,52.3,222,2026-03-05,Paid Search - GGL - NB Search - IN,NONE,yes
+GGL_NBD_GSE_Geo_Washington,21177511392,10224,34.7,294,2026-03-04,NONE,NONE,yes
+GGL_NBD_GSE_Geo_Oklahoma,20925047917,9253,41.0,226,2026-02-19,Paid Search - GGL - NB Search - OK,NONE,yes
+GGL_NBD_GSE_Geo_Missouri,14870492093,8101,32.5,250,2026-02-19,Paid Search - GGL - NB Search - MO,NONE,yes
+GGL_NBD_GSE_ExactMatch_Tier 3 Tier 4_OFFHOURS,23674392958,6666,5.8,1151,2026-05-05,GGL_NBD_GSE_ExactMatch_Tier 3 Tier 4_OFFHOURS,GGL_NBD_GSE_ExactMatch_Tier 3 Tier 4_OFFHOURS - EXT,yes
+GGL_NBD_GSE_ExactMatch_Tier 2_OFFHOURS,23669784923,6592,10.0,662,2026-05-05,GGL_NBD_GSE_ExactMatch_Tier 2_OFFHOURS,GGL_NBD_GSE_ExactMatch_Tier 2_OFFHOURS - EXT,yes
+GGL_NBD_PMAX_TalkTherapy B2B Focus,23588451332,5900,18.2,324,2026-03-16,GGL_NBD_PMAX_TalkTherapy B2B Focus,Paid Search - GGL - NB PMAX B2B - EXT,yes
+GGL_NBD_PMAX_TalkTherapy_Georgia,23510892378,5565,18.7,298,2026-02-20,NONE,Paid Search - GGL - NB PMAX Georgia- EXT (asset paused),yes
+GGL_NBD_GSE_Geo_North Carolina_desktop,23469509993,5067,19.5,260,2026-06-16,GGL_NBD_GSE_Geo_North Carolina_desktop,GGL_NBD_GSE_BroadMatch_Tier 1_North Carolina - EXT,yes
+GGL_NBD_GSE_Geo_Iowa,21833279967,4957,20.8,238,2026-02-19,Paid Search - GGL - NB Search - IA,NONE,yes
+GGL_NBD_GSE_ExactMatch_Tier 1_PsychMedication_OFFHOURS,23674392625,4535,4.1,1119,2026-05-05,GGL_NBD_GSE_ExactMatch_Tier 1_PsychMedication_OFFHOURS,GGL_NBD_GSE_ExactMatch_Tier 1_PsychMedication_OFFHOURS - EXT,yes
+GGL_NBD_GSE_Geo_New Mexico,20935334793,3550,16.0,222,2026-03-04,Paid Search - GGL - NB Search - NM,NONE,yes
+GGL_NBD_GSE_BroadMatch_Tier 1_Georgia,23895276138,3262,11.0,297,2026-06-16,NONE,GGL_NBD_GSE_BroadMatch_Tier 3 Tier 4 - EXT,yes
+GGL_NBD_GSE_Geo_Nevada,20925047920,3161,3.0,1054,2026-02-19,Paid Search - GGL - NB Search - NV,NONE,yes
+GGL_NBD_GSE_Geo_Delaware,20941877750,2986,18.3,163,2026-03-05,Paid Search - GGL - NB Search - DE,NONE,yes
+GGL_NBD_GSE_Geo_Kansas,21843549571,2345,4.0,586,2026-02-19,NONE,NONE,yes
+GGL_NBD_GSE_Psych_GEO_California,22470345054,2338,0,,2026-11-30,NONE,NONE,yes
+GGL_NBD_GSE_ExactMatch_Tier 2_PsychMedication_OFFHOURS,23664360693,1553,3.2,491,2026-05-05,GGL_NBD_GSE_ExactMatch_Tier 2_PsychMedication_OFFHOURS,GGL_NBD_GSE_ExactMatch_Tier 2_PsychMedication_OFFHOURS - EXT,yes
+GGL_NBD_GSE_Geo_Washington DC,20945174803,1471,2.0,736,2026-02-19,Paid Search - GGL - NB Search - DC,NONE,yes
+GGL_NBD_GSE_Geo_Maine,20945175751,1001,5.8,171,2026-03-05,NONE,NONE,yes
+GGL_NBD_GSE_Geo_Kentucky,20925047911,937,1.0,937,2026-02-18,Paid Search - GGL - NB Search - KY,NONE,yes
+GGL_NBD_GSE_Geo_Idaho,22369838556,614,2.0,307,2026-02-19,Paid Search - GGL_NBD_GSE_Geo_Idaho,NONE,yes
+GGL_NBD_GSE_Geo_Hawaii,12169705178,418,1.0,418,2026-02-18,NONE,NONE,yes

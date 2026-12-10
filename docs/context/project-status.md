@@ -404,6 +404,12 @@ Bookings for Dec 7-8 are still filling in (upload lag), so CPBs here run a littl
   - Pending switch on ad approval: enable the 30 new groups; pause all other enabled groups except PH | Ins -* and Payers - Insurance; pause broad "caring therapists davie" in Payers - Insurance. List saved to scratchpad fl/paused_old.json.
 - **Texas switch APPLIED 2026-12-10 ~17:06:** all 31 ads approved; 31 new PH groups enabled; 20 old groups paused (all broad kws with them): Apprch - Christian/DBT/EMDR; Service - Adolescent, Adult, Child/Kid/Pediatric, Child/Psychology, Family, Individual, Marriage, Near Me, Psychology, Relationship, Teen, Therapy; Special - Anxiety, Grief/Loss, LGBTQ, Men, Trauma. PH | Ins groups and Payers - Tricare kept. Reversal list: scratchpad tx/paused_old.json. Judge from ~Dec 17 vs $250 CPB.
 
+## Call-tracking audit + NICE request (2026-12-10, read-only)
+- Florida switch STOPPED at Tom's request ("hold off"): 30 new FL groups stay paused, old groups/broad still live, 151 insurance phrases already live. Resume with scratchpad fl/switch.py when Tom says.
+- Audit of 23 live campaigns vs CallRail export + Paid Search Mapping: `docs/drafts/tracking_audit_2026-12-10.md`. Key: Tier 1 Virtual pool landing param has a "Virtual: " prefix (no calls tracked); Tier 1 Broad + Virtual pools forward to their EXT NICE numbers; PMAX T3T4 sheet row has B2B numbers; PA BroadMatch row has no numbers; EXT NICE missing from sheet for EM T1/T2/T1 Psych/T2 Psych/SC; NC EXT wrong in sheet; MA has two pools on one utm; Brand has no call asset; text on for FL/GA/MI EXT.
+- Paused campaigns with live CallRail numbers: `docs/drafts/paused_campaign_tracking_2026-12-10.csv`.
+- NICE ticket draft for Tier 2 + Tier 3 Tier 4 TalkTherapy (Broad, Phrase, optional Virtual): `docs/drafts/nice_ticket_tier2_tier34_2026-12-10.md`.
+
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.
 - CPB is flat across distance: $245-$273 in every band (Event 1-only CPB also flat, $760-$1,200, no trend). Same pattern for PMax and Search separately.
