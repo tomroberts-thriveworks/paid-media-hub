@@ -390,7 +390,7 @@ Bookings for Dec 7-8 are still filling in (upload lag), so CPBs here run a littl
   - Insurance: 148 phrase keywords added to the live PH | Ins carrier groups and Payers - Tricare (e.g. "therapy that takes X", "therapists that take X", "couples therapy X", "marriage counseling X", "tricare therapy"). Visible Texas insurance searches the groups missed (90d): Tricare $975 / 19 bookings, BCBS $519, general insurance $407, Medicare $337.
   - Pending (background script tx/switch.py): when all 31 ads are approved, enable the 31 groups and pause the 20 old groups (all 163 broad keywords). Keeps: 6 PH | Ins carrier groups, Payers - Tricare. Paused list saved in scratchpad tx/paused_old.json.
 
-## Florida restructure draft (2026-12-10, not built)
+## Florida restructure (2026-12-10, built paused)
 - GGL_NBD_GSE_Geo_Florida (12079161569), 90 days (Sep 11-Dec 9): $98.1K, 368.2 Bookings*, CPB $266. Max Conversions, tCPA $240, budget $2,500/day.
 - Broad 185 keywords = $67.7K / 269.4 bookings ($251); phrase 33 = $17.6K / 64.8 ($272).
 - Office-city searches (14 FL offices) = 33% of visible search-term cost, 49% of search-term bookings.
@@ -398,6 +398,11 @@ Bookings for Dec 7-8 are still filling in (upload lag), so CPBs here run a littl
 - Insurance: same 14 phrasing patterns as Texas for each carrier (+ Florida Blue), Tricare extras into Payers - Insurance. Missed visible FL insurance searches (90d): general insurance $380, Tricare $330, others ~$380; 1 booking total.
 - Plan on switch: pause 19 old groups (all broad), plus the broad "caring therapists davie" in Payers - Insurance. Keep 6 PH | Ins groups and Payers - Insurance (Tricare West).
 - File: docs/drafts/florida_restructure_draft_2026-12-10.csv. Awaiting Tom.
+
+- **BUILT 2026-12-10 (Tom approved "build Florida the same way"):** 30 PH groups created PAUSED (402 phrase kws, 1 RSA each from the PA template with "Florida", no tCPA, no EM groups - EM Negatives list routes exact to EM T1). Dropped 6 kws blocked by existing negatives: "where can i find a therapist", "how to find a therapist", "where to find a therapist", "kids therapist", "somatic therapy", "same sex couples counseling".
+  - Insurance (live now): 151 phrase kws added to the 6 PH | Ins carrier groups (incl. Florida Blue variants in BCBS) and Tricare phrasings to Payers - Insurance.
+  - Pending switch on ad approval: enable the 30 new groups; pause all other enabled groups except PH | Ins -* and Payers - Insurance; pause broad "caring therapists davie" in Payers - Insurance. List saved to scratchpad fl/paused_old.json.
+- Texas (same date): 31 ads still REVIEW_IN_PROGRESS after 4+ hours; switch still pending.
 
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.
