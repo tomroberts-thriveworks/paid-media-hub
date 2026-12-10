@@ -382,7 +382,13 @@ Bookings for Dec 7-8 are still filling in (upload lag), so CPBs here run a littl
 - Texas = 24% of ExactMatch Tier 1 impressions (user location), so EM groups here overlap EM T1 like MI/PA.
 - Draft: 42 new groups (11 EM, 19 PH themes, 12 PH Loc metro groups), 612 keywords (44 exact). EM picked by volume (est. Texas searches >= 2,500 / 90d from EM T1 x 24% / 15% IS). Online/virtual terms left out. Every converting Texas keyword is covered except "behaviour analyst".
 - Keep: 6 PH | Ins carrier groups and Payers - Tricare. Pause the other 20 old groups after new ads are approved.
-- File: docs/drafts/texas_restructure_draft_2026-12-10.csv. Awaiting Tom: approve build; whether to keep top 10 broad keywords live for ~2 weeks.
+- File: docs/drafts/texas_restructure_draft_2026-12-10.csv. (updated to what was built).
+- BUILT 2026-12-10 (Tom: "we basically break even in texas, fine testing pausing broad"; make sure insurance is covered):
+  - 31 new PH groups created PAUSED (19 themes, 12 Loc metro groups, Ins - General Insurance), 574 phrase keywords, 1 RSA each (PA templates, "Pennsylvania" -> "Texas"). Cross-negatives on Find a Therapist / Counseling / Psychologist. No target CPA added.
+  - EM groups NOT built: the shared list "EM Negatives | Exclude on Tier 1 States" (2,474 exact) already sends those exact searches to ExactMatch_Tier 1, so they would be blocked (same as the Tier 1 Phrase/Broad decision).
+  - Dropped 2 keywords blocked by the "All campaigns" broad negatives: "kids therapist" (kids), "same sex couples counseling" (sex).
+  - Insurance: 148 phrase keywords added to the live PH | Ins carrier groups and Payers - Tricare (e.g. "therapy that takes X", "therapists that take X", "couples therapy X", "marriage counseling X", "tricare therapy"). Visible Texas insurance searches the groups missed (90d): Tricare $975 / 19 bookings, BCBS $519, general insurance $407, Medicare $337.
+  - Pending (background script tx/switch.py): when all 31 ads are approved, enable the 31 groups and pause the 20 old groups (all 163 broad keywords). Keeps: 6 PH | Ins carrier groups, Payers - Tricare. Paused list saved in scratchpad tx/paused_old.json.
 
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.
