@@ -402,7 +402,7 @@ Bookings for Dec 7-8 are still filling in (upload lag), so CPBs here run a littl
 - **BUILT 2026-12-10 (Tom approved "build Florida the same way"):** 30 PH groups created PAUSED (402 phrase kws, 1 RSA each from the PA template with "Florida", no tCPA, no EM groups - EM Negatives list routes exact to EM T1). Dropped 6 kws blocked by existing negatives: "where can i find a therapist", "how to find a therapist", "where to find a therapist", "kids therapist", "somatic therapy", "same sex couples counseling".
   - Insurance (live now): 151 phrase kws added to the 6 PH | Ins carrier groups (incl. Florida Blue variants in BCBS) and Tricare phrasings to Payers - Insurance.
   - Pending switch on ad approval: enable the 30 new groups; pause all other enabled groups except PH | Ins -* and Payers - Insurance; pause broad "caring therapists davie" in Payers - Insurance. List saved to scratchpad fl/paused_old.json.
-- Texas (same date): 31 ads still REVIEW_IN_PROGRESS after 4+ hours; switch still pending.
+- **Texas switch APPLIED 2026-12-10 ~17:06:** all 31 ads approved; 31 new PH groups enabled; 20 old groups paused (all broad kws with them): Apprch - Christian/DBT/EMDR; Service - Adolescent, Adult, Child/Kid/Pediatric, Child/Psychology, Family, Individual, Marriage, Near Me, Psychology, Relationship, Teen, Therapy; Special - Anxiety, Grief/Loss, LGBTQ, Men, Trauma. PH | Ins groups and Payers - Tricare kept. Reversal list: scratchpad tx/paused_old.json. Judge from ~Dec 17 vs $250 CPB.
 
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.
