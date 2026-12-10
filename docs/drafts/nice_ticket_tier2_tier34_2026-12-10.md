@@ -3,14 +3,14 @@
 Submit at: Thriveworks Helpdesk > Request a Service > WFM Request/Issues > Nice New Phone Number
 (https://help.thriveworks.com/support/catalog/items/152), then G-chat Carlos Cardona.
 
-Per the SOP each campaign needs 2 NICE numbers: one for the CallRail website pool and one for the Google Ads call
+Per the SOP each campaign (Broad, Phrase and Virtual for Tier 2 and for Tier 3 Tier 4 = 6 campaigns) needs 2 NICE numbers: one for the CallRail website pool and one for the Google Ads call
 asset ("- EXT"). Names mirror the live Tier 1 numbers (e.g. "Paid Search - GGL_NBD_GSE_Tier 1_TalkTherapy_Broad").
 
 ---
 
-**Subject:** New NICE numbers — Paid Search Tier 2 and Tier 3 Tier 4 TalkTherapy campaigns (8 numbers)
+**Subject:** New NICE numbers — Paid Search Tier 2 and Tier 3 Tier 4 TalkTherapy campaigns (12 numbers)
 
-Hi Carlos — please create the 8 phone numbers below for new Google paid search (non-brand) campaigns. Please set each
+Hi Carlos — please create the 12 phone numbers below for new Google paid search (non-brand) campaigns. Please set each
 one up exactly as the existing "Paid Search - GGL_NBD_GSE_Tier 1_TalkTherapy_Broad" number is set up (main IVR / COE
 inbound, same skill). We only need new numbers so we can pull data and analyze call volume by campaign.
 
@@ -22,14 +22,18 @@ inbound, same skill). We only need new numbers so we can pull data and analyze c
 6. Paid Search - GGL_NBD_GSE_Tier 3 Tier 4_TalkTherapy_Broad - EXT
 7. Paid Search - GGL_NBD_GSE_Tier 3 Tier 4_TalkTherapy_Phrase
 8. Paid Search - GGL_NBD_GSE_Tier 3 Tier 4_TalkTherapy_Phrase - EXT
-
-(If Virtual is included, add:)
 9. Paid Search - GGL_NBD_GSE_Tier 2_TalkTherapy_Virtual
 10. Paid Search - GGL_NBD_GSE_Tier 2_TalkTherapy_Virtual - EXT
 11. Paid Search - GGL_NBD_GSE_Tier 3 Tier 4_TalkTherapy_Virtual
 12. Paid Search - GGL_NBD_GSE_Tier 3 Tier 4_TalkTherapy_Virtual - EXT
 
 Marketing channel: Paid Search (Nonbrand) (Search). State: National.
+
+(Optional, if we approve PMax Virtual tests — see docs/drafts/pmax_virtual_distance_2026-12-10.md:)
+13. Paid Search - GGL_NBD_PMAX_TalkTherapy_Virtual
+14. Paid Search - GGL_NBD_PMAX_TalkTherapy_Virtual - EXT
+15. Paid Search - GGL_NBD_PMAX_Psychiatry_Virtual
+16. Paid Search - GGL_NBD_PMAX_Psychiatry_Virtual - EXT
 
 Thank you!
 
