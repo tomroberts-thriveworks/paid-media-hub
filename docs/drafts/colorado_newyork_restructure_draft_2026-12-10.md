@@ -25,7 +25,7 @@ PAUSED and switched on after ad approval. Keyword list: `colorado_newyork_restru
   Williamsville).
 - Bidding (Tom, 2026-12-10): switch from Target ROAS / account-default goals to Target CPA on the Event 1 + Event 4
   custom goal (6454999336) only, tCPA $250, budget $1,500/day.
-- Exact match (Tom: NY isn't covered elsewhere, so add top terms as exact): 16 "EM |" groups, ~130 exact keywords taken
+- Exact match (Tom: NY isn't covered elsewhere, so add top terms as exact): 16 "EM |" groups, 139 exact keywords taken
   from ExactMatch Tier 1's top booking/volume non-location keywords (state/city-specific, psych-prescribing and
   Tricare terms removed). Each EM keyword is added as an exact negative in the matching PH group so exact queries
   route to the EM group.
