@@ -415,6 +415,16 @@ Bookings for Dec 7-8 are still filling in (upload lag), so CPBs here run a littl
 - Paused campaigns with live CallRail numbers: `docs/drafts/paused_campaign_tracking_2026-12-10.csv`.
 - NICE ticket draft (18 numbers): Tier 2 + Tier 3 Tier 4 TalkTherapy Broad/Phrase/Virtual, plus Virtual versions of PMax Psychiatry, TalkTherapy, TalkTherapy T3T4 (Tom approved 2026-12-10; Tom to submit): `docs/drafts/nice_ticket_tier2_tier34_2026-12-10.md`.
 
+## Colorado + New York restructure build (2026-12-10, Tom approved: $1,500/day each, tCPA $250 on E1+E4, Kaiser + Tricare West in CO, PMax unchanged)
+- **Colorado (15151357663), built, campaign still PAUSED:** 32 new PH groups (19 service/specialty, 6 location, 7 carrier groups incl. Kaiser Permanente and Tricare West), one ad each, 635 phrase keywords + cross-negatives. 9 old enabled groups paused. Dropped "kids therapist" and "same sex couples counseling" (blocked by account negatives). Exact searches stay with EM Tier 2 via the existing EM negative list.
+- **New York (22369838553), partial, campaign still PAUSED:** 41 groups (25 PH + 16 EM) and 41 ads created. Keywords NOT added yet: Explorer API daily write quota hit ~11:34 AM PT. Pending: 418 phrase + 132 exact keywords + 18 phrase negatives, and pausing 53 old groups. Editor import with exactly these rows: docs/drafts/ny_editor_import_2026-12-10.csv.
+- **Still to do on both (after quota reset or in UI):**
+  - CO: budget 15328426775 to $1,500; its TARGET_CPA portfolio 11958660374 from $230 to $250 (already on E1+E4 goal).
+  - NY: ROAS portfolio 11510090330 can't change type, so new standalone $1,500 budget + standard Max Conversions tCPA $250; goal config CUSTOMER to CAMPAIGN with custom goal 6454999336.
+  - Call assets: replace raw NICE numbers with CallRail EXT numbers (CO 804-835-6132, NY 804-637-3649).
+  - Enable both campaigns.
+  - Script: scratchpad cony/settings.py (dry-run validated), after cony/finish.py live for NY keywords.
+
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.
 - CPB is flat across distance: $245-$273 in every band (Event 1-only CPB also flat, $760-$1,200, no trend). Same pattern for PMax and Search separately.

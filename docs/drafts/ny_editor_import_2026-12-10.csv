@@ -1,0 +1,622 @@
+Campaign,Ad group,Keyword,Criterion Type,Status
+GGL_NBD_GSE_Geo_New York,PH | Svc - Find a Therapist,therapist near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Find a Therapist,therapists near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Find a Therapist,therapist,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Find a Therapist,therapy,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Find a Therapist,therapy near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Find a Therapist,find a therapist,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Find a Therapist,find me a therapist,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Find a Therapist,where can i find a therapist,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Find a Therapist,finding a therapist,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Find a Therapist,how to find a therapist,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Find a Therapist,where to find a therapist,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Find a Therapist,finding a therapist near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Find a Therapist,therapist in my area,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Find a Therapist,best therapist near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Find a Therapist,finding a good therapist,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Find a Therapist,local therapy,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Find a Therapist,therapy offices near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Find a Therapist,therapy providers near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Find a Therapist,therapist for adults near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Find a Therapist,find a local therapist,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Find a Therapist,individual therapist near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Find a Therapist,in person therapist near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Find a Therapist,therapist for adults,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Find a Therapist,therapists for adults,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Find a Therapist,adult therapist near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Find a Therapist,local therapist near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Find a Therapist,therapy appointment,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Find a Therapist,talk therapy near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Find a Therapist,affordable therapy near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Find a Therapist,therapist near me that takes insurance,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Find a Therapist,counseling,Negative Phrase,
+GGL_NBD_GSE_Geo_New York,PH | Svc - Find a Therapist,counselor,Negative Phrase,
+GGL_NBD_GSE_Geo_New York,PH | Svc - Find a Therapist,counselling,Negative Phrase,
+GGL_NBD_GSE_Geo_New York,PH | Svc - Find a Therapist,psychologist,Negative Phrase,
+GGL_NBD_GSE_Geo_New York,PH | Svc - Find a Therapist,psychologists,Negative Phrase,
+GGL_NBD_GSE_Geo_New York,PH | Svc - Find a Therapist,psychology,Negative Phrase,
+GGL_NBD_GSE_Geo_New York,PH | Svc - Counseling,counseling,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Counseling,counseling near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Counseling,counseling services,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Counseling,counselor near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Counseling,counseling service,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Counseling,counseling service near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Counseling,professional counseling service,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Counseling,adult counseling near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Counseling,mental counseling,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Counseling,therapist,Negative Phrase,
+GGL_NBD_GSE_Geo_New York,PH | Svc - Counseling,therapists,Negative Phrase,
+GGL_NBD_GSE_Geo_New York,PH | Svc - Counseling,therapy,Negative Phrase,
+GGL_NBD_GSE_Geo_New York,PH | Svc - Counseling,psychologist,Negative Phrase,
+GGL_NBD_GSE_Geo_New York,PH | Svc - Counseling,psychologists,Negative Phrase,
+GGL_NBD_GSE_Geo_New York,PH | Svc - Counseling,psychology,Negative Phrase,
+GGL_NBD_GSE_Geo_New York,PH | Svc - Psychologist,psychologist,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Psychologist,psychologist near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Psychologist,psychologists near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Psychologist,licensed psychologist near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Psychologist,psychologist in my area,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Psychologist,local psychologist,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Psychologist,best psychologist near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Psychologist,black psychologist near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Psychologist,anxiety psychologist near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Psychologist,psychology centers near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Psychologist,licensed psychologist,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Psychologist,clinical psychologist near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Psychologist,adult psychologist near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Psychologist,therapist,Negative Phrase,
+GGL_NBD_GSE_Geo_New York,PH | Svc - Psychologist,therapists,Negative Phrase,
+GGL_NBD_GSE_Geo_New York,PH | Svc - Psychologist,therapy,Negative Phrase,
+GGL_NBD_GSE_Geo_New York,PH | Svc - Psychologist,counseling,Negative Phrase,
+GGL_NBD_GSE_Geo_New York,PH | Svc - Psychologist,counselor,Negative Phrase,
+GGL_NBD_GSE_Geo_New York,PH | Svc - Psychologist,counselling,Negative Phrase,
+GGL_NBD_GSE_Geo_New York,"PH | Svc - Mixed Therapist, Counseling & Psychologist",counseling psychologist,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,"PH | Svc - Mixed Therapist, Counseling & Psychologist",psychologist and counseling near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,"PH | Svc - Mixed Therapist, Counseling & Psychologist",psychology counseling near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,"PH | Svc - Mixed Therapist, Counseling & Psychologist",psychologist therapist near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,"PH | Svc - Mixed Therapist, Counseling & Psychologist",psychologist and therapist,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,"PH | Svc - Mixed Therapist, Counseling & Psychologist",psychology counseling,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,"PH | Svc - Mixed Therapist, Counseling & Psychologist",psychologist therapist,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,"PH | Svc - Mixed Therapist, Counseling & Psychologist",therapy facilities near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,"PH | Svc - Mixed Therapist, Counseling & Psychologist",therapy doctors near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Psychotherapy,psychotherapy,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Psychotherapy,psychotherapy near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Psychotherapy,psychotherapy services near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Psychotherapy,psychotherapist near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Psychotherapy,psychotherapist,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Psychotherapy,psychotherapist in my area,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Others - Mental Health,mental health counselor,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Others - Mental Health,mental health counseling services,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Others - Mental Health,mental therapist,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Others - Mental Health,mental healthcare provider,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Others - Mental Health,mental specialist,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Others - Mental Health,mental health therapy near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Others - Mental Health,mental therapist near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Others - Mental Health,mental health counselling,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Others - Mental Health,mental health counselor near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Others - Mental Health,mental health therapist in my area,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Others - Mental Health,mental health counseling near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Others - Mental Health,mental health near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Others - Mental Health,mental health therapist,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Others - Mental Health,mental health counseling,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Couples & Marriage,find a couples therapist,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Couples & Marriage,relationship counselor,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Couples & Marriage,marriage counseling,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Couples & Marriage,marriage therapy,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Couples & Marriage,relationship counseling,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Couples & Marriage,couples therapy,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Couples & Marriage,couple therapy,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Couples & Marriage,couple counseling near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Couples & Marriage,couples counseling near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Couples & Marriage,couples counseling,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Couples & Marriage,couples therapy near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Couples & Marriage,marriage counseling near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Couples & Marriage,marriage therapist in my area,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Couples & Marriage,marital counseling near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Couples & Marriage,relationship therapist near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Couples & Marriage,mft therapist,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Couples & Marriage,psychologist marriage counseling,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Couples & Marriage,help for married couples,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Couples & Marriage,relation therapist,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Couples & Marriage,marriage therapist near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Couples & Marriage,marital counseling,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Couples & Marriage,premarital counseling,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Couples & Marriage,pre marital counseling,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Couples & Marriage,marriage intensive,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Couples & Marriage,relationship therapist,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Couples & Marriage,find couples counseling,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Couples & Marriage,marriage counselor near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Couples & Marriage,marriage counselors near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Couples & Marriage,marital and premarital counseling,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Couples & Marriage,pre wedding counseling,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Child & Teen,child therapy,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Child & Teen,pediatric psychologist,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Child & Teen,pediatric psychologist near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Child & Teen,child psychologist,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Child & Teen,child counseling,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Child & Teen,teen therapy,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Child & Teen,therapy teens,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Child & Teen,child therapist near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Child & Teen,teenage mental health facilities near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Child & Teen,therapy for teens near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Child & Teen,pediatric therapist,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Child & Teen,therapy for teens,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Child & Teen,teen therapist,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Child & Teen,teen psychologist,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Child & Teen,adolescent therapist,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Child & Teen,child therapist,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Child & Teen,children therapist near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Child & Teen,play therapy,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Child & Teen,play therapy near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Child & Teen,childhood depression,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Child & Teen,teen counseling,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Child & Teen,child psychologist near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Child & Teen,child therapy near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Child & Teen,childhood disorders,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Child & Teen,anxiety and depression in youth,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Child & Teen,pediatric depression,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Child & Teen,child autism therapy,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Family,family counseling,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Family,family therapy,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Family,family counseling services,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Family,coparenting counseling,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Family,family counseling near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Family,family therapist near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Family,family therapist,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Family,family therapists near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Svc - Family,family therapy near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,"PH | Spec - Trauma, PTSD & EMDR",trauma therapy,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,"PH | Spec - Trauma, PTSD & EMDR",emdr therapy near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,"PH | Spec - Trauma, PTSD & EMDR",emdr therapist near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,"PH | Spec - Trauma, PTSD & EMDR",emdr therapist in my area,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,"PH | Spec - Trauma, PTSD & EMDR",ptsd therapist near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,"PH | Spec - Trauma, PTSD & EMDR",emdr therapy,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,"PH | Spec - Trauma, PTSD & EMDR",somatic therapy,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,"PH | Spec - Trauma, PTSD & EMDR",somatic trauma,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,"PH | Spec - Trauma, PTSD & EMDR",trauma therapist,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,"PH | Spec - Trauma, PTSD & EMDR",emdr near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,"PH | Spec - Trauma, PTSD & EMDR",emdr therapist,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Apprch - Christian,christian counseling,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Apprch - Christian,christian counseling near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Apprch - Christian,best christian counseling,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Apprch - Christian,christian therapist near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Apprch - Christian,christian therapist,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Apprch - Christian,christian marriage counseling,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Apprch - Christian,christian counselor,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Apprch - Christian,christian counselors near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Apprch - Christian,christian psychologist near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Apprch - Christian,christian marriage guidance,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Apprch - Christian,christian marriage intensive,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Apprch - DBT & CBT,dbt therapy near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Apprch - DBT & CBT,dbt practitioner,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Apprch - DBT & CBT,dbt therapist in my area,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Apprch - DBT & CBT,cognitive behavior therapy,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Apprch - DBT & CBT,cognitive behavioral therapy,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Apprch - DBT & CBT,behavioral therapy,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Apprch - DBT & CBT,behavior therapy,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Apprch - DBT & CBT,dbt therapy,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Apprch - DBT & CBT,dbt services,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Apprch - DBT & CBT,dbt providers,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Apprch - DBT & CBT,cbt therapy,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Apprch - DBT & CBT,cbt therapy near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Apprch - DBT & CBT,dialectical behavior therapy,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Spec - Grief & Loss,grief counseling,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Spec - Grief & Loss,grief therapy,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Spec - Grief & Loss,grief therapy near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Spec - Grief & Loss,grief counselor near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Spec - Grief & Loss,grief therapist,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Spec - Grief & Loss,grief counselor,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Spec - Anxiety & Depression,anxiety counseling,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Spec - Anxiety & Depression,anxiety therapy,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Spec - Anxiety & Depression,anxiety therapist near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Spec - Anxiety & Depression,depression counseling,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Spec - Anxiety & Depression,depression therapist near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Spec - Anxiety & Depression,anxiety therapist,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Spec - Anxiety & Depression,anxiety counseling near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Spec - Anxiety & Depression,depression therapist,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Spec - Anxiety & Depression,anxiety and depression doctors,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Spec - Anger,anger therapy,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Spec - Anger,anger management therapy near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Spec - Anger,anger management therapist,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Spec - LGBTQ,lgbtq therapy,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Spec - LGBTQ,lgbtq therapist near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Spec - LGBTQ,counseling the lgbtq community,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Spec - LGBTQ,lgbtq therapist,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,"PH | Spec - Men, Women & Black Therapists",male therapists near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,"PH | Spec - Men, Women & Black Therapists",find a black therapist,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,"PH | Spec - Men, Women & Black Therapists",black therapist near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,"PH | Spec - Men, Women & Black Therapists",therapist for men near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,"PH | Spec - Men, Women & Black Therapists",black therapists near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,"PH | Spec - Men, Women & Black Therapists",male therapist near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,"PH | Spec - Men, Women & Black Therapists",therapist for men,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,"PH | Spec - ADHD, Addiction & Eating Disorders",adhd therapy treatment,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,"PH | Spec - ADHD, Addiction & Eating Disorders",adhd therapist near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,"PH | Spec - ADHD, Addiction & Eating Disorders",addiction therapist in my area,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,"PH | Spec - ADHD, Addiction & Eating Disorders",eating disorder therapist near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - General Insurance,therapist that accept insurance,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - General Insurance,therapist that take insurance,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - General Insurance,therapy covered by insurance,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - General Insurance,find a therapist that takes my insurance,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - General Insurance,therapists that take insurance near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - General Insurance,psychologist that take insurance,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - General Insurance,no insurance therapy,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - General Insurance,therapy that takes insurance,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Aetna,aetna mental health,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Aetna,aetna therapist,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Aetna,therapists near me that accept aetna,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Aetna,counselors that accept aetna,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Aetna,therapist that take aetna,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Aetna,aetna psychologist,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Aetna,therapist aetna,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Aetna,therapists that take aetna,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Aetna,aetna counseling,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Aetna,psychologist that accepts aetna,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Aetna,psychologists that accept aetna,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Aetna,therapist that accepts aetna,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Aetna,aetna therapists near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Aetna,aetna therapy,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Aetna,therapist accepting aetna,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Aetna,counseling that takes aetna,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Aetna,couples therapy aetna,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Aetna,marriage counseling aetna,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Aetna,aetna marriage counseling,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Aetna,aetna couples therapy,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Aetna,therapist that accept aetna,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Aetna,therapist who take aetna,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Aetna,aetna counselor,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Aetna,therapy that accepts aetna,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Aetna,therapy covered by aetna,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Aetna,therapy that takes aetna,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Aetna,counselor that accepts aetna,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Cigna,cigna counseling,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Cigna,cigna counselor,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Cigna,cigna therapist,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Cigna,cigna therapy,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Cigna,therapists near me that accept cigna,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Cigna,cigna marriage counseling,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Cigna,cigna psychologist,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Cigna,therapist that take cigna,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Cigna,cigna mental health,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Cigna,therapist that accept cigna,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Cigna,cigna therapists near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Cigna,therapist who take cigna,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Cigna,therapist cigna,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Cigna,therapists that take cigna,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Cigna,cigna couples therapy,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Cigna,therapist that accepts cigna,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Cigna,marriage counseling cigna,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Cigna,couples therapy cigna,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Cigna,therapy that accepts cigna,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Cigna,psychologists that accept cigna,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Cigna,counselors that accept cigna,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Cigna,therapy covered by cigna,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Cigna,therapy that takes cigna,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Cigna,counselor that accepts cigna,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Cigna,therapist accepting cigna,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Cigna,psychologist that accepts cigna,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Cigna,counseling that takes cigna,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Humana,humana therapist,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Humana,therapists that take humana,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Humana,humana mental health,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Humana,humana psychologist,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Humana,therapist humana,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Humana,therapist that accept humana,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Humana,humana counseling,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Humana,humana counselor,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Humana,humana therapy,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Humana,humana therapists near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Humana,therapist that take humana,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Humana,psychologists that accept humana,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Humana,therapy that accepts humana,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Humana,therapy covered by humana,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Humana,therapy that takes humana,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Humana,humana marriage counseling,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Humana,humana couples therapy,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Humana,therapist accepting humana,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Humana,therapists near me that accept humana,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Humana,therapist that accepts humana,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Humana,therapist who take humana,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Humana,counselors that accept humana,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Humana,counseling that takes humana,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Humana,couples therapy humana,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Humana,marriage counseling humana,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Humana,counselor that accepts humana,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Humana,psychologist that accepts humana,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - UnitedHealthcare & Optum,united healthcare mental health,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - UnitedHealthcare & Optum,united healthcare psychologist,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - UnitedHealthcare & Optum,optum mental health,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - UnitedHealthcare & Optum,united healthcare counseling,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - UnitedHealthcare & Optum,united healthcare marriage counseling,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - UnitedHealthcare & Optum,therapist united healthcare,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - UnitedHealthcare & Optum,uhc mental health,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - UnitedHealthcare & Optum,united healthcare therapist,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - UnitedHealthcare & Optum,united healthcare therapists near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - UnitedHealthcare & Optum,united healthcare counselor,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - UnitedHealthcare & Optum,unitedhealthcare therapist,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - UnitedHealthcare & Optum,psychologists that accept united healthcare,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - UnitedHealthcare & Optum,optum therapy,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - UnitedHealthcare & Optum,uhc therapy,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - UnitedHealthcare & Optum,therapists near me that accept united healthcare,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - UnitedHealthcare & Optum,marriage counseling united healthcare,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - UnitedHealthcare & Optum,united healthcare therapy,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - UnitedHealthcare & Optum,uhc therapist,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - UnitedHealthcare & Optum,united healthcare couples therapy,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - UnitedHealthcare & Optum,unitedhealthcare mental health,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - UnitedHealthcare & Optum,therapist that accept united healthcare,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - UnitedHealthcare & Optum,therapists that take united healthcare,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - UnitedHealthcare & Optum,unitedhealthcare counseling,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - UnitedHealthcare & Optum,unitedhealthcare therapy,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - UnitedHealthcare & Optum,couples therapy united healthcare,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - UnitedHealthcare & Optum,counselors that accept united healthcare,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - UnitedHealthcare & Optum,therapist that accepts united healthcare,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - UnitedHealthcare & Optum,optum counseling,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - UnitedHealthcare & Optum,optum therapist,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - UnitedHealthcare & Optum,uhc counseling,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - UnitedHealthcare & Optum,therapist that take united healthcare,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - UnitedHealthcare & Optum,uhc therapists near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - UnitedHealthcare & Optum,therapy covered by united healthcare,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - UnitedHealthcare & Optum,therapy that takes uhc,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - UnitedHealthcare & Optum,therapy that takes united healthcare,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - UnitedHealthcare & Optum,therapist accepting united healthcare,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - UnitedHealthcare & Optum,psychologist that accepts united healthcare,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - UnitedHealthcare & Optum,therapist who take united healthcare,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - UnitedHealthcare & Optum,therapist uhc,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - UnitedHealthcare & Optum,therapy that accepts united healthcare,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - UnitedHealthcare & Optum,therapy that accepts uhc,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - UnitedHealthcare & Optum,therapist that accept uhc,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - UnitedHealthcare & Optum,therapists that take uhc,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - UnitedHealthcare & Optum,counselor that accepts united healthcare,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - UnitedHealthcare & Optum,marriage counseling uhc,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - UnitedHealthcare & Optum,couples therapy uhc,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - UnitedHealthcare & Optum,counseling that takes united healthcare,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - UnitedHealthcare & Optum,therapist who take uhc,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - UnitedHealthcare & Optum,therapist accepting uhc,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - UnitedHealthcare & Optum,counselors that accept uhc,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - UnitedHealthcare & Optum,counseling that takes uhc,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - UnitedHealthcare & Optum,psychologists that accept uhc,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - UnitedHealthcare & Optum,therapist that take uhc,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,"PH | Loc: Buffalo, NY",therapist buffalo,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,"PH | Loc: Buffalo, NY",therapists buffalo,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,"PH | Loc: Buffalo, NY",therapy buffalo,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,"PH | Loc: Buffalo, NY",counseling buffalo,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,"PH | Loc: Buffalo, NY",buffalo counseling,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,"PH | Loc: Buffalo, NY",therapist amherst,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,"PH | Loc: Buffalo, NY",therapists amherst,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,"PH | Loc: Buffalo, NY",therapy amherst,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,"PH | Loc: Buffalo, NY",counseling amherst,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,"PH | Loc: Buffalo, NY",amherst counseling,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,"PH | Loc: Buffalo, NY",therapist cheektowaga,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,"PH | Loc: Buffalo, NY",therapists cheektowaga,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,"PH | Loc: Buffalo, NY",therapy cheektowaga,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,"PH | Loc: Buffalo, NY",counseling cheektowaga,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,"PH | Loc: Buffalo, NY",cheektowaga counseling,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,"PH | Loc: Buffalo, NY",therapist tonawanda,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,"PH | Loc: Buffalo, NY",therapists tonawanda,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,"PH | Loc: Buffalo, NY",therapy tonawanda,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,"PH | Loc: Buffalo, NY",counseling tonawanda,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,"PH | Loc: Buffalo, NY",tonawanda counseling,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,"PH | Loc: Buffalo, NY",therapist williamsville,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,"PH | Loc: Buffalo, NY",therapists williamsville,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,"PH | Loc: Buffalo, NY",therapy williamsville,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,"PH | Loc: Buffalo, NY",counseling williamsville,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,"PH | Loc: Buffalo, NY",williamsville counseling,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Highmark BCBS of Western NY,highmark therapist,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Highmark BCBS of Western NY,highmark therapy,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Highmark BCBS of Western NY,highmark counseling,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Highmark BCBS of Western NY,therapists that take highmark,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Highmark BCBS of Western NY,therapist that accept highmark,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Highmark BCBS of Western NY,therapy that takes highmark,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Highmark BCBS of Western NY,counselors that accept highmark,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Highmark BCBS of Western NY,highmark mental health,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Highmark BCBS of Western NY,marriage counseling highmark,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Highmark BCBS of Western NY,couples therapy highmark,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Highmark BCBS of Western NY,highmark therapists near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Highmark BCBS of Western NY,psychologists that accept highmark,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Highmark BCBS of Western NY,highmark blue cross therapist,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Highmark BCBS of Western NY,highmark blue cross therapy,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Highmark BCBS of Western NY,highmark blue cross counseling,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Highmark BCBS of Western NY,therapists that take highmark blue cross,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Highmark BCBS of Western NY,therapist that accept highmark blue cross,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Highmark BCBS of Western NY,therapy that takes highmark blue cross,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Highmark BCBS of Western NY,counselors that accept highmark blue cross,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Highmark BCBS of Western NY,highmark blue cross mental health,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Highmark BCBS of Western NY,marriage counseling highmark blue cross,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Highmark BCBS of Western NY,couples therapy highmark blue cross,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Highmark BCBS of Western NY,highmark blue cross therapists near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Highmark BCBS of Western NY,psychologists that accept highmark blue cross,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Highmark BCBS of Western NY,highmark bcbs therapist,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Highmark BCBS of Western NY,highmark bcbs therapy,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Highmark BCBS of Western NY,highmark bcbs counseling,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Highmark BCBS of Western NY,therapists that take highmark bcbs,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Highmark BCBS of Western NY,therapist that accept highmark bcbs,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Highmark BCBS of Western NY,therapy that takes highmark bcbs,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Highmark BCBS of Western NY,counselors that accept highmark bcbs,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Highmark BCBS of Western NY,highmark bcbs mental health,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Highmark BCBS of Western NY,marriage counseling highmark bcbs,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Highmark BCBS of Western NY,couples therapy highmark bcbs,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Highmark BCBS of Western NY,highmark bcbs therapists near me,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,PH | Ins - Highmark BCBS of Western NY,psychologists that accept highmark bcbs,Phrase,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Service - Marriage/Couples Grouped,marriage counseling,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Service - Marriage/Couples Grouped,couples therapy near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Service - Marriage/Couples Grouped,marriage counseling near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Service - Marriage/Couples Grouped,couples therapy,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Service - Marriage/Couples Grouped,couples counseling near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Service - Marriage/Couples Grouped,couples counselor,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Service - Marriage/Couples Grouped,relationship counseling near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Service - Marriage/Couples Grouped,relationship counseling,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Service - Marriage/Couples Grouped,marriage counselor near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Service - Marriage/Couples Grouped,marriage counselors near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Service - Marriage/Couples Grouped,marriage therapist near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Service - Marriage/Couples Grouped,couples counseling,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Service - Marriage/Couples Grouped,couples counselling,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Service - Marriage/Couples Grouped,licensed marriage counselor near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Service - Marriage/Couples Grouped,lgbt couples therapy near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Service - Therapy Grouped,therapist,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Service - Therapy Grouped,psychologist near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Service - Therapy Grouped,counseling,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Service - Therapy Grouped,cognitive behavioral therapy,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Service - Therapy Grouped,therapy,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Service - Therapy Grouped,counseling near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Service - Therapy Grouped,therapists near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Service - Therapy Grouped,co parenting counselors,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Service - Therapy Grouped,mental health therapist near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Service - Therapy Grouped,therapy and,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Service - Therapy Grouped,mental health doctors near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Service - Therapy Grouped,counselling near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Service - Therapy Grouped,mental health urgent care near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Service - Therapy Grouped,counselors medicare,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Service - Therapy Grouped,adult therapy near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Special - Depression,depression counseling near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Special - Depression,get help for depression,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Special - Depression,depression clinic near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Special - Depression,postpartum depression help near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Special - Depression,depression treatment near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Special - ADHD,adhd help near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Special - ADHD,adhd child therapist near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Special - ADHD,adhd coach near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Special - ADHD,get diagnosed with adhd,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Special - ADHD,adhd counseling near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Special - ADHD,child adhd therapist near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Special - ADHD,adhd psychologist near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Service - Child/Teen Grouped,children therapist near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Service - Child/Teen Grouped,child therapist,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Service - Child/Teen Grouped,children psychologist,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Service - Child/Teen Grouped,therapy for teens,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Service - Child/Teen Grouped,pediatric therapist near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Service - Child/Teen Grouped,children's counseling,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Service - Child/Teen Grouped,pediatric therapy,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Service - Child/Teen Grouped,children mental health services,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Service - Child/Teen Grouped,child therapist near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Service - Child/Teen Grouped,play therapy for children near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Service - Child/Teen Grouped,counselors for children,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Service - Child/Teen Grouped,children's therapy services,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Service - Child/Teen Grouped,childrens therapist near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Service - Child/Teen Grouped,teen behavioral health near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Service - Family,family therapy,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Service - Family,family counseling near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Service - Family,family therapy near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Service - Family,family grief counseling near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Service - Family,family trauma therapy near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Service - Family,family counseling services,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Service - Family,family and relationship counseling,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Service - Family,family counseling services near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Service - Family,family psychologist near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Apprch - EMDR,emdr therapy near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Apprch - EMDR,emdr,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Apprch - EMDR,emdr therapy,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Apprch - EMDR,therapy emdr near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Apprch - EMDR,in person emdr therapy near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Apprch - EMDR,who does emdr therapy near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Apprch - EMDR,emdr near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Apprch - EMDR,emdr trauma therapy near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Apprch - EMDR,emdr specialist near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Apprch - EMDR,certified emdr therapist near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Apprch - EMDR,best emdr therapist near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Apprch - EMDR,emdr providers near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Apprch - Christian,christian counsellors near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Apprch - Christian,christian couples counseling,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Apprch - Christian,christian therapist,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Apprch - Christian,christian marriage counseling near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Apprch - Christian,christian counseling,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Apprch - Christian,christian teenage counseling near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Apprch - Christian,christian therapist near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Apprch - Christian,christian based counseling near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Apprch - Christian,counseling christian near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Apprch - Christian,christian mental health counseling,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Apprch - Christian,faith based therapy near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Apprch - Christian,childrens christian counseling,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Apprch - Christian,christian marital counseling,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Apprch - Christian,christian family counseling,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Apprch - Christian,christian counseling services near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Service - Divorce,divorce therapist near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Special - Grief/Loss,grief counselor near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Special - Grief/Loss,counseling for grieving,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Special - Grief/Loss,grief counseling,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Special - Grief/Loss,grief counselor,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Special - Addiction,addiction counselor near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Special - Addiction,alcohol counseling near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Special - Addiction,alcohol counselors in my area,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Special - Addiction,addiction specialist near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Special - Addiction,addiction counselor,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Special - Addiction,addiction therapists near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Special - Addiction,sexual addiction therapist near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Special - Addiction,porn addiction counseling near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Special - Addiction,addiction therapist near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Special - Addiction,substance abuse counselor near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Special - Addiction,therapist specializing in addiction near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Special - Addiction,addiction therapy near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Payers - Humana,therapist that take humana insurance,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Payers - Humana,therapy covered by humana,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Payers - Humana,therapists that accept humana medicare,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Apprch - CBT,cognitive behavioral therapy,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Apprch - CBT,cbt therapy near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Apprch - CBT,cognitive therapy,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Apprch - CBT,cognitive therapist near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Apprch - CBT,cbt therapy,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Apprch - CBT,best cbt therapist near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Apprch - CBT,cognitive behavioral therapy cbt near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Apprch - CBT,cognitive therapy for insomnia,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Apprch - CBT,cognitive behavioral therapy cbt,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Apprch - CBT,cbt near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Apprch - CBT,cognitive behavioral therapy near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Apprch - EFT,emotional therapist near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Apprch - EFT,eft therapy near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Apprch - EFT,emotionally focused therapy near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Apprch - DBT,dbt therapy,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Apprch - DBT,dialectical behavior therapy dbt near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Apprch - DBT,dialectical behavior therapy,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Apprch - DBT,dbt therapy near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Service - Therapist Near Me,therapist near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,EM | Service - Therapist Near Me,therapy near me,Exact,Enabled
+GGL_NBD_GSE_Geo_New York,Payers - Medicare,,,Paused
+GGL_NBD_GSE_Geo_New York,Service - Couples,,,Paused
+GGL_NBD_GSE_Geo_New York,Service - Family,,,Paused
+GGL_NBD_GSE_Geo_New York,Apprch - CBT,,,Paused
+GGL_NBD_GSE_Geo_New York,Apprch - DBT,,,Paused
+GGL_NBD_GSE_Geo_New York,Payers - UHC,,,Paused
+GGL_NBD_GSE_Geo_New York,Special - Addiction,,,Paused
+GGL_NBD_GSE_Geo_New York,Special - Men,,,Paused
+GGL_NBD_GSE_Geo_New York,Apprch - PCT,,,Paused
+GGL_NBD_GSE_Geo_New York,Service - Adult,,,Paused
+GGL_NBD_GSE_Geo_New York,Special - Depression,,,Paused
+GGL_NBD_GSE_Geo_New York,Service - Marriage,,,Paused
+GGL_NBD_GSE_Geo_New York,Payers - Cigna,,,Paused
+GGL_NBD_GSE_Geo_New York,Payers - Humana,,,Paused
+GGL_NBD_GSE_Geo_New York,Service - Counseling,,,Paused
+GGL_NBD_GSE_Geo_New York,Service - Relationship,,,Paused
+GGL_NBD_GSE_Geo_New York,Payers - BCBS,,,Paused
+GGL_NBD_GSE_Geo_New York,Service - Psychology,,,Paused
+GGL_NBD_GSE_Geo_New York,Apprch - Motivational Interviewing,,,Paused
+GGL_NBD_GSE_Geo_New York,Apprch - EMDR,,,Paused
+GGL_NBD_GSE_Geo_New York,Service - Child/Kid/Pediatric,,,Paused
+GGL_NBD_GSE_Geo_New York,Special - Trauma,,,Paused
+GGL_NBD_GSE_Geo_New York,Payers - Carelon,,,Paused
+GGL_NBD_GSE_Geo_New York,Apprch - ACT,,,Paused
+GGL_NBD_GSE_Geo_New York,Payers - Aetna,,,Paused
+GGL_NBD_GSE_Geo_New York,Special - Women,,,Paused
+GGL_NBD_GSE_Geo_New York,Special - Eating Disorder,,,Paused
+GGL_NBD_GSE_Geo_New York,Service - Near Me,,,Paused
+GGL_NBD_GSE_Geo_New York,Service - Online/Virtual,,,Paused
+GGL_NBD_GSE_Geo_New York,Special - Life Transitions,,,Paused
+GGL_NBD_GSE_Geo_New York,Apprch - Humanistic,,,Paused
+GGL_NBD_GSE_Geo_New York,Service - Therapy,,,Paused
+GGL_NBD_GSE_Geo_New York,Service - Individual,,,Paused
+GGL_NBD_GSE_Geo_New York,Special - Career,,,Paused
+GGL_NBD_GSE_Geo_New York,Payers - Anthem,,,Paused
+GGL_NBD_GSE_Geo_New York,Apprch - SFBT,,,Paused
+GGL_NBD_GSE_Geo_New York,Apprch - Strength-based,,,Paused
+GGL_NBD_GSE_Geo_New York,Special - Grief/Loss,,,Paused
+GGL_NBD_GSE_Geo_New York,Others - Mental Health,,,Paused
+GGL_NBD_GSE_Geo_New York,Service - Teen,,,Paused
+GGL_NBD_GSE_Geo_New York,Special - Insomnia,,,Paused
+GGL_NBD_GSE_Geo_New York,Special - LGBTQ,,,Paused
+GGL_NBD_GSE_Geo_New York,Service - Child/Psychology,,,Paused
+GGL_NBD_GSE_Geo_New York,Apprch - Christian,,,Paused
+GGL_NBD_GSE_Geo_New York,Special - Anger,,,Paused
+GGL_NBD_GSE_Geo_New York,Service - Adolescent,,,Paused
+GGL_NBD_GSE_Geo_New York,Special - Elderly,,,Paused
+GGL_NBD_GSE_Geo_New York,Special - Stress,,,Paused
+GGL_NBD_GSE_Geo_New York,Apprch - EFT,,,Paused
+GGL_NBD_GSE_Geo_New York,Special - ADHD,,,Paused
+GGL_NBD_GSE_Geo_New York,Special - Anxiety,,,Paused
+GGL_NBD_GSE_Geo_New York,Special - Parenting,,,Paused
+GGL_NBD_GSE_Geo_New York,Service - Find Therapy,,,Paused
