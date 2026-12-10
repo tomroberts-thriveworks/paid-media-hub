@@ -1,0 +1,1836 @@
+# Thriveworks - insurance carriers by state
+
+Source: thriveworks.com homepage state dropdown and the insurance list it loads for each state (leadGenData.allInsurancesByState), pulled 2026-12-10.
+50 dropdown entries (49 states + DC; Vermont is not offered). 1379 state/carrier rows, 348 distinct carrier names. The 'See my self-pay options' entry in every state is left out.
+
+## Carriers by state
+
+### Alabama (AL) - 27
+- Adventist Health Associates | Employee Health Plan
+- Adventist Health Associates | Non-Employee Health Plan
+- Aetna
+- Blue Cross Blue Shield | Anthem (Blue Card)
+- Blue Cross and Blue Shield of Alabama | BCBS
+- Blue Cross and Blue Shield of Alabama | Medicare Advantage
+- Carelon
+- Cigna | Evernorth
+- Compsych
+- Devoted Health | Medicare Advantage
+- Firefly Health Plan | Cigna PPO Network
+- First Health Network
+- HealthSpring | Medicare Advantage
+- Humana Medicare Advantage
+- JP Farley Corporation
+- Medica
+- Medicare AL
+- Multi Plan PHCS
+- Optum Serve
+- Oscar Health
+- Poppins Health
+- Railroad Medicare
+- Tricare East | Out of Network Provider
+- UMR
+- United Healthcare | Optum
+- United Healthcare | Optum Medicare Advantage
+- Uprise EAP
+
+### Alaska (AK) - 18
+- Aetna
+- Blue Cross Blue Shield | Anthem (Blue Card)
+- Carelon
+- Cigna | Evernorth
+- Compsych
+- Firefly Health Plan | Cigna PPO Network
+- First Health Network
+- JP Farley Corporation
+- Medicare AK
+- Moda Health
+- Multi Plan PHCS
+- Poppins Health
+- Premera Blue Cross Blue Shield of Alaska | BCBS
+- Tricare West
+- UMR
+- United Healthcare | Optum
+- United Healthcare | Optum Medicare Advantage
+- Uprise EAP
+
+### Arizona (AZ) - 29
+- Adventist Health Associates | Employee Health Plan
+- Adventist Health Associates | Non-Employee Health Plan
+- Aetna
+- Blue Cross Blue Shield of Arizona Medicare Advantage
+- Blue Cross Blue Shield of Arizona | BCBS
+- Blue Cross Blue Shield | Anthem (Blue Card)
+- Carelon
+- Cigna | Evernorth
+- Compsych
+- Devoted Health | Medicare Advantage
+- Firefly Health Plan | Cigna PPO Network
+- First Health Network
+- HealthSpring | Medicare Advantage
+- Humana Medicare Advantage
+- Imperial Insurance Companies AZ
+- JP Farley Corporation
+- Medica
+- Medicare AZ
+- Multi Plan PHCS
+- Oscar Health
+- Poppins Health
+- Railroad Medicare
+- SCAN Health Plan Medicare Advantage Arizona
+- Tricare West
+- UMR
+- United Healthcare | Optum
+- United Healthcare | Optum Medicare Advantage
+- Uprise EAP
+- Veterans Affairs (VA) TriWest Arizona
+
+### Arkansas (AR) - 27
+- Aetna
+- Ambetter from Arkansas Health and Wellness
+- Arkansas Blue Cross Blue Shield Federal Employee Program (FEP)
+- Arkansas Blue Cross and Blue Shield Medicare Advantage
+- Arkansas Blue Cross and Blue Shield | BCBS
+- Carelon
+- Cigna | Evernorth
+- Compsych
+- Devoted Health | Medicare Advantage
+- Firefly Health Plan | Cigna PPO Network
+- First Health Network
+- HealthSpring | Medicare Advantage
+- Humana Medicare Advantage
+- JP Farley Corporation
+- Medicare AR
+- Multi Plan PHCS
+- Municipal Health Benefit Program
+- Optum Serve
+- Poppins Health
+- Qualchoice
+- Railroad Medicare
+- Tricare East | Out of Network Provider
+- Tricare West
+- UMR
+- United Healthcare | Optum
+- United Healthcare | Optum Medicare Advantage
+- Uprise EAP
+
+### California (CA) - 40
+- Adventist Health Associates | Employee Health Plan
+- Adventist Health Associates | Non-Employee Health Plan
+- Aetna
+- Alignment Health Plan
+- Anthem Blue Cross of California | Commercial
+- Anthem Blue Cross of California | Medicare Advantage
+- Blue Shield of California | BCBS
+- Blue Shield of California | Medicare Advantage
+- Carelon
+- Carelon | Medicare Advantage
+- Cigna | Evernorth
+- Compsych
+- Firefly Health Plan | Cigna PPO Network
+- First Health Network
+- Health Net | Commercial
+- HealthSpring | Medicare Advantage
+- Humana Medicare Advantage
+- Imperial Health Holdings Medical Group CA
+- Imperial Health Plan of California
+- JP Farley Corporation
+- Medicare CA
+- Molina Healthcare Exchange
+- Molina Healthcare Medicare Advantage
+- Multi Plan PHCS
+- Poppins Health
+- Railroad Medicare
+- SCAN Health Plan Medicare Advantage California
+- Scripps Health Plan
+- Sharp Health Plan
+- Sharp Health Plan | Medicare Advantage
+- Sutter Health Plan
+- Sutter Senior Care
+- Tricare West
+- UMR
+- United Healthcare | Optum
+- United Healthcare | Optum Medicare Advantage
+- Uprise EAP
+- Ventura County Health Care Plan
+- Veterans Affairs (VA) TriWest California
+- Western Health Advantage
+
+### Colorado (CO) - 30
+- Adventist Health Associates | Employee Health Plan
+- Adventist Health Associates | Non-Employee Health Plan
+- Aetna
+- Anthem Blue Cross and Blue Shield of Colorado Medicare Advantage
+- Anthem Blue Cross and Blue Shield of Colorado | GHI BMP
+- Anthem Blue Cross and Blue Shield of Colorado | PPO - HMO
+- Blue Cross Blue Shield | Anthem (Blue Card)
+- Carelon
+- Carelon | Medicare Advantage
+- Cigna | Evernorth
+- Compsych
+- Devoted Health | Medicare Advantage
+- Firefly Health Plan | Cigna PPO Network
+- First Health Network
+- HealthSpring | Medicare Advantage
+- Humana Medicare Advantage
+- JP Farley Corporation
+- Kaiser Permanente of CO | HMO
+- Kaiser Permanente of CO | HMO Medicare Advantage
+- Kaiser Permanente of CO | PPO
+- Medicare CO
+- Multi Plan PHCS
+- Poppins Health
+- Railroad Medicare
+- Tricare West
+- UMR
+- United Healthcare | Optum
+- United Healthcare | Optum Medicare Advantage
+- Uprise EAP
+- Veterans Affairs (VA) TriWest Colorado
+
+### Connecticut (CT) - 24
+- Aetna
+- Anthem Blue Cross and Blue Shield Connecticut | BCBS
+- Anthem Blue Cross and Blue Shield of Connecticut Medicare Advantage
+- Blue Cross Blue Shield | Anthem (Blue Card)
+- Carelon
+- Cigna | Evernorth
+- Compsych
+- ConnectiCare | Medicare Advantage
+- Connecticare
+- Firefly Health Plan | Cigna PPO Network
+- First Health Network
+- HealthSpring | Medicare Advantage
+- Humana Medicare Advantage
+- JP Farley Corporation
+- Medicare CT
+- Multi Plan PHCS
+- Optum Serve
+- Poppins Health
+- Railroad Medicare
+- Tricare East | Out of Network Provider
+- UMR
+- United Healthcare | Optum
+- United Healthcare | Optum Medicare Advantage
+- Uprise EAP
+
+### Delaware (DE) - 26
+- Aetna
+- AmeriHealth Administrators
+- AmeriHealth Delaware
+- AmeriHealth Medicare Advantage
+- Carelon
+- Cigna | Evernorth
+- Compsych
+- Devoted Health | Medicare Advantage
+- Firefly Health Plan | Cigna PPO Network
+- First Health Network
+- HealthSpring | Medicare Advantage
+- Highmark Blue Cross Blue Shield Delaware Medicare Advantage
+- Highmark Blue Cross Blue Shield Delaware | PPO HMO
+- Humana Medicare Advantage
+- Independence Blue Cross | BCBS
+- JP Farley Corporation
+- Medicare DE
+- Multi Plan PHCS
+- Optum Serve
+- Poppins Health
+- Railroad Medicare
+- Tricare East | Out of Network Provider
+- UMR
+- United Healthcare | Optum
+- United Healthcare | Optum Medicare Advantage
+- Uprise EAP
+
+### Florida (FL) - 33
+- Adventist Health Associates | Employee Health Plan
+- Adventist Health Associates | Non-Employee Health Plan
+- Aetna
+- Aetna Medicare Advantage
+- AvMed
+- AvMed | Medicare Advantage
+- Blue Cross Blue Shield | Anthem (Blue Card)
+- Carelon
+- Cigna | Evernorth
+- Compsych
+- DBM | B2B
+- Devoted Health | Medicare Advantage
+- Firefly Health Plan | Cigna PPO Network
+- First Health Network
+- Florida Blue | BCBS | Blue Cross Blue Shield
+- Florida Blue | Medicare Advantage
+- Health First Health Plan
+- Health First Health Plan | Medicare Advantage
+- HealthSpring | Medicare Advantage
+- Humana Medicare Advantage
+- JP Farley Corporation
+- Medica
+- Medicare FL
+- Multi Plan PHCS
+- Optum Serve
+- Oscar Health
+- Poppins Health
+- Railroad Medicare
+- Tricare East | Out of Network Provider
+- UMR
+- United Healthcare | Optum
+- United Healthcare | Optum Medicare Advantage
+- Uprise EAP
+
+### Georgia (GA) - 31
+- Adventist Health Associates | Employee Health Plan
+- Adventist Health Associates | Non-Employee Health Plan
+- Aetna
+- Aetna Medicare Advantage
+- AnMed Employee Program
+- Anthem Blue Cross Blue Shield of Georgia | BCBS - HMO
+- Anthem Blue Cross Blue Shield of Georgia | BCBS - PPO
+- Anthem Blue Cross Blue Shield of Georgia | Medicare Advantage
+- Anthem Blue Cross Blue Shield of Georgia | Pathways
+- Blue Cross Blue Shield | Anthem (Blue Card)
+- Carelon
+- Cigna | Evernorth
+- Clover Health Medicare Advantage
+- Compsych
+- Devoted Health | Medicare Advantage
+- Firefly Health Plan | Cigna PPO Network
+- First Health Network
+- HealthSpring | Medicare Advantage
+- Humana Medicare Advantage
+- JP Farley Corporation
+- Medicare GA
+- Multi Plan PHCS
+- Optum Serve
+- Oscar Health
+- Poppins Health
+- Railroad Medicare
+- Tricare East | Out of Network Provider
+- UMR
+- United Healthcare | Optum
+- United Healthcare | Optum Medicare Advantage
+- Uprise EAP
+
+### Hawaii (HI) - 22
+- Adventist Health Associates | Employee Health Plan
+- Adventist Health Associates | Non-Employee Health Plan
+- Aetna
+- Blue Cross Blue Shield | Anthem (Blue Card)
+- Carelon
+- Cigna | Evernorth
+- Compsych
+- Devoted Health | Medicare Advantage
+- Firefly Health Plan | Cigna PPO Network
+- First Health Network
+- Hawaii Management Assurance Association (HMAA)
+- Hawaii Medical Service Association | BCBS
+- JP Farley Corporation
+- Multi Plan PHCS
+- Poppins Health
+- Tricare West
+- UMR
+- United Healthcare | Optum
+- United Healthcare | Optum Medicare Advantage
+- University Health Alliance (UHA)
+- Uprise EAP
+- Veterans Affairs (VA) TriWest Hawaii
+
+### Idaho (ID) - 35
+- Adventist Health Associates | Employee Health Plan
+- Adventist Health Associates | Non-Employee Health Plan
+- Aetna
+- Blue Cross of Idaho | BCBS
+- Blue Cross of Idaho | Boise Municipal Health Care Trust (St Lukes)
+- Blue Cross of Idaho | CarePoint (St Lukes)
+- Blue Cross of Idaho | TrueBlue Rx | Medicare Advantage (St Lukes)
+- Cigna | Evernorth
+- Compsych
+- Firefly Health Plan | Cigna PPO Network
+- First Health Network
+- Humana Medicare Advantage
+- JP Farley Corporation
+- Medicare ID
+- Mountain Health CO-OP | Engage Network (St Lukes)
+- Mountain Health CO-OP | Link Network (St Lukes)
+- Mountain Health Cooperative
+- Multi Plan PHCS
+- PacificSource | MyCare Network | Medicare Advantage (St Lukes)
+- PacificSource | Navigator Network (St Lukes)
+- Poppins Health
+- Railroad Medicare
+- Regence Blue Shield of Idaho | BCBS
+- Regence Blue Shield of Idaho | St Lukes Health Partners (Gold POS - Bronze Essentials POS - Silver)
+- Regence Blue Shield of Idaho | St Lukes Health Partners Align | Medicare Advantage
+- SelectHealth | St Lukes Health Partners
+- SelectHealth | St Lukes Health Partners | Medicare Advantage
+- St Lukes Health Plan | St Lukes Health Partners
+- Tricare West
+- UMR
+- United Healthcare | Optum
+- United Healthcare | Optum Medicare Advantage
+- UnitedHealthcare | St Lukes Health Partners | Medicare Advantage
+- Uprise EAP
+- Veterans Affairs (VA) TriWest Idaho
+
+### Illinois (IL) - 29
+- Aetna
+- Blue Cross Blue Shield | Anthem (Blue Card)
+- Blue Cross and Blue Shield of Illinois BCBS | HMO - Essential Health Partners IPA
+- Blue Cross and Blue Shield of Illinois BCBS | HMO - Essential Health Partners Kane County
+- Blue Cross and Blue Shield of Illinois BCBS | HMO - Essential Health Partners Silver Cross
+- Blue Cross and Blue Shield of Illinois BCBS | PPO
+- Blue Cross and Blue Shield of Illinois BCBS | PPO - Blue Choice
+- Blue Cross and Blue Shield of Illinois | BCBS Medicare Advantage (HMO | PPO)
+- Carelon
+- Cigna | Evernorth
+- Compsych
+- Devoted Health | Medicare Advantage
+- Firefly Health Plan | Cigna PPO Network
+- First Health Network
+- HealthSpring | Medicare Advantage
+- Humana Medicare Advantage
+- JP Farley Corporation
+- Medica
+- Medicare IL
+- Multi Plan PHCS
+- Optum Serve
+- Oscar Health
+- Poppins Health
+- Railroad Medicare
+- Tricare West
+- UMR
+- United Healthcare | Optum
+- United Healthcare | Optum Medicare Advantage
+- Uprise EAP
+
+### Indiana (IN) - 27
+- Adventist Health Associates | Employee Health Plan
+- Adventist Health Associates | Non-Employee Health Plan
+- Aetna
+- Anthem Blue Cross and Blue Shield Indiana | BCBS
+- Anthem Blue Cross and Blue Shield Indiana | Medicare Advantage
+- Blue Cross Blue Shield | Anthem (Blue Card)
+- Carelon
+- Cigna | Evernorth
+- Compsych
+- Devoted Health | Medicare Advantage
+- Encore Health Network
+- Firefly Health Plan | Cigna PPO Network
+- First Health Network
+- HealthSpring | Medicare Advantage
+- Humana Medicare Advantage
+- JP Farley Corporation
+- Medicare IN
+- Multi Plan PHCS
+- Optum Serve
+- Physicians Health Plan (IN)
+- Poppins Health
+- Railroad Medicare
+- Tricare East | Out of Network Provider
+- UMR
+- United Healthcare | Optum
+- United Healthcare | Optum Medicare Advantage
+- Uprise EAP
+
+### Iowa (IA) - 22
+- Aetna
+- Blue Cross Blue Shield | Anthem (Blue Card)
+- Carelon
+- Cigna | Evernorth
+- Compsych
+- Devoted Health | Medicare Advantage
+- Firefly Health Plan | Cigna PPO Network
+- First Health Network
+- Humana Medicare Advantage
+- JP Farley Corporation
+- Medicare IA
+- Multi Plan PHCS
+- Optum Serve
+- Oscar Health
+- Poppins Health
+- Railroad Medicare
+- Tricare West
+- UMR
+- United Healthcare | Optum
+- United Healthcare | Optum Medicare Advantage
+- Uprise EAP
+- Wellmark Blue Cross and Blue Shield of Iowa | BCBS
+
+### Kansas (KS) - 20
+- Adventist Health Associates | Employee Health Plan
+- Adventist Health Associates | Non-Employee Health Plan
+- Aetna
+- Blue Cross and Blue Shield of Kansas | BCBS
+- Carelon
+- Cigna | Evernorth
+- Compsych
+- Firefly Health Plan | Cigna PPO Network
+- First Health Network
+- HealthSpring | Medicare Advantage
+- JP Farley Corporation
+- Multi Plan PHCS
+- Optum Serve
+- Oscar Health
+- Poppins Health
+- Tricare West
+- UMR
+- United Healthcare | Optum
+- United Healthcare | Optum Medicare Advantage
+- Uprise EAP
+
+### Kentucky (KY) - 18
+- Aetna
+- Anthem Blue Cross and Blue Shield Kentucky | BCBS
+- Anthem Blue Cross and Blue Shield Kentucky | Medicare Advantage
+- Blue Cross Blue Shield | Anthem (Blue Card)
+- Carelon
+- Cigna | Evernorth
+- Compsych
+- Firefly Health Plan | Cigna PPO Network
+- First Health Network
+- JP Farley Corporation
+- Multi Plan PHCS
+- Optum Serve
+- Poppins Health
+- Tricare East | Out of Network Provider
+- UMR
+- United Healthcare | Optum
+- United Healthcare | Optum Medicare Advantage
+- Uprise EAP
+
+### Louisiana (LA) - 27
+- Adventist Health Associates | Employee Health Plan
+- Adventist Health Associates | Non-Employee Health Plan
+- Aetna
+- Blue Cross Blue Shield | Anthem (Blue Card)
+- Blue Cross and Blue Shield of Louisiana | BCBS
+- Blue Cross and Blue Shield of Louisiana | Medicare Advantage
+- Carelon
+- Christus Health Plan Exchange
+- Cigna | Evernorth
+- Compsych
+- Devoted Health | Medicare Advantage
+- Firefly Health Plan | Cigna PPO Network
+- First Health Network
+- HealthSpring | Medicare Advantage
+- Humana Medicare Advantage
+- JP Farley Corporation
+- Medicare LA
+- Multi Plan PHCS
+- Municipal Health Benefit Program
+- Optum Serve
+- Poppins Health
+- Railroad Medicare
+- Tricare West
+- UMR
+- United Healthcare | Optum
+- United Healthcare | Optum Medicare Advantage
+- Uprise EAP
+
+### Maine (ME) - 28
+- Adventist Health Associates | Employee Health Plan
+- Adventist Health Associates | Non-Employee Health Plan
+- Aetna
+- Anthem Blue Cross Blue Shield Maine | BCBS Medicare Advantage
+- Anthem Blue Cross and Blue Shield Maine | BCBS (PPO | HMO | POS)
+- Blue Cross Blue Shield | Anthem (Blue Card)
+- Carelon
+- Cigna | Evernorth
+- Community Health Options
+- Compsych
+- Firefly Health Plan | Cigna PPO Network
+- First Health Network
+- Harvard Pilgrim
+- Humana Medicare Advantage
+- JP Farley Corporation
+- Maine Health (Aetna)
+- Martins Point (Generations Advantage Medicare Advantage)
+- Martins Point (US Family Health Plans)
+- Medicare ME
+- Multi Plan PHCS
+- Optum Serve
+- Poppins Health
+- Railroad Medicare
+- Tricare East | Out of Network Provider
+- UMR
+- United Healthcare | Optum
+- United Healthcare | Optum Medicare Advantage
+- Uprise EAP
+
+### Maryland (MD) - 28
+- Aetna
+- Aetna Medicare Advantage
+- Blue Cross Blue Shield | Anthem (Blue Card)
+- CareFirst Blue Cross Blue Shield | Medicare Advantage Complete
+- CareFirst Blue Cross Blue Shield | Medicare Advantage Essential
+- CareFirst Blue Cross Blue Shield | Medicare Advantage Group
+- CareFirst Blue Cross Blue Shield | Medicare Advantage Salute
+- CareFirst BlueCross BlueShield Maryland | BCBS HMO
+- CareFirst BlueCross BlueShield Maryland | BCBS PPO
+- Carelon
+- Cigna | Evernorth
+- Compsych
+- Firefly Health Plan | Cigna PPO Network
+- First Health Network
+- HealthSpring | Medicare Advantage
+- Humana Medicare Advantage
+- JP Farley Corporation
+- Johns Hopkins Healthcare | JHHC
+- Medicare MD
+- Multi Plan PHCS
+- Optum Serve
+- Poppins Health
+- Railroad Medicare
+- Tricare East | Out of Network Provider
+- UMR
+- United Healthcare | Optum
+- United Healthcare | Optum Medicare Advantage
+- Uprise EAP
+
+### Massachusetts (MA) - 30
+- Adventist Health Associates | Employee Health Plan
+- Adventist Health Associates | Non-Employee Health Plan
+- Aetna
+- Aetna Medicare Advantage
+- Blue Cross Blue Shield of Massachusetts | BCBS Medicare Advantage (HMO | PPO)
+- Blue Cross Blue Shield | Anthem (Blue Card)
+- Blue Cross and Blue Shield of Massachusetts | BCBS
+- Carelon
+- Cigna | Evernorth
+- Compsych
+- Fallon Health | Medicare Advantage
+- Firefly Health Plan | Cigna PPO Network
+- First Health Network
+- Harvard Pilgrim
+- Humana Medicare Advantage
+- JP Farley Corporation
+- Mass General Brigham (Optum)
+- Medicare Massachusetts
+- Multi Plan PHCS
+- Optum Serve
+- Poppins Health
+- Railroad Medicare
+- Tricare East | Out of Network Provider
+- Tufts Health Plan
+- Tufts Health Plan Medicare Advantage
+- UMR
+- United Healthcare | Optum
+- United Healthcare | Optum Medicare Advantage
+- Uprise EAP
+- WellSense Qualified Health Plan | Commercial
+
+### Michigan (MI) - 31
+- ASR
+- Adventist Health Associates | Employee Health Plan
+- Adventist Health Associates | Non-Employee Health Plan
+- Aetna
+- Aetna Medicare Advantage
+- Alliance Health and Life (HAP)
+- Blue Care Network of Michigan
+- Blue Care Network of Michigan | Medicare Advantage
+- Blue Cross Blue Shield of Michigan | Medicare Plus Blue PPO
+- Blue Cross Blue Shield of Michigan | Traditional PPO
+- Carelon
+- Cigna | Evernorth
+- Compsych
+- Firefly Health Plan | Cigna PPO Network
+- First Health Network
+- Humana Medicare Advantage
+- JP Farley Corporation
+- Medicare MI
+- Multi Plan PHCS
+- Optum Serve
+- Oscar Health
+- Physicians Health Plan (MI and OH)
+- Poppins Health
+- Priority Health Group
+- Priority Health Group Medicare Advantage
+- Railroad Medicare
+- Tricare East | Out of Network Provider
+- UMR
+- United Healthcare | Optum
+- United Healthcare | Optum Medicare Advantage
+- Uprise EAP
+
+### Minnesota (MN) - 22
+- Adventist Health Associates | Employee Health Plan
+- Adventist Health Associates | Non-Employee Health Plan
+- Aetna
+- Carelon
+- Cigna | Evernorth
+- Compsych
+- Firefly Health Plan | Cigna PPO Network
+- First Health Network
+- Humana Medicare Advantage
+- Intellect EAP
+- JP Farley Corporation
+- Medica
+- Medicare MN
+- Multi Plan PHCS
+- Optum Serve
+- Poppins Health
+- Railroad Medicare
+- Tricare West
+- UMR
+- United Healthcare | Optum
+- United Healthcare | Optum Medicare Advantage
+- Uprise EAP
+
+### Mississippi (MS) - 28
+- Adventist Health Associates | Employee Health Plan
+- Adventist Health Associates | Non-Employee Health Plan
+- Aetna
+- Blue Cross Blue Shield of Mississippi | BCBS
+- Blue Cross Blue Shield of Mississippi | Medicare Advantage
+- Blue Cross Blue Shield of Mississippi | State and School Employee
+- Blue Cross Blue Shield | Anthem (Blue Card)
+- Carelon
+- Cigna | Evernorth
+- Compsych
+- Devoted Health | Medicare Advantage
+- Firefly Health Plan | Cigna PPO Network
+- First Health Network
+- HealthSpring | Medicare Advantage
+- Humana Medicare Advantage
+- JP Farley Corporation
+- Medicare MS
+- Multi Plan PHCS
+- Municipal Health Benefit Program
+- Optum Serve
+- Oscar Health
+- Poppins Health
+- Railroad Medicare
+- Tricare East | Out of Network Provider
+- UMR
+- United Healthcare | Optum
+- United Healthcare | Optum Medicare Advantage
+- Uprise EAP
+
+### Missouri (MO) - 27
+- Adventist Health Associates | Employee Health Plan
+- Adventist Health Associates | Non-Employee Health Plan
+- Aetna
+- Anthem Blue Cross and Blue Shield Missouri | HMO - PPO
+- Anthem Blue Cross and Blue Shield Missouri | Medicare Advantage
+- Blue Cross and Blue Shield of Kansas City | BCBS
+- Carelon
+- Cigna | Evernorth
+- Compsych
+- Devoted Health | Medicare Advantage
+- Firefly Health Plan | Cigna PPO Network
+- First Health Network
+- HealthSpring | Medicare Advantage
+- Humana Medicare Advantage
+- JP Farley Corporation
+- Medicare MO
+- Multi Plan PHCS
+- Municipal Health Benefit Program
+- Optum Serve
+- Oscar Health
+- Poppins Health
+- Railroad Medicare
+- Tricare West
+- UMR
+- United Healthcare | Optum
+- United Healthcare | Optum Medicare Advantage
+- Uprise EAP
+
+### Montana (MT) - 18
+- Aetna
+- Blue Cross Blue Shield | Anthem (Blue Card)
+- Blue Cross and Blue Shield of Montana Medicare Advantage
+- Blue Cross and Blue Shield of Montana | BCBS
+- Carelon
+- Cigna | Evernorth
+- Compsych
+- Firefly Health Plan | Cigna PPO Network
+- First Health Network
+- JP Farley Corporation
+- Mountain Health Cooperative
+- Multi Plan PHCS
+- Poppins Health
+- Tricare West
+- UMR
+- United Healthcare | Optum
+- United Healthcare | Optum Medicare Advantage
+- Uprise EAP
+
+### Nebraska (NE) - 28
+- Adventist Health Associates | Employee Health Plan
+- Adventist Health Associates | Non-Employee Health Plan
+- Aetna
+- Blue Cross Blue Shield | Anthem (Blue Card)
+- Blue Cross and Blue Shield of Nebraska | BCBS
+- Blue Cross and Blue Shield of Nebraska | Medicare Advantage
+- Carelon
+- Cigna | Evernorth
+- Compsych
+- Devoted Health | Medicare Advantage
+- Firefly Health Plan | Cigna PPO Network
+- First Health Network
+- Humana Medicare Advantage
+- Intellect EAP
+- JP Farley Corporation
+- Medica
+- Medicare NE
+- Midlands Choice
+- Multi Plan PHCS
+- Optum Serve
+- Oscar Health
+- Poppins Health
+- Railroad Medicare
+- Tricare West
+- UMR
+- United Healthcare | Optum
+- United Healthcare | Optum Medicare Advantage
+- Uprise EAP
+
+### Nevada (NV) - 27
+- Adventist Health Associates | Employee Health Plan
+- Adventist Health Associates | Non-Employee Health Plan
+- Aetna
+- Anthem Blue Cross and Blue Shield Nevada Medicare Advantage
+- Anthem Blue Cross and Blue Shield Nevada | BCBS
+- Blue Cross Blue Shield | Anthem (Blue Card)
+- Carelon
+- Cigna | Evernorth
+- Compsych
+- Devoted Health | Medicare Advantage
+- Firefly Health Plan | Cigna PPO Network
+- First Health Network
+- Health Plan of Nevada
+- Hometown Health of NV (Renown Health)
+- Hometown Health of NV (Renown Health) Medicare Advantage
+- Humana Medicare Advantage
+- Imperial Insurance Companies NV
+- JP Farley Corporation
+- Medicare NV
+- Multi Plan PHCS
+- Poppins Health
+- Railroad Medicare
+- Tricare West
+- UMR
+- United Healthcare | Optum
+- United Healthcare | Optum Medicare Advantage
+- Uprise EAP
+
+### New Hampshire (NH) - 26
+- Aetna
+- Anthem Blue Cross and Blue Shield of New Hampshire | BCBS
+- Anthem Blue Cross and Blue Shield of New Hampshire | Medicare Advantage
+- Blue Cross Blue Shield | Anthem (Blue Card)
+- Carelon
+- Cigna | Evernorth
+- Community Health Options
+- Compsych
+- Firefly Health Plan | Cigna PPO Network
+- First Health Network
+- Harvard Pilgrim
+- Humana Medicare Advantage
+- JP Farley Corporation
+- Maine Health (Aetna)
+- Martins Point (Generations Advantage Medicare Advantage)
+- Martins Point (US Family Health Plans)
+- Medicare NH
+- Multi Plan PHCS
+- Optum Serve
+- Poppins Health
+- Railroad Medicare
+- Tricare East | Out of Network Provider
+- UMR
+- United Healthcare | Optum
+- United Healthcare | Optum Medicare Advantage
+- Uprise EAP
+
+### New Jersey (NJ) - 33
+- Adventist Health Associates | Employee Health Plan
+- Adventist Health Associates | Non-Employee Health Plan
+- Aetna
+- Aetna Medicare Advantage
+- AmeriHealth Administrators
+- AmeriHealth Medicare Advantage
+- AmeriHealth New Jersey
+- Blue Cross Blue Shield | Anthem (Blue Card)
+- Carelon
+- Cigna | Evernorth
+- Cigna | Open Access Plus New Jersey
+- Clover Health Medicare Advantage
+- Compsych
+- Firefly Health Plan | Cigna PPO Network
+- First Health Network
+- HealthSpring | Medicare Advantage
+- Horizon Blue Cross and Blue Shield of New Jersey | BCBS - HMO
+- Horizon Blue Cross and Blue Shield of New Jersey | BCBS - PPO
+- Horizon Blue Cross and Blue Shield of New Jersey | BCBS Medicare Advantage (HMO | PPO)
+- Humana Medicare Advantage
+- Independence Blue Cross | BCBS
+- JP Farley Corporation
+- Medicare NJ
+- Multi Plan PHCS
+- Optum Serve
+- Oscar Health
+- Poppins Health
+- Railroad Medicare
+- Tricare East | Out of Network Provider
+- UMR
+- United Healthcare | Optum
+- United Healthcare | Optum Medicare Advantage
+- Uprise EAP
+
+### New Mexico (NM) - 25
+- Aetna
+- Blue Cross and Blue Shield of New Mexico | Blue Advantage HMO | Blue Preferred PPO
+- Blue Cross and Blue Shield of New Mexico | Blue Community HMO
+- Blue Cross and Blue Shield of New Mexico | Medicare Advantage
+- Blue Cross and Blue Shield of New Mexico | PPO PAR POS FEP HMO
+- Carelon
+- Christus Health Plan Medicare Advantage
+- Cigna | Evernorth
+- Compsych
+- Devoted Health | Medicare Advantage
+- Firefly Health Plan | Cigna PPO Network
+- First Health Network
+- HealthSpring | Medicare Advantage
+- Humana Medicare Advantage
+- JP Farley Corporation
+- Medicare NM
+- Multi Plan PHCS
+- Poppins Health
+- Railroad Medicare
+- Tricare West
+- UMR
+- United Healthcare | Optum
+- United Healthcare | Optum Medicare Advantage
+- Uprise EAP
+- Veterans Affairs (VA) TriWest New Mexico
+
+### New York (NY) - 20
+- Adventist Health Associates | Employee Health Plan
+- Adventist Health Associates | Non-Employee Health Plan
+- Aetna
+- Cigna | Evernorth
+- Compsych
+- Firefly Health Plan | Cigna PPO Network
+- First Health Network
+- HealthSpring | Medicare Advantage
+- Highmark Blue Cross Blue Shield of Western New York
+- Humana Medicare Advantage
+- JP Farley Corporation
+- Martins Point (US Family Health Plans)
+- Multi Plan PHCS
+- Optum Serve
+- Poppins Health
+- Tricare East | Out of Network Provider
+- UMR
+- United Healthcare | Optum
+- United Healthcare | Optum Medicare Advantage
+- Uprise EAP
+
+### North Carolina (NC) - 28
+- Adventist Health Associates | Employee Health Plan
+- Adventist Health Associates | Non-Employee Health Plan
+- Aetna
+- Blue Cross Blue Shield | Anthem (Blue Card)
+- Blue Cross and Blue Shield of North Carolina | BCBS
+- Blue Cross and Blue Shield of North Carolina | BCBS Medicare Advantage
+- Carelon
+- Cigna | Evernorth
+- Compsych
+- Devoted Health | Medicare Advantage
+- Firefly Health Plan | Cigna PPO Network
+- First Health Network
+- HealthSpring | Medicare Advantage
+- Humana Medicare Advantage
+- JP Farley Corporation
+- Medcost NC
+- Medicare NC
+- Multi Plan PHCS
+- Optum Serve
+- Oscar Health
+- Poppins Health
+- Railroad Medicare
+- State Health Plan | North Carolina
+- Tricare East | Out of Network Provider
+- UMR
+- United Healthcare | Optum
+- United Healthcare | Optum Medicare Advantage
+- Uprise EAP
+
+### North Dakota (ND) - 18
+- Adventist Health Associates | Employee Health Plan
+- Adventist Health Associates | Non-Employee Health Plan
+- Aetna
+- Blue Cross Blue Shield | Anthem (Blue Card)
+- Carelon
+- Cigna | Evernorth
+- Compsych
+- Firefly Health Plan | Cigna PPO Network
+- First Health Network
+- Humana Medicare Advantage
+- Intellect EAP
+- Poppins Health
+- Railroad Medicare
+- Tricare West
+- UMR
+- United Healthcare | Optum
+- United Healthcare | Optum Medicare Advantage
+- Uprise EAP
+
+### Ohio (OH) - 27
+- Aetna
+- Anthem Blue Cross Blue Shield of Ohio | BCBS Medicare Advantage (HMO | PPO)
+- Anthem Blue Cross and Blue Shield Ohio | BCBS
+- Blue Cross Blue Shield | Anthem (Blue Card)
+- Carelon
+- Cigna | Evernorth
+- Compsych
+- Devoted Health | Medicare Advantage
+- Firefly Health Plan | Cigna PPO Network
+- First Health Network
+- HealthSmart Accel
+- HealthSmart PPO
+- HealthSpring | Medicare Advantage
+- Humana Medicare Advantage
+- JP Farley Corporation
+- Medical Mutual
+- Medicare OH
+- Multi Plan PHCS
+- Optum Serve
+- Oscar Health
+- Poppins Health
+- Railroad Medicare
+- Tricare East | Out of Network Provider
+- UMR
+- United Healthcare | Optum
+- United Healthcare | Optum Medicare Advantage
+- Uprise EAP
+
+### Oklahoma (OK) - 31
+- Adventist Health Associates | Employee Health Plan
+- Adventist Health Associates | Non-Employee Health Plan
+- Aetna
+- Blue Cross Blue Shield of Oklahoma | BCBS Blue Advantage PPO
+- Blue Cross Blue Shield of Oklahoma | BCBS Blue Preferred PPO
+- Blue Cross Blue Shield of Oklahoma | BCBS Medicare Advantage
+- Blue Cross Blue Shield of Oklahoma | BCBS Native Blue HMO
+- Blue Cross Blue Shield | Anthem (Blue Card)
+- Blue Cross and Blue Shield of Oklahoma | BCBS Blue Choice PPO
+- Blue Cross and Blue Shield of Oklahoma | BCBS Blue Traditional HMO
+- Carelon
+- Cigna | Evernorth
+- Compsych
+- Devoted Health | Medicare Advantage
+- Firefly Health Plan | Cigna PPO Network
+- First Health Network
+- HealthSpring | Medicare Advantage
+- Humana Medicare Advantage
+- JP Farley Corporation
+- Medicare OK
+- Multi Plan PHCS
+- Municipal Health Benefit Program
+- Optum Serve
+- Oscar Health
+- Poppins Health
+- Railroad Medicare
+- Tricare West
+- UMR
+- United Healthcare | Optum
+- United Healthcare | Optum Medicare Advantage
+- Uprise EAP
+
+### Oregon (OR) - 24
+- Adventist Health Associates | Employee Health Plan
+- Adventist Health Associates | Non-Employee Health Plan
+- Aetna
+- Blue Cross Blue Shield | Anthem (Blue Card)
+- Carelon
+- Cigna | Evernorth
+- Compsych
+- Devoted Health | Medicare Advantage
+- Firefly Health Plan | Cigna PPO Network
+- First Health Network
+- HealthSpring | Medicare Advantage
+- Humana Medicare Advantage
+- JP Farley Corporation
+- Medicare OR
+- Moda Health
+- Multi Plan PHCS
+- Poppins Health
+- Regence BlueCross BlueShield of Oregon | BCBS
+- Regence BlueCross BlueShield of Oregon | BCBS Medicare Advantage
+- Tricare West
+- UMR
+- United Healthcare | Optum
+- United Healthcare | Optum Medicare Advantage
+- Uprise EAP
+
+### Pennsylvania (PA) - 46
+- Aetna
+- Aetna Medicare Advantage
+- Ambetter Health | Commercial
+- AmeriHealth Administrators
+- AmeriHealth Medicare Advantage
+- AmeriHealth Pennsylvania
+- Capital BlueCross of Pennsylvania | BCBS
+- Capital BlueCross of Pennsylvania | BCBS Medicare Advantage
+- Carelon
+- Cigna | Evernorth
+- Clover Health Medicare Advantage
+- Compsych
+- Devoted Health | Medicare Advantage
+- Firefly Health Plan | Cigna PPO Network
+- First Health Network
+- Geisinger Health Plan
+- Geisinger Health Plan Medicare Advantage (HMO | PPO)
+- HealthSpring | Medicare Advantage
+- Highmark Blue Cross Blue Shield of Pennsylvania | Exchange
+- Highmark Blue Cross Blue Shield of Pennsylvania | Medicare Advantage
+- Highmark Blue Cross Blue Shield of Pennsylvania | PPO - HMO
+- Humana Medicare Advantage
+- Independence Administrators
+- Independence Blue Cross | BCBS
+- Independence Blue Exchange
+- JP Farley Corporation
+- Keystone 65 Medicare Advantage
+- Keystone Health Plan East HMO (CHIP)
+- Keystone Health Plan East HMO | POS
+- Martins Point (US Family Health Plans)
+- Medicare PA
+- Multi Plan PHCS
+- Optum Serve
+- Oscar Health
+- Personal Choice 65 Medicare
+- Personal Choice PPO | EPO
+- Poppins Health
+- Railroad Medicare
+- Tricare East | Out of Network Provider
+- UMR
+- UPMC
+- UPMC for Life Medicare Advantage
+- United Healthcare | Optum
+- United Healthcare | Optum Medicare Advantage
+- Uprise EAP
+- Wellcare by Allwell | Pennsylvania Health and Wellness
+
+### Rhode Island (RI) - 19
+- Aetna
+- Blue Cross Blue Shield | Anthem (Blue Card)
+- Blue Cross and Blue Shield of Rhode Island Medicare Advantage
+- Blue Cross and Blue Shield of Rhode Island | BCBS
+- Carelon
+- Cigna | Evernorth
+- Compsych
+- Firefly Health Plan | Cigna PPO Network
+- First Health Network
+- JP Farley Corporation
+- Multi Plan PHCS
+- Optum Serve
+- Poppins Health
+- Tricare East | Out of Network Provider
+- Tufts Health Plan
+- UMR
+- United Healthcare | Optum
+- United Healthcare | Optum Medicare Advantage
+- Uprise EAP
+
+### South Carolina (SC) - 34
+- Absolute Total Care | Healthy Connections Medicaid
+- Adventist Health Associates | Employee Health Plan
+- Adventist Health Associates | Non-Employee Health Plan
+- Aetna
+- Ambetter from Absolute Total Care | Commercial
+- AnMed Employee Program
+- Blue Cross Blue Shield | Anthem (Blue Card)
+- Blue Cross and Blue Shield of South Carolina Healthy Blue | Healthy Connections Medicaid
+- Blue Cross and Blue Shield of South Carolina Medicare Advantage
+- Blue Cross and Blue Shield of South Carolina | BCBS
+- Carelon
+- Cigna | Evernorth
+- Clover Health Medicare Advantage
+- Compsych
+- Devoted Health | Medicare Advantage
+- Firefly Health Plan | Cigna PPO Network
+- First Health Network
+- HealthSpring | Medicare Advantage
+- Humana Healthy Horizons | Healthy Connections Medicaid
+- Humana Medicare Advantage
+- JP Farley Corporation
+- Medcost SC
+- Medicare SC
+- Multi Plan PHCS
+- Optum Serve
+- Poppins Health
+- Railroad Medicare
+- South Carolina DHHS | Healthy Connections Medicaid
+- Tricare East | Out of Network Provider
+- UMR
+- United Healthcare | Optum
+- United Healthcare | Optum Medicare Advantage
+- Uprise EAP
+- Wellcare Prime by Absolute Total Care Medicare Advantage
+
+### South Dakota (SD) - 24
+- Adventist Health Associates | Employee Health Plan
+- Adventist Health Associates | Non-Employee Health Plan
+- Aetna
+- Avera Health Plans
+- Blue Cross Blue Shield | Anthem (Blue Card)
+- Carelon
+- Cigna | Evernorth
+- Compsych
+- Firefly Health Plan | Cigna PPO Network
+- First Health Network
+- Humana Medicare Advantage
+- Intellect EAP
+- JP Farley Corporation
+- Medicare SD
+- Multi Plan PHCS
+- Poppins Health
+- Railroad Medicare
+- Sanford Health Plan
+- Tricare West
+- UMR
+- United Healthcare | Optum
+- United Healthcare | Optum Medicare Advantage
+- Uprise EAP
+- Wellmark Blue Cross Blue Shield of South Dakota | BCBS
+
+### Tennessee (TN) - 29
+- Adventist Health Associates | Employee Health Plan
+- Adventist Health Associates | Non-Employee Health Plan
+- Aetna
+- Blue Cross Blue Shield | Anthem (Blue Card)
+- BlueCross BlueShield of Tennessee Medicare Advantage
+- BlueCross BlueShield of Tennessee | BCBS
+- Carelon
+- Cigna Metro National Public Schools (MNPS)
+- Cigna | Evernorth
+- Compsych
+- Devoted Health | Medicare Advantage
+- Firefly Health Plan | Cigna PPO Network
+- First Farmers
+- First Health Network
+- HealthSpring | Medicare Advantage
+- Humana Medicare Advantage
+- JP Farley Corporation
+- Medicare TN
+- Multi Plan PHCS
+- Municipal Health Benefit Program
+- Optum Serve
+- Oscar Health
+- Poppins Health
+- Railroad Medicare
+- Tricare East | Out of Network Provider
+- UMR
+- United Healthcare | Optum
+- United Healthcare | Optum Medicare Advantage
+- Uprise EAP
+
+### Texas (TX) - 57
+- Adventist Health Associates | Employee Health Plan
+- Adventist Health Associates | Non-Employee Health Plan
+- Aetna
+- Aetna Medicare Advantage
+- Ambetter by Superior Health Plan
+- Baylor Scott and White Health Plan
+- Baylor Scott and White Health Plan Medicare Advantage
+- Blue Cross Blue Shield of Texas HMO
+- Blue Cross Blue Shield of Texas PPO
+- Blue Cross Blue Shield of Texas | Blue Advantage HMO (BAV)
+- Blue Cross Blue Shield of Texas | Medicare Advantage
+- Blue Cross Blue Shield of Texas | MyBlue (BFT)
+- Blue Cross Blue Shield | Anthem (Blue Card)
+- Carelon
+- Christus Health Plan Exchange
+- Christus Health Plan Medicare Advantage
+- Cigna | Evernorth
+- Clover Health Medicare Advantage
+- Compsych
+- Devoted Health | Medicare Advantage
+- EHN | AUTO CLUB ENTERPRISES
+- EHN | BUIST BYARS AND TAYLOR
+- EHN | CHILDRENS MEDICAL GROUP
+- EHN | CITY OF TEMPLE
+- EHN | CLASSIC CHEVROLET
+- EHN | DECENT HEALTH INC
+- EHN | ENCORE ENTERPRISES
+- EHN | FAMILY EMERGENCY ROOM LLC
+- EHN | HUMBLE ISD
+- EHN | MALONE INDUSTRIAL MACHINE
+- EHN | STAR TRANSPORTATION
+- EHN | THRIVE MORTGAGE
+- EHN | VINTAGE CHURCH
+- EHN | WHOLE HEALTH PLAN
+- Firefly Health Plan | Cigna PPO Network
+- First Health Network
+- HealthSpring | Medicare Advantage
+- Healthcare Highways
+- Humana Medicare Advantage
+- Imperial Insurance Companies TX
+- JP Farley Corporation
+- Medicare TX
+- Memorial Hermann Health Plan
+- Moda Health
+- Multi Plan PHCS
+- Municipal Health Benefit Program
+- Oscar Health
+- Poppins Health
+- Railroad Medicare
+- SCAN Health Plan Medicare Advantage Texas
+- Tricare West
+- UMR
+- United Healthcare | Optum
+- United Healthcare | Optum Medicare Advantage
+- Uprise EAP
+- Veterans Affairs (VA) TriWest Texas
+- WellCare by Allwell Medicare Advantage
+
+### Utah (UT) - 28
+- Adventist Health Associates | Employee Health Plan
+- Adventist Health Associates | Non-Employee Health Plan
+- Aetna
+- Blue Cross Blue Shield | Anthem (Blue Card)
+- Carelon
+- Cigna | Evernorth
+- Compsych
+- Devoted Health | Medicare Advantage
+- EMI Health
+- Firefly Health Plan | Cigna PPO Network
+- First Health Network
+- HealthSpring | Medicare Advantage
+- Humana Medicare Advantage
+- Intellect EAP
+- JP Farley Corporation
+- Medicare UT
+- Multi Plan PHCS
+- Poppins Health
+- Railroad Medicare
+- Regence BlueCross BlueShield of Utah | BCBS
+- Regence BlueCross and BlueShield of Utah | BCBS Medicare Advantage (HMO | PPO)
+- SelectHealth
+- SelectHealth Medicare Advantage
+- Tricare West
+- UMR
+- United Healthcare | Optum
+- United Healthcare | Optum Medicare Advantage
+- Uprise EAP
+
+### Virginia (VA) - 32
+- Adventist Health Associates | Employee Health Plan
+- Adventist Health Associates | Non-Employee Health Plan
+- Aetna
+- Anthem Blue Cross and Blue Shield Virginia Medicare Advantage
+- Anthem Blue Cross and Blue Shield Virginia | BCBS HMO
+- Anthem Blue Cross and Blue Shield Virginia | BCBS PPO
+- Anthem Blue Cross and Blue Shield Virginia | Exchange
+- CareFirst Blue Cross Blue Shield | Medicare Advantage Group
+- CareFirst Blue Cross and Blue Shield of Virginia | BCBS HMO
+- CareFirst Blue Cross and Blue Shield of Virginia | BCBS PPO
+- Carelon
+- Cigna | Evernorth
+- Compsych
+- Devoted Health | Medicare Advantage
+- Firefly Health Plan | Cigna PPO Network
+- First Health Network
+- HealthSpring | Medicare Advantage
+- Humana Medicare Advantage
+- JP Farley Corporation
+- Medcost VA
+- Medicare VA
+- Multi Plan PHCS
+- Optum Serve
+- Oscar Health
+- Poppins Health
+- Railroad Medicare
+- Sentara Health Plans (Optima Health)
+- Tricare East | Out of Network Provider
+- UMR
+- United Healthcare | Optum
+- United Healthcare | Optum Medicare Advantage
+- Uprise EAP
+
+### Washington (WA) - 27
+- Adventist Health Associates | Employee Health Plan
+- Adventist Health Associates | Non-Employee Health Plan
+- Aetna
+- Ambetter from Coordinated Care | Commercial
+- Carelon
+- Cigna | Evernorth
+- Compsych
+- Devoted Health | Medicare Advantage
+- Firefly Health Plan | Cigna PPO Network
+- First Health Network
+- HealthSpring | Medicare Advantage
+- Humana Medicare Advantage
+- JP Farley Corporation
+- Life Wise Health
+- Medicare WA
+- Multi Plan PHCS
+- Poppins Health
+- Premera Blue Cross Washington | BCBS
+- Regence BlueShield Washington | BCBS
+- Regence BlueShield of Washington Medicare Advantage
+- Tricare West
+- UMR
+- United Healthcare | Optum
+- United Healthcare | Optum Medicare Advantage
+- Uprise EAP
+- Veterans Affairs (VA) TriWest Washington
+- Wellcare | Medicare Advantage
+
+### Washington DC (DC) - 27
+- Adventist Health Associates | Employee Health Plan
+- Adventist Health Associates | Non-Employee Health Plan
+- Aetna
+- Blue Cross Blue Shield | Anthem (Blue Card)
+- CareFirst Blue Cross Blue Shield | Medicare Advantage Complete
+- CareFirst Blue Cross Blue Shield | Medicare Advantage Group
+- CareFirst Blue Cross Blue Shield | Medicare Advantage Salute
+- CareFirst BlueCross BlueShield DC | BCBS HMO
+- CareFirst BlueCross BlueShield DC | BCBS PPO
+- Carelon
+- Cigna | Evernorth
+- Compsych
+- Firefly Health Plan | Cigna PPO Network
+- First Health Network
+- HealthSpring | Medicare Advantage
+- Humana Medicare Advantage
+- JP Farley Corporation
+- Medicare DC
+- Multi Plan PHCS
+- Optum Serve
+- Poppins Health
+- Railroad Medicare
+- Tricare East | Out of Network Provider
+- UMR
+- United Healthcare | Optum
+- United Healthcare | Optum Medicare Advantage
+- Uprise EAP
+
+### West Virginia (WV) - 22
+- Adventist Health Associates | Employee Health Plan
+- Adventist Health Associates | Non-Employee Health Plan
+- Aetna
+- Carelon
+- Caresource
+- Cigna | Evernorth
+- Compsych
+- Firefly Health Plan | Cigna PPO Network
+- First Health Network
+- Humana Medicare Advantage
+- Intellect EAP
+- JP Farley Corporation
+- Medicare WV
+- Multi Plan PHCS
+- Optum Serve
+- Poppins Health
+- Railroad Medicare
+- Tricare East | Out of Network Provider
+- UMR
+- United Healthcare | Optum
+- United Healthcare | Optum Medicare Advantage
+- Uprise EAP
+
+### Wisconsin (WI) - 30
+- Adventist Health Associates | Employee Health Plan
+- Adventist Health Associates | Non-Employee Health Plan
+- Aetna
+- Anthem Blue Cross Blue Shield of Wisconsin | BCBS
+- Anthem Blue Cross Blue Shield of Wisconsin | Medicare Advantage
+- Carelon
+- Cigna | Evernorth
+- Compsych
+- Dean Health Plan
+- Emblem Health
+- Firefly Health Plan | Cigna PPO Network
+- First Health Network
+- GHI
+- Humana Medicare Advantage
+- Intellect EAP
+- JP Farley Corporation
+- Medica
+- Medicare WI
+- Multi Plan PHCS
+- Optum Serve
+- Poppins Health
+- Railroad Medicare
+- Tricare East | Out of Network Provider
+- Tricare West
+- UMR
+- United Healthcare | Optum
+- United Healthcare | Optum Medicare Advantage
+- Uprise EAP
+- WPS Health Insurance
+- WPS Health Plan
+
+### Wyoming (WY) - 20
+- Adventist Health Associates | Employee Health Plan
+- Adventist Health Associates | Non-Employee Health Plan
+- Aetna
+- Blue Cross Blue Shield of Wyoming | BCBS
+- Blue Cross Blue Shield of Wyoming | Medicare Advantage
+- Blue Cross Blue Shield | Anthem (Blue Card)
+- Carelon
+- Cigna | Evernorth
+- Compsych
+- Firefly Health Plan | Cigna PPO Network
+- First Health Network
+- JP Farley Corporation
+- Multi Plan PHCS
+- Poppins Health
+- Tricare West
+- UMR
+- United Healthcare | Optum
+- United Healthcare | Optum Medicare Advantage
+- Uprise EAP
+- Veterans Affairs (VA) TriWest Wyoming
+
+## Carriers ranked by number of states
+
+- Aetna - 50
+- Cigna | Evernorth - 50
+- Compsych - 50
+- Firefly Health Plan | Cigna PPO Network - 50
+- First Health Network - 50
+- Poppins Health - 50
+- UMR - 50
+- United Healthcare | Optum - 50
+- United Healthcare | Optum Medicare Advantage - 50
+- Uprise EAP - 50
+- JP Farley Corporation - 49
+- Multi Plan PHCS - 49
+- Carelon - 48
+- Humana Medicare Advantage - 43
+- Railroad Medicare - 40
+- Adventist Health Associates | Employee Health Plan - 36
+- Adventist Health Associates | Non-Employee Health Plan - 36
+- Blue Cross Blue Shield | Anthem (Blue Card) - 35
+- Optum Serve - 34
+- HealthSpring | Medicare Advantage - 31
+- Devoted Health | Medicare Advantage - 28
+- Tricare East | Out of Network Provider - 26
+- Tricare West - 26
+- Oscar Health - 19
+- Aetna Medicare Advantage - 8
+- Medica - 7
+- Municipal Health Benefit Program - 7
+- Intellect EAP - 7
+- Clover Health Medicare Advantage - 5
+- Martins Point (US Family Health Plans) - 4
+- Moda Health - 3
+- AmeriHealth Administrators - 3
+- AmeriHealth Medicare Advantage - 3
+- Independence Blue Cross | BCBS - 3
+- Harvard Pilgrim - 3
+- CareFirst Blue Cross Blue Shield | Medicare Advantage Group - 3
+- Carelon | Medicare Advantage - 2
+- AnMed Employee Program - 2
+- Mountain Health Cooperative - 2
+- Christus Health Plan Exchange - 2
+- Community Health Options - 2
+- Maine Health (Aetna) - 2
+- Martins Point (Generations Advantage Medicare Advantage) - 2
+- CareFirst Blue Cross Blue Shield | Medicare Advantage Complete - 2
+- CareFirst Blue Cross Blue Shield | Medicare Advantage Salute - 2
+- Tufts Health Plan - 2
+- Christus Health Plan Medicare Advantage - 2
+- Blue Cross and Blue Shield of Alabama | BCBS - 1
+- Blue Cross and Blue Shield of Alabama | Medicare Advantage - 1
+- Medicare AL - 1
+- Medicare AK - 1
+- Premera Blue Cross Blue Shield of Alaska | BCBS - 1
+- Blue Cross Blue Shield of Arizona Medicare Advantage - 1
+- Blue Cross Blue Shield of Arizona | BCBS - 1
+- Imperial Insurance Companies AZ - 1
+- Medicare AZ - 1
+- SCAN Health Plan Medicare Advantage Arizona - 1
+- Veterans Affairs (VA) TriWest Arizona - 1
+- Ambetter from Arkansas Health and Wellness - 1
+- Arkansas Blue Cross Blue Shield Federal Employee Program (FEP) - 1
+- Arkansas Blue Cross and Blue Shield Medicare Advantage - 1
+- Arkansas Blue Cross and Blue Shield | BCBS - 1
+- Medicare AR - 1
+- Qualchoice - 1
+- Alignment Health Plan - 1
+- Anthem Blue Cross of California | Commercial - 1
+- Anthem Blue Cross of California | Medicare Advantage - 1
+- Blue Shield of California | BCBS - 1
+- Blue Shield of California | Medicare Advantage - 1
+- Health Net | Commercial - 1
+- Imperial Health Holdings Medical Group CA - 1
+- Imperial Health Plan of California - 1
+- Medicare CA - 1
+- Molina Healthcare Exchange - 1
+- Molina Healthcare Medicare Advantage - 1
+- SCAN Health Plan Medicare Advantage California - 1
+- Scripps Health Plan - 1
+- Sharp Health Plan - 1
+- Sharp Health Plan | Medicare Advantage - 1
+- Sutter Health Plan - 1
+- Sutter Senior Care - 1
+- Ventura County Health Care Plan - 1
+- Veterans Affairs (VA) TriWest California - 1
+- Western Health Advantage - 1
+- Anthem Blue Cross and Blue Shield of Colorado Medicare Advantage - 1
+- Anthem Blue Cross and Blue Shield of Colorado | GHI BMP - 1
+- Anthem Blue Cross and Blue Shield of Colorado | PPO - HMO - 1
+- Kaiser Permanente of CO | HMO - 1
+- Kaiser Permanente of CO | HMO Medicare Advantage - 1
+- Kaiser Permanente of CO | PPO - 1
+- Medicare CO - 1
+- Veterans Affairs (VA) TriWest Colorado - 1
+- Anthem Blue Cross and Blue Shield Connecticut | BCBS - 1
+- Anthem Blue Cross and Blue Shield of Connecticut Medicare Advantage - 1
+- ConnectiCare | Medicare Advantage - 1
+- Connecticare - 1
+- Medicare CT - 1
+- AmeriHealth Delaware - 1
+- Highmark Blue Cross Blue Shield Delaware Medicare Advantage - 1
+- Highmark Blue Cross Blue Shield Delaware | PPO HMO - 1
+- Medicare DE - 1
+- AvMed - 1
+- AvMed | Medicare Advantage - 1
+- DBM | B2B - 1
+- Florida Blue | BCBS | Blue Cross Blue Shield - 1
+- Florida Blue | Medicare Advantage - 1
+- Health First Health Plan - 1
+- Health First Health Plan | Medicare Advantage - 1
+- Medicare FL - 1
+- Anthem Blue Cross Blue Shield of Georgia | BCBS - HMO - 1
+- Anthem Blue Cross Blue Shield of Georgia | BCBS - PPO - 1
+- Anthem Blue Cross Blue Shield of Georgia | Medicare Advantage - 1
+- Anthem Blue Cross Blue Shield of Georgia | Pathways - 1
+- Medicare GA - 1
+- Hawaii Management Assurance Association (HMAA) - 1
+- Hawaii Medical Service Association | BCBS - 1
+- University Health Alliance (UHA) - 1
+- Veterans Affairs (VA) TriWest Hawaii - 1
+- Blue Cross of Idaho | BCBS - 1
+- Blue Cross of Idaho | Boise Municipal Health Care Trust (St Lukes) - 1
+- Blue Cross of Idaho | CarePoint (St Lukes) - 1
+- Blue Cross of Idaho | TrueBlue Rx | Medicare Advantage (St Lukes) - 1
+- Medicare ID - 1
+- Mountain Health CO-OP | Engage Network (St Lukes) - 1
+- Mountain Health CO-OP | Link Network (St Lukes) - 1
+- PacificSource | MyCare Network | Medicare Advantage (St Lukes) - 1
+- PacificSource | Navigator Network (St Lukes) - 1
+- Regence Blue Shield of Idaho | BCBS - 1
+- Regence Blue Shield of Idaho | St Lukes Health Partners (Gold POS - Bronze Essentials POS - Silver) - 1
+- Regence Blue Shield of Idaho | St Lukes Health Partners Align | Medicare Advantage - 1
+- SelectHealth | St Lukes Health Partners - 1
+- SelectHealth | St Lukes Health Partners | Medicare Advantage - 1
+- St Lukes Health Plan | St Lukes Health Partners - 1
+- UnitedHealthcare | St Lukes Health Partners | Medicare Advantage - 1
+- Veterans Affairs (VA) TriWest Idaho - 1
+- Blue Cross and Blue Shield of Illinois BCBS | HMO - Essential Health Partners IPA - 1
+- Blue Cross and Blue Shield of Illinois BCBS | HMO - Essential Health Partners Kane County - 1
+- Blue Cross and Blue Shield of Illinois BCBS | HMO - Essential Health Partners Silver Cross - 1
+- Blue Cross and Blue Shield of Illinois BCBS | PPO - 1
+- Blue Cross and Blue Shield of Illinois BCBS | PPO - Blue Choice - 1
+- Blue Cross and Blue Shield of Illinois | BCBS Medicare Advantage (HMO | PPO) - 1
+- Medicare IL - 1
+- Anthem Blue Cross and Blue Shield Indiana | BCBS - 1
+- Anthem Blue Cross and Blue Shield Indiana | Medicare Advantage - 1
+- Encore Health Network - 1
+- Medicare IN - 1
+- Physicians Health Plan (IN) - 1
+- Medicare IA - 1
+- Wellmark Blue Cross and Blue Shield of Iowa | BCBS - 1
+- Blue Cross and Blue Shield of Kansas | BCBS - 1
+- Anthem Blue Cross and Blue Shield Kentucky | BCBS - 1
+- Anthem Blue Cross and Blue Shield Kentucky | Medicare Advantage - 1
+- Blue Cross and Blue Shield of Louisiana | BCBS - 1
+- Blue Cross and Blue Shield of Louisiana | Medicare Advantage - 1
+- Medicare LA - 1
+- Anthem Blue Cross Blue Shield Maine | BCBS Medicare Advantage - 1
+- Anthem Blue Cross and Blue Shield Maine | BCBS (PPO | HMO | POS) - 1
+- Medicare ME - 1
+- CareFirst Blue Cross Blue Shield | Medicare Advantage Essential - 1
+- CareFirst BlueCross BlueShield Maryland | BCBS HMO - 1
+- CareFirst BlueCross BlueShield Maryland | BCBS PPO - 1
+- Johns Hopkins Healthcare | JHHC - 1
+- Medicare MD - 1
+- Blue Cross Blue Shield of Massachusetts | BCBS Medicare Advantage (HMO | PPO) - 1
+- Blue Cross and Blue Shield of Massachusetts | BCBS - 1
+- Fallon Health | Medicare Advantage - 1
+- Mass General Brigham (Optum) - 1
+- Medicare Massachusetts - 1
+- Tufts Health Plan Medicare Advantage - 1
+- WellSense Qualified Health Plan | Commercial - 1
+- ASR - 1
+- Alliance Health and Life (HAP) - 1
+- Blue Care Network of Michigan - 1
+- Blue Care Network of Michigan | Medicare Advantage - 1
+- Blue Cross Blue Shield of Michigan | Medicare Plus Blue PPO - 1
+- Blue Cross Blue Shield of Michigan | Traditional PPO - 1
+- Medicare MI - 1
+- Physicians Health Plan (MI and OH) - 1
+- Priority Health Group - 1
+- Priority Health Group Medicare Advantage - 1
+- Medicare MN - 1
+- Blue Cross Blue Shield of Mississippi | BCBS - 1
+- Blue Cross Blue Shield of Mississippi | Medicare Advantage - 1
+- Blue Cross Blue Shield of Mississippi | State and School Employee - 1
+- Medicare MS - 1
+- Anthem Blue Cross and Blue Shield Missouri | HMO - PPO - 1
+- Anthem Blue Cross and Blue Shield Missouri | Medicare Advantage - 1
+- Blue Cross and Blue Shield of Kansas City | BCBS - 1
+- Medicare MO - 1
+- Blue Cross and Blue Shield of Montana Medicare Advantage - 1
+- Blue Cross and Blue Shield of Montana | BCBS - 1
+- Blue Cross and Blue Shield of Nebraska | BCBS - 1
+- Blue Cross and Blue Shield of Nebraska | Medicare Advantage - 1
+- Medicare NE - 1
+- Midlands Choice - 1
+- Anthem Blue Cross and Blue Shield Nevada Medicare Advantage - 1
+- Anthem Blue Cross and Blue Shield Nevada | BCBS - 1
+- Health Plan of Nevada - 1
+- Hometown Health of NV (Renown Health) - 1
+- Hometown Health of NV (Renown Health) Medicare Advantage - 1
+- Imperial Insurance Companies NV - 1
+- Medicare NV - 1
+- Anthem Blue Cross and Blue Shield of New Hampshire | BCBS - 1
+- Anthem Blue Cross and Blue Shield of New Hampshire | Medicare Advantage - 1
+- Medicare NH - 1
+- AmeriHealth New Jersey - 1
+- Cigna | Open Access Plus New Jersey - 1
+- Horizon Blue Cross and Blue Shield of New Jersey | BCBS - HMO - 1
+- Horizon Blue Cross and Blue Shield of New Jersey | BCBS - PPO - 1
+- Horizon Blue Cross and Blue Shield of New Jersey | BCBS Medicare Advantage (HMO | PPO) - 1
+- Medicare NJ - 1
+- Blue Cross and Blue Shield of New Mexico | Blue Advantage HMO | Blue Preferred PPO - 1
+- Blue Cross and Blue Shield of New Mexico | Blue Community HMO - 1
+- Blue Cross and Blue Shield of New Mexico | Medicare Advantage - 1
+- Blue Cross and Blue Shield of New Mexico | PPO PAR POS FEP HMO - 1
+- Medicare NM - 1
+- Veterans Affairs (VA) TriWest New Mexico - 1
+- Highmark Blue Cross Blue Shield of Western New York - 1
+- Blue Cross and Blue Shield of North Carolina | BCBS - 1
+- Blue Cross and Blue Shield of North Carolina | BCBS Medicare Advantage - 1
+- Medcost NC - 1
+- Medicare NC - 1
+- State Health Plan | North Carolina - 1
+- Anthem Blue Cross Blue Shield of Ohio | BCBS Medicare Advantage (HMO | PPO) - 1
+- Anthem Blue Cross and Blue Shield Ohio | BCBS - 1
+- HealthSmart Accel - 1
+- HealthSmart PPO - 1
+- Medical Mutual - 1
+- Medicare OH - 1
+- Blue Cross Blue Shield of Oklahoma | BCBS Blue Advantage PPO - 1
+- Blue Cross Blue Shield of Oklahoma | BCBS Blue Preferred PPO - 1
+- Blue Cross Blue Shield of Oklahoma | BCBS Medicare Advantage - 1
+- Blue Cross Blue Shield of Oklahoma | BCBS Native Blue HMO - 1
+- Blue Cross and Blue Shield of Oklahoma | BCBS Blue Choice PPO - 1
+- Blue Cross and Blue Shield of Oklahoma | BCBS Blue Traditional HMO - 1
+- Medicare OK - 1
+- Medicare OR - 1
+- Regence BlueCross BlueShield of Oregon | BCBS - 1
+- Regence BlueCross BlueShield of Oregon | BCBS Medicare Advantage - 1
+- Ambetter Health | Commercial - 1
+- AmeriHealth Pennsylvania - 1
+- Capital BlueCross of Pennsylvania | BCBS - 1
+- Capital BlueCross of Pennsylvania | BCBS Medicare Advantage - 1
+- Geisinger Health Plan - 1
+- Geisinger Health Plan Medicare Advantage (HMO | PPO) - 1
+- Highmark Blue Cross Blue Shield of Pennsylvania | Exchange - 1
+- Highmark Blue Cross Blue Shield of Pennsylvania | Medicare Advantage - 1
+- Highmark Blue Cross Blue Shield of Pennsylvania | PPO - HMO - 1
+- Independence Administrators - 1
+- Independence Blue Exchange - 1
+- Keystone 65 Medicare Advantage - 1
+- Keystone Health Plan East HMO (CHIP) - 1
+- Keystone Health Plan East HMO | POS - 1
+- Medicare PA - 1
+- Personal Choice 65 Medicare - 1
+- Personal Choice PPO | EPO - 1
+- UPMC - 1
+- UPMC for Life Medicare Advantage - 1
+- Wellcare by Allwell | Pennsylvania Health and Wellness - 1
+- Blue Cross and Blue Shield of Rhode Island Medicare Advantage - 1
+- Blue Cross and Blue Shield of Rhode Island | BCBS - 1
+- Absolute Total Care | Healthy Connections Medicaid - 1
+- Ambetter from Absolute Total Care | Commercial - 1
+- Blue Cross and Blue Shield of South Carolina Healthy Blue | Healthy Connections Medicaid - 1
+- Blue Cross and Blue Shield of South Carolina Medicare Advantage - 1
+- Blue Cross and Blue Shield of South Carolina | BCBS - 1
+- Humana Healthy Horizons | Healthy Connections Medicaid - 1
+- Medcost SC - 1
+- Medicare SC - 1
+- South Carolina DHHS | Healthy Connections Medicaid - 1
+- Wellcare Prime by Absolute Total Care Medicare Advantage - 1
+- Avera Health Plans - 1
+- Medicare SD - 1
+- Sanford Health Plan - 1
+- Wellmark Blue Cross Blue Shield of South Dakota | BCBS - 1
+- BlueCross BlueShield of Tennessee Medicare Advantage - 1
+- BlueCross BlueShield of Tennessee | BCBS - 1
+- Cigna Metro National Public Schools (MNPS) - 1
+- First Farmers - 1
+- Medicare TN - 1
+- Ambetter by Superior Health Plan - 1
+- Baylor Scott and White Health Plan - 1
+- Baylor Scott and White Health Plan Medicare Advantage - 1
+- Blue Cross Blue Shield of Texas HMO - 1
+- Blue Cross Blue Shield of Texas PPO - 1
+- Blue Cross Blue Shield of Texas | Blue Advantage HMO (BAV) - 1
+- Blue Cross Blue Shield of Texas | Medicare Advantage - 1
+- Blue Cross Blue Shield of Texas | MyBlue (BFT) - 1
+- EHN | AUTO CLUB ENTERPRISES - 1
+- EHN | BUIST BYARS AND TAYLOR - 1
+- EHN | CHILDRENS MEDICAL GROUP - 1
+- EHN | CITY OF TEMPLE - 1
+- EHN | CLASSIC CHEVROLET - 1
+- EHN | DECENT HEALTH INC - 1
+- EHN | ENCORE ENTERPRISES - 1
+- EHN | FAMILY EMERGENCY ROOM LLC - 1
+- EHN | HUMBLE ISD - 1
+- EHN | MALONE INDUSTRIAL MACHINE - 1
+- EHN | STAR TRANSPORTATION - 1
+- EHN | THRIVE MORTGAGE - 1
+- EHN | VINTAGE CHURCH - 1
+- EHN | WHOLE HEALTH PLAN - 1
+- Healthcare Highways - 1
+- Imperial Insurance Companies TX - 1
+- Medicare TX - 1
+- Memorial Hermann Health Plan - 1
+- SCAN Health Plan Medicare Advantage Texas - 1
+- Veterans Affairs (VA) TriWest Texas - 1
+- WellCare by Allwell Medicare Advantage - 1
+- EMI Health - 1
+- Medicare UT - 1
+- Regence BlueCross BlueShield of Utah | BCBS - 1
+- Regence BlueCross and BlueShield of Utah | BCBS Medicare Advantage (HMO | PPO) - 1
+- SelectHealth - 1
+- SelectHealth Medicare Advantage - 1
+- Anthem Blue Cross and Blue Shield Virginia Medicare Advantage - 1
+- Anthem Blue Cross and Blue Shield Virginia | BCBS HMO - 1
+- Anthem Blue Cross and Blue Shield Virginia | BCBS PPO - 1
+- Anthem Blue Cross and Blue Shield Virginia | Exchange - 1
+- CareFirst Blue Cross and Blue Shield of Virginia | BCBS HMO - 1
+- CareFirst Blue Cross and Blue Shield of Virginia | BCBS PPO - 1
+- Medcost VA - 1
+- Medicare VA - 1
+- Sentara Health Plans (Optima Health) - 1
+- Ambetter from Coordinated Care | Commercial - 1
+- Life Wise Health - 1
+- Medicare WA - 1
+- Premera Blue Cross Washington | BCBS - 1
+- Regence BlueShield Washington | BCBS - 1
+- Regence BlueShield of Washington Medicare Advantage - 1
+- Veterans Affairs (VA) TriWest Washington - 1
+- Wellcare | Medicare Advantage - 1
+- CareFirst BlueCross BlueShield DC | BCBS HMO - 1
+- CareFirst BlueCross BlueShield DC | BCBS PPO - 1
+- Medicare DC - 1
+- Caresource - 1
+- Medicare WV - 1
+- Anthem Blue Cross Blue Shield of Wisconsin | BCBS - 1
+- Anthem Blue Cross Blue Shield of Wisconsin | Medicare Advantage - 1
+- Dean Health Plan - 1
+- Emblem Health - 1
+- GHI - 1
+- Medicare WI - 1
+- WPS Health Insurance - 1
+- WPS Health Plan - 1
+- Blue Cross Blue Shield of Wyoming | BCBS - 1
+- Blue Cross Blue Shield of Wyoming | Medicare Advantage - 1
+- Veterans Affairs (VA) TriWest Wyoming - 1

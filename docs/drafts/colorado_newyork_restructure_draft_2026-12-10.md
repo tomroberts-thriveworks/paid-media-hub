@@ -8,6 +8,9 @@ PAUSED and switched on after ad approval. Keyword list: `colorado_newyork_restru
 - History (12 mo): $16.4K, 64 bookings, $254 CPB. Search terms since Sep 2025: 85 converting terms / 102 conversions;
   every category term is covered by the draft. The 34 uncovered ones are competitor/clinician names (SummitStone, North
   Range), Spanish queries, and out-of-state (Cheyenne WY, Springfield MO, Topeka) — left out on purpose.
+- Insurance per the site's CO list: Aetna, Anthem BCBS of Colorado (+ BlueCard), Cigna, Humana (Medicare Advantage only),
+  Medicare, UnitedHealthcare/Optum — all 6 marketed carriers apply. CO also takes Kaiser Permanente of CO, Tricare West
+  and VA TriWest (not in the draft; could add Kaiser + Tricare groups).
 - 30 groups, 587 keywords: 19 service/specialty, 7 insurance (6 carriers + general; BCBS adds Anthem variants), 5 location:
   Denver Metro (Aurora, Centennial, Littleton, Westminster + Denver suburbs), Boulder & Longmont, Fort Collins/Loveland/
   Greeley, Colorado Springs, Pueblo — covering all 12 CO offices.
@@ -20,9 +23,12 @@ PAUSED and switched on after ad approval. Keyword list: `colorado_newyork_restru
 
 ## New York — GGL_NBD_GSE_Geo_New York (22369838553), paused, never really ran
 - No search-term history, 1 office (Buffalo), ~43 TT slots/wk at ~21% utilization. Most bookings will be virtual.
-- 26 groups, 523 keywords: 19 service/specialty, 7 insurance (BCBS adds Excellus, Highmark, Anthem, Empire Blue Cross —
-  please confirm which NY plans we're in-network with), 1 location: Buffalo (Amherst, Cheektowaga, Tonawanda,
-  Williamsville).
+- 25 groups, 420 phrase keywords: 19 service/specialty, 5 insurance, 1 location: Buffalo (Amherst, Cheektowaga,
+  Tonawanda, Williamsville).
+- Insurance per the site's NY list (`docs/context/insurance_by_state_2026-12-10.md`): Aetna, Cigna, Humana (Medicare
+  Advantage only), UnitedHealthcare/Optum, and **Highmark BCBS of Western NY only** — no Excellus, Empire/Anthem or
+  BlueCard, so the BCBS group is Highmark-only. **No traditional Medicare in NY** (only Medicare Advantage via Humana,
+  HealthSpring, UHC), so no Medicare group. Tricare East is out-of-network, so Tricare is removed from general insurance.
 - Bidding (Tom, 2026-12-10): switch from Target ROAS / account-default goals to Target CPA on the Event 1 + Event 4
   custom goal (6454999336) only, tCPA $250, budget $1,500/day.
 - Exact match (Tom: NY isn't covered elsewhere, so add top terms as exact): 16 "EM |" groups, 139 exact keywords taken
@@ -36,6 +42,5 @@ PAUSED and switched on after ad approval. Keyword list: `colorado_newyork_restru
 
 ## Open questions
 1. tCPA $250 for both OK?
-2. NY + CO carriers: check thriveworks.com state dropdown (thriveworks.com is blocked from this environment). Which BCBS
-   plans in NY (Excellus / Highmark WNY / Empire-Anthem), and Medicare in NY/CO?
+2. Colorado: add Kaiser Permanente and Tricare West groups?
 3. Colorado: also exclude CO from PMax TalkTherapy Tier 3 Tier 4 ($2.9K / 90d there), or leave PMax alone?
