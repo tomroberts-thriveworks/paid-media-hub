@@ -30,6 +30,21 @@ capacity but its old campaign ran at $1,054 CPB).
 Too small for their own campaign (≤ ~30 open slots/wk): Idaho, DC, Montana, Maine. Better covered by the planned Tier 3
 Tier 4 Virtual campaign (no office dependence) or by adding them to the Tier campaigns' targeting.
 
+## Update (2026-12-10): B2B-reserved states
+No paid D2C marketing in KS, CA, AK, OK, NM (reserved for B2B). NY was on the list but has no B2B presence, so it's
+cleared to market (Michael Midgette). New Mexico drops out of consideration.
+
+Colorado and New York are ready for EXT: NICE numbers exist and show Active in the CallRail & NICE Setup sheet's NICE
+Numbers tab (list last updated Oct 21), and both Paid Search Mapping rows already carry pool + EXT:
+- Colorado (15151357663): pool "NB Search - CO" -> 833-966-4281; EXT NICE 855-778-5531 (no CallRail EXT program yet)
+- New York (22369838553): pool "Geo_New York" -> 855-524-9221; EXT NICE 855-601-7195 (no CallRail EXT program yet)
+
+Still spending in reserved states in Dec 2026 (geographic_view, location of presence):
+- Oklahoma: Region PsychMedication LC, $577 Nov + $1,543 Dec 1-9 (targets OK)
+- New Mexico: Region PsychMedication LC, $318 Nov + $735 Dec 1-9 (targets NM)
+- California: ExactMatch Tier 1 PsychMedication, $1,061 Nov + $610 Dec 1-9 (targets CA)
+Other campaigns' spend there stopped by Nov.
+
 ## Notes
 - The bookings here are Google-attributed only; other channels also fill these slots.
 - Launching a state campaign means excluding that state from the Tier campaigns that currently serve it
