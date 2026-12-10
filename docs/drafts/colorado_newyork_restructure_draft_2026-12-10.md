@@ -15,7 +15,7 @@ PAUSED and switched on after ad approval. Keyword list: `colorado_newyork_restru
   (was $500; CO TT spend is ~$95/day today across the Tier campaigns).
 - Exact match: CO carries the "EM Negatives | Exclude on Tier 2 States" list, so exact searches stay with ExactMatch
   Tier 2 (same pattern as TX/FL with EM T1). No EM groups.
-- Old structure: 120+ ad groups, ~10 still enabled (Find Therapy, Therapy, Counseling, Couples, Marriage, Psychology,
+- Old structure: 120+ ad groups, 9 still enabled (Find Therapy, Therapy, Counseling, Couples, Marriage, Psychology,
   Child, ADHD, Mental Health). Pause all old groups at the switch.
 - Tracking ready: pool "NB Search - CO" -> 833-966-4281; EXT 804-835-6132 -> 855-778-5531 (attach as call asset).
 
@@ -28,7 +28,7 @@ PAUSED and switched on after ad approval. Keyword list: `colorado_newyork_restru
   custom goal (6454999336), Maximize Conversions with no tCPA for the first 2-3 weeks, budget $100/day (was $1,000).
 - Nothing else targets NY non-brand, so no overlap; no EM negatives list attached, phrase keywords also catch exact
   queries.
-- Old structure: ~55 enabled legacy groups — pause all at the switch.
+- Old structure: ~53 enabled legacy groups — pause all at the switch.
 - Tracking ready: pool "Geo_New York" -> 855-524-9221; EXT 804-637-3649 -> 855-601-7195 (attach as call asset).
 
 ## Open questions
