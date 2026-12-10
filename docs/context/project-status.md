@@ -407,7 +407,7 @@ Bookings for Dec 7-8 are still filling in (upload lag), so CPBs here run a littl
 ## Call-tracking audit + NICE request (2026-12-10, read-only)
 - Florida switch STOPPED at Tom's request ("hold off"): 30 new FL groups stay paused, old groups/broad still live, 151 insurance phrases already live. Resume with scratchpad fl/switch.py when Tom says.
 - Audit of 23 live campaigns vs CallRail export + Paid Search Mapping: `docs/drafts/tracking_audit_2026-12-10.md`. Key: Tier 1 Virtual pool landing param has a "Virtual: " prefix (no calls tracked); Tier 1 Broad + Virtual pools forward to their EXT NICE numbers; PMAX T3T4 sheet row has B2B numbers; PA BroadMatch row has no numbers; EXT NICE missing from sheet for EM T1/T2/T1 Psych/T2 Psych/SC; NC EXT wrong in sheet; MA has two pools on one utm; Brand has no call asset; text on for FL/GA/MI EXT.
-- 2026-12-10: Tom fixed the Tier 1 Virtual pool landing param in CallRail (now `utm_campaign=24470038992`). Still open: Virtual pool forwards to the EXT NICE 855-973-7711 (should be 855-973-7227); swap QA.
+- 2026-12-10: Tom fixed the Tier 1 Virtual pool landing param in CallRail (now `utm_campaign=24470038992`). Carlos confirmed the Tier 1 NICE numbers are live: Phrase 1/2 = 855-973-6600/7422, Broad 1/2 = 855-973-6925/7596, Virtual 1/2 = 855-973-7227/7711 ("1" = pool, "2" = EXT, matches Paid Search Mapping). To do in CallRail: Broad pool forward 855-973-7596 -> 855-973-6925; Virtual pool forward 855-973-7711 -> 855-973-7227; then swap QA.
 - Paused campaigns with live CallRail numbers: `docs/drafts/paused_campaign_tracking_2026-12-10.csv`.
 - NICE ticket draft for Tier 2 + Tier 3 Tier 4 TalkTherapy (Broad, Phrase, optional Virtual): `docs/drafts/nice_ticket_tier2_tier34_2026-12-10.md`.
 
