@@ -1,0 +1,613 @@
+ad_group,match,keyword,est_tx_searches_90d,tx_search_term_cost_90d,tx_search_term_bookings_90d
+EM | Svc - Find a Therapist,EXACT,therapist near me,97389,,
+EM | Svc - Find a Therapist,EXACT,therapy near me,44320,,
+EM | Svc - Find a Therapist,EXACT,therapy,30621,,
+EM | Svc - Find a Therapist,EXACT,therapist,24443,,
+EM | Svc - Find a Therapist,EXACT,therapists near me,18771,,
+PH | Svc - Find a Therapist,PHRASE,therapist near me,97389,0,0
+PH | Svc - Find a Therapist,PHRASE,therapists near me,18771,0,0
+PH | Svc - Find a Therapist,PHRASE,therapist,24443,0,0
+PH | Svc - Find a Therapist,PHRASE,therapy,30621,0,0
+PH | Svc - Find a Therapist,PHRASE,therapy near me,44320,0,0
+PH | Svc - Find a Therapist,PHRASE,find a therapist,391,0,0
+PH | Svc - Find a Therapist,PHRASE,find me a therapist,10,0,0
+PH | Svc - Find a Therapist,PHRASE,where can i find a therapist,29,0,0
+PH | Svc - Find a Therapist,PHRASE,finding a therapist,29,0,0
+PH | Svc - Find a Therapist,PHRASE,how to find a therapist,11,0,0
+PH | Svc - Find a Therapist,PHRASE,where to find a therapist,34,0,0
+PH | Svc - Find a Therapist,PHRASE,finding a therapist near me,27,0,0
+PH | Svc - Find a Therapist,PHRASE,therapist in my area,180,0,0
+PH | Svc - Find a Therapist,PHRASE,best therapist near me,607,0,0
+PH | Svc - Find a Therapist,PHRASE,finding a good therapist,,0,0
+PH | Svc - Find a Therapist,PHRASE,local therapy,11,0,0.0
+PH | Svc - Find a Therapist,PHRASE,therapy offices near me,,0,0
+PH | Svc - Find a Therapist,PHRASE,therapy providers near me,29,0,0
+PH | Svc - Find a Therapist,PHRASE,therapist for adults near me,56,0,0.0
+PH | Svc - Find a Therapist,PHRASE,find a local therapist,2,0,0
+PH | Svc - Find a Therapist,PHRASE,individual therapist near me,40,0,0
+PH | Svc - Find a Therapist,PHRASE,in person therapist near me,,0,0
+PH | Svc - Find a Therapist,PHRASE,therapist for adults,27,14,0.0
+PH | Svc - Find a Therapist,PHRASE,therapists for adults,,0,0
+PH | Svc - Find a Therapist,PHRASE,adult therapist near me,171,0,0
+PH | Svc - Find a Therapist,PHRASE,local therapist near me,203,0,0
+PH | Svc - Find a Therapist,PHRASE,therapy appointment,160,0,0.0
+PH | Svc - Find a Therapist,PHRASE,talk therapy near me,647,0,0
+PH | Svc - Find a Therapist,PHRASE,affordable therapy near me,340,0,0
+PH | Svc - Find a Therapist,PHRASE,therapist near me that takes insurance,54,0,0
+EM | Svc - Counseling,EXACT,counseling near me,18388,,
+EM | Svc - Counseling,EXACT,counseling,15399,,
+EM | Svc - Counseling,EXACT,counselor near me,2663,,
+PH | Svc - Counseling,PHRASE,counseling,15399,0,0
+PH | Svc - Counseling,PHRASE,counseling near me,18388,0,0
+PH | Svc - Counseling,PHRASE,counseling services,943,0,0
+PH | Svc - Counseling,PHRASE,counselor near me,2663,0,0
+PH | Svc - Counseling,PHRASE,counseling service,96,0,0
+PH | Svc - Counseling,PHRASE,counseling service near me,59,0,0
+PH | Svc - Counseling,PHRASE,professional counseling service,2,0,0
+PH | Svc - Counseling,PHRASE,adult counseling near me,118,0,0
+PH | Svc - Counseling,PHRASE,mental counseling,53,0,0
+EM | Svc - Psychologist,EXACT,psychologist,16256,,
+EM | Svc - Psychologist,EXACT,psychologist near me,12324,,
+PH | Svc - Psychologist,PHRASE,psychologist,16256,0,0
+PH | Svc - Psychologist,PHRASE,psychologist near me,12324,0,0
+PH | Svc - Psychologist,PHRASE,psychologists near me,671,0,0
+PH | Svc - Psychologist,PHRASE,licensed psychologist near me,110,0,0
+PH | Svc - Psychologist,PHRASE,psychologist in my area,34,32,0.0
+PH | Svc - Psychologist,PHRASE,local psychologist,21,0,0.0
+PH | Svc - Psychologist,PHRASE,best psychologist near me,172,0,0
+PH | Svc - Psychologist,PHRASE,black psychologist near me,,4,0.0
+PH | Svc - Psychologist,PHRASE,anxiety psychologist near me,5,0,0.0
+PH | Svc - Psychologist,PHRASE,psychology centers near me,,0,0
+PH | Svc - Psychologist,PHRASE,licensed psychologist,177,7,0.0
+PH | Svc - Psychologist,PHRASE,clinical psychologist near me,267,0,0.0
+PH | Svc - Psychologist,PHRASE,adult psychologist near me,118,0,0
+"PH | Svc - Mixed Therapist, Counseling & Psychologist",PHRASE,counseling psychologist,40,0,0.0
+"PH | Svc - Mixed Therapist, Counseling & Psychologist",PHRASE,psychologist and counseling near me,,0,0
+"PH | Svc - Mixed Therapist, Counseling & Psychologist",PHRASE,psychology counseling near me,13,0,0
+"PH | Svc - Mixed Therapist, Counseling & Psychologist",PHRASE,psychologist therapist near me,37,0,0
+"PH | Svc - Mixed Therapist, Counseling & Psychologist",PHRASE,psychologist and therapist,,0,0.0
+"PH | Svc - Mixed Therapist, Counseling & Psychologist",PHRASE,psychology counseling,48,0,0.0
+"PH | Svc - Mixed Therapist, Counseling & Psychologist",PHRASE,psychologist therapist,37,9,0.0
+"PH | Svc - Mixed Therapist, Counseling & Psychologist",PHRASE,therapy facilities near me,5,0,0.0
+"PH | Svc - Mixed Therapist, Counseling & Psychologist",PHRASE,therapy doctors near me,8,0,0
+PH | Svc - Psychotherapy,PHRASE,psychotherapy,2415,39,0.0
+PH | Svc - Psychotherapy,PHRASE,psychotherapy near me,1146,0,0
+PH | Svc - Psychotherapy,PHRASE,psychotherapy services near me,3,5,0.0
+PH | Svc - Psychotherapy,PHRASE,psychotherapist near me,677,0,0
+PH | Svc - Psychotherapy,PHRASE,psychotherapist,1879,112,7.0
+PH | Svc - Psychotherapy,PHRASE,psychotherapist in my area,8,0,0.0
+EM | Others - Mental Health,EXACT,mental health near me,2995,,
+PH | Others - Mental Health,PHRASE,mental health counselor,1416,0,0
+PH | Others - Mental Health,PHRASE,mental health counseling services,,0,0
+PH | Others - Mental Health,PHRASE,mental therapist,310,0,0
+PH | Others - Mental Health,PHRASE,mental healthcare provider,2,0,0
+PH | Others - Mental Health,PHRASE,mental specialist,18,0,0
+PH | Others - Mental Health,PHRASE,mental health therapy near me,512,0,0
+PH | Others - Mental Health,PHRASE,mental therapist near me,516,0,0
+PH | Others - Mental Health,PHRASE,mental health counselling,11,0,0
+PH | Others - Mental Health,PHRASE,mental health counselor near me,329,0,0
+PH | Others - Mental Health,PHRASE,mental health therapist in my area,,0,0
+PH | Others - Mental Health,PHRASE,mental health counseling near me,453,0,0
+PH | Others - Mental Health,PHRASE,mental health near me,2995,0,0
+PH | Others - Mental Health,PHRASE,mental health therapist,1229,0,0
+PH | Others - Mental Health,PHRASE,mental health counseling,642,0,0
+EM | Svc - Couples & Marriage,EXACT,couples therapy,29670,,
+EM | Svc - Couples & Marriage,EXACT,marriage counseling near me,22577,,
+EM | Svc - Couples & Marriage,EXACT,marriage counseling,21095,,
+EM | Svc - Couples & Marriage,EXACT,couples therapy near me,18030,,
+EM | Svc - Couples & Marriage,EXACT,couples counseling near me,7649,,
+EM | Svc - Couples & Marriage,EXACT,couple therapy,4079,,
+EM | Svc - Couples & Marriage,EXACT,marriage counselors near me,3178,,
+EM | Svc - Couples & Marriage,EXACT,marriage counselor near me,2815,,
+EM | Svc - Couples & Marriage,EXACT,premarital counseling,2746,,
+EM | Svc - Couples & Marriage,EXACT,marriage therapist near me,2605,,
+PH | Svc - Couples & Marriage,PHRASE,find a couples therapist,6,0,0
+PH | Svc - Couples & Marriage,PHRASE,relationship counselor,366,0,0
+PH | Svc - Couples & Marriage,PHRASE,marriage counseling,21095,0,0
+PH | Svc - Couples & Marriage,PHRASE,marriage therapy,,0,0
+PH | Svc - Couples & Marriage,PHRASE,relationship counseling,1913,0,0
+PH | Svc - Couples & Marriage,PHRASE,couples therapy,29670,0,0
+PH | Svc - Couples & Marriage,PHRASE,couple therapy,4079,0,0
+PH | Svc - Couples & Marriage,PHRASE,couple counseling near me,2103,0,0
+PH | Svc - Couples & Marriage,PHRASE,couples counseling near me,7649,0,0
+PH | Svc - Couples & Marriage,PHRASE,couples counseling,,0,0
+PH | Svc - Couples & Marriage,PHRASE,couples therapy near me,18030,0,0
+PH | Svc - Couples & Marriage,PHRASE,marriage counseling near me,22577,0,0
+PH | Svc - Couples & Marriage,PHRASE,marriage therapist in my area,,0,0
+PH | Svc - Couples & Marriage,PHRASE,marital counseling near me,393,0,0
+PH | Svc - Couples & Marriage,PHRASE,relationship therapist near me,,0,0
+PH | Svc - Couples & Marriage,PHRASE,mft therapist,14,0,0.0
+PH | Svc - Couples & Marriage,PHRASE,psychologist marriage counseling,6,0,0.0
+PH | Svc - Couples & Marriage,PHRASE,help for married couples,,0,0
+PH | Svc - Couples & Marriage,PHRASE,relation therapist,,0,0
+PH | Svc - Couples & Marriage,PHRASE,marriage therapist near me,2605,0,0
+PH | Svc - Couples & Marriage,PHRASE,marital counseling,182,0,0.0
+PH | Svc - Couples & Marriage,PHRASE,premarital counseling,2746,0,0
+PH | Svc - Couples & Marriage,PHRASE,pre marital counseling,220,7,0.0
+PH | Svc - Couples & Marriage,PHRASE,marriage intensive,2,0,0.0
+PH | Svc - Couples & Marriage,PHRASE,relationship therapist,,0,0
+PH | Svc - Couples & Marriage,PHRASE,find couples counseling,2,0,0
+PH | Svc - Couples & Marriage,PHRASE,marriage counselor near me,2815,0,0
+PH | Svc - Couples & Marriage,PHRASE,marriage counselors near me,3178,0,0
+PH | Svc - Couples & Marriage,PHRASE,marital and premarital counseling,2,0,0
+PH | Svc - Couples & Marriage,PHRASE,pre wedding counseling,10,0,0.0
+EM | Svc - Child & Teen,EXACT,child psychologist near me,8000,,
+EM | Svc - Child & Teen,EXACT,child therapist near me,7130,,
+EM | Svc - Child & Teen,EXACT,child psychologist,6839,,
+EM | Svc - Child & Teen,EXACT,play therapy,4575,,
+EM | Svc - Child & Teen,EXACT,play therapy near me,3060,,
+PH | Svc - Child & Teen,PHRASE,child therapy,722,101,0.0
+PH | Svc - Child & Teen,PHRASE,pediatric psychologist,,0,0
+PH | Svc - Child & Teen,PHRASE,pediatric psychologist near me,1983,0,0
+PH | Svc - Child & Teen,PHRASE,child psychologist,6839,0,0
+PH | Svc - Child & Teen,PHRASE,child counseling,476,0,0
+PH | Svc - Child & Teen,PHRASE,teen therapy,359,102,0.0
+PH | Svc - Child & Teen,PHRASE,therapy teens,29,1,0.0
+PH | Svc - Child & Teen,PHRASE,child therapist near me,7130,0,0
+PH | Svc - Child & Teen,PHRASE,teenage mental health facilities near me,13,0,0
+PH | Svc - Child & Teen,PHRASE,therapy for teens near me,584,0,0
+PH | Svc - Child & Teen,PHRASE,pediatric therapist,,0,0
+PH | Svc - Child & Teen,PHRASE,therapy for teens,415,0,0.0
+PH | Svc - Child & Teen,PHRASE,teen therapist,185,0,0
+PH | Svc - Child & Teen,PHRASE,teen psychologist,99,5,0.0
+PH | Svc - Child & Teen,PHRASE,adolescent therapist,133,0,0
+PH | Svc - Child & Teen,PHRASE,kids therapist,291,0,0
+PH | Svc - Child & Teen,PHRASE,child therapist,2439,0,0
+PH | Svc - Child & Teen,PHRASE,children therapist near me,2320,0,0
+PH | Svc - Child & Teen,PHRASE,play therapy,4575,7,0.0
+PH | Svc - Child & Teen,PHRASE,play therapy near me,3060,0,0
+PH | Svc - Child & Teen,PHRASE,childhood depression,,0,0.0
+PH | Svc - Child & Teen,PHRASE,teen counseling,554,21,0.0
+PH | Svc - Child & Teen,PHRASE,child psychologist near me,8000,0,0
+PH | Svc - Child & Teen,PHRASE,child therapy near me,1775,0,0
+PH | Svc - Child & Teen,PHRASE,childhood disorders,,0,0
+PH | Svc - Child & Teen,PHRASE,anxiety and depression in youth,,0,0
+PH | Svc - Child & Teen,PHRASE,pediatric depression,,0,0.0
+PH | Svc - Child & Teen,PHRASE,child autism therapy,,0,0
+EM | Svc - Family,EXACT,family therapy,8076,,
+EM | Svc - Family,EXACT,family therapy near me,4336,,
+EM | Svc - Family,EXACT,family counseling near me,4336,,
+PH | Svc - Family,PHRASE,family counseling,,0,0
+PH | Svc - Family,PHRASE,family therapy,8076,0,0
+PH | Svc - Family,PHRASE,family counseling services,1149,0,0
+PH | Svc - Family,PHRASE,coparenting counseling,251,0,0.0
+PH | Svc - Family,PHRASE,family counseling near me,4336,0,0
+PH | Svc - Family,PHRASE,family therapist near me,,0,0
+PH | Svc - Family,PHRASE,family therapist,1124,0,0
+PH | Svc - Family,PHRASE,family therapists near me,353,0,0
+PH | Svc - Family,PHRASE,family therapy near me,4336,0,0
+"EM | Spec - Trauma, PTSD & EMDR",EXACT,emdr therapy,58763,,
+"EM | Spec - Trauma, PTSD & EMDR",EXACT,emdr therapy near me,10174,,
+"EM | Spec - Trauma, PTSD & EMDR",EXACT,somatic therapy,3110,,
+"PH | Spec - Trauma, PTSD & EMDR",PHRASE,trauma therapy,219,74,0.0
+"PH | Spec - Trauma, PTSD & EMDR",PHRASE,emdr therapy near me,10174,0,0
+"PH | Spec - Trauma, PTSD & EMDR",PHRASE,emdr therapist near me,829,0,0
+"PH | Spec - Trauma, PTSD & EMDR",PHRASE,emdr therapist in my area,3,0,0
+"PH | Spec - Trauma, PTSD & EMDR",PHRASE,ptsd therapist near me,,0,0
+"PH | Spec - Trauma, PTSD & EMDR",PHRASE,emdr therapy,58763,0,0
+"PH | Spec - Trauma, PTSD & EMDR",PHRASE,somatic therapy,3110,0,0
+"PH | Spec - Trauma, PTSD & EMDR",PHRASE,somatic trauma,,0,0
+"PH | Spec - Trauma, PTSD & EMDR",PHRASE,trauma therapist,70,4,0.0
+"PH | Spec - Trauma, PTSD & EMDR",PHRASE,emdr near me,2163,0,0
+"PH | Spec - Trauma, PTSD & EMDR",PHRASE,emdr therapist,444,0,0.0
+EM | Apprch - Christian,EXACT,christian counseling near me,8028,,
+EM | Apprch - Christian,EXACT,christian therapist near me,7827,,
+EM | Apprch - Christian,EXACT,christian counseling,5343,,
+EM | Apprch - Christian,EXACT,christian marriage counseling,3052,,
+EM | Apprch - Christian,EXACT,christian therapist,2736,,
+PH | Apprch - Christian,PHRASE,christian counseling,5343,0,0
+PH | Apprch - Christian,PHRASE,christian counseling near me,8028,0,0
+PH | Apprch - Christian,PHRASE,best christian counseling,,0,0
+PH | Apprch - Christian,PHRASE,christian therapist near me,7827,0,0
+PH | Apprch - Christian,PHRASE,christian therapist,2736,0,0
+PH | Apprch - Christian,PHRASE,christian marriage counseling,3052,0,0
+PH | Apprch - Christian,PHRASE,christian counselor,718,11,0.0
+PH | Apprch - Christian,PHRASE,christian counselors near me,,0,0
+PH | Apprch - Christian,PHRASE,christian psychologist near me,902,0,0
+PH | Apprch - Christian,PHRASE,christian marriage guidance,2,0,0
+PH | Apprch - Christian,PHRASE,christian marriage intensive,,0,0
+EM | Apprch - DBT & CBT,EXACT,cognitive behavioral therapy,17066,,
+EM | Apprch - DBT & CBT,EXACT,dbt therapy,13665,,
+EM | Apprch - DBT & CBT,EXACT,cbt therapy,10153,,
+EM | Apprch - DBT & CBT,EXACT,dialectical behavior therapy,3962,,
+EM | Apprch - DBT & CBT,EXACT,cbt therapy near me,3273,,
+EM | Apprch - DBT & CBT,EXACT,dbt therapy near me,2680,,
+PH | Apprch - DBT & CBT,PHRASE,dbt therapy near me,2680,0,0
+PH | Apprch - DBT & CBT,PHRASE,dbt practitioner,,0,0
+PH | Apprch - DBT & CBT,PHRASE,dbt therapist in my area,,0,0
+PH | Apprch - DBT & CBT,PHRASE,cognitive behavior therapy,597,0,0
+PH | Apprch - DBT & CBT,PHRASE,cognitive behavioral therapy,17066,0,0
+PH | Apprch - DBT & CBT,PHRASE,behavioral therapy,,0,0
+PH | Apprch - DBT & CBT,PHRASE,behavior therapy,522,0,0.0
+PH | Apprch - DBT & CBT,PHRASE,dbt therapy,13665,0,0
+PH | Apprch - DBT & CBT,PHRASE,dbt services,13,0,0
+PH | Apprch - DBT & CBT,PHRASE,dbt providers,2,0,0.0
+PH | Apprch - DBT & CBT,PHRASE,cbt therapy,10153,0,0
+PH | Apprch - DBT & CBT,PHRASE,cbt therapy near me,3273,0,0
+PH | Apprch - DBT & CBT,PHRASE,dialectical behavior therapy,3962,0,0
+EM | Spec - Grief & Loss,EXACT,grief counseling,3635,,
+PH | Spec - Grief & Loss,PHRASE,grief counseling,3635,0,0
+PH | Spec - Grief & Loss,PHRASE,grief therapy,516,0,0
+PH | Spec - Grief & Loss,PHRASE,grief therapy near me,,0,0
+PH | Spec - Grief & Loss,PHRASE,grief counselor near me,696,0,0
+PH | Spec - Grief & Loss,PHRASE,grief therapist,273,0,0
+PH | Spec - Grief & Loss,PHRASE,grief counselor,698,0,0
+PH | Spec - Anxiety & Depression,PHRASE,anxiety counseling,3,0,0.0
+PH | Spec - Anxiety & Depression,PHRASE,anxiety therapy,2,15,0.0
+PH | Spec - Anxiety & Depression,PHRASE,anxiety therapist near me,184,0,0
+PH | Spec - Anxiety & Depression,PHRASE,depression counseling,40,0,0
+PH | Spec - Anxiety & Depression,PHRASE,depression therapist near me,99,0,0
+PH | Spec - Anxiety & Depression,PHRASE,anxiety therapist,6,16,0.0
+PH | Spec - Anxiety & Depression,PHRASE,anxiety counseling near me,,0,0
+PH | Spec - Anxiety & Depression,PHRASE,depression therapist,38,0,0
+PH | Spec - Anxiety & Depression,PHRASE,anxiety and depression doctors,2,0,0
+PH | Spec - Anger,PHRASE,anger therapy,14,0,0
+PH | Spec - Anger,PHRASE,anger management therapy near me,40,0,0
+PH | Spec - Anger,PHRASE,anger management therapist,37,0,0
+PH | Spec - LGBTQ,PHRASE,lgbtq therapy,29,0,0
+PH | Spec - LGBTQ,PHRASE,lgbtq therapist near me,101,0,0
+PH | Spec - LGBTQ,PHRASE,counseling the lgbtq community,,0,0
+PH | Spec - LGBTQ,PHRASE,lgbtq therapist,42,0,0.0
+PH | Spec - LGBTQ,PHRASE,same sex couples counseling,3,3,2.0
+"PH | Spec - Men, Women & Black Therapists",PHRASE,male therapists near me,14,0,0
+"PH | Spec - Men, Women & Black Therapists",PHRASE,find a black therapist,,0,0
+"PH | Spec - Men, Women & Black Therapists",PHRASE,black therapist near me,281,115,8.0
+"PH | Spec - Men, Women & Black Therapists",PHRASE,therapist for men near me,2,0,0
+"PH | Spec - Men, Women & Black Therapists",PHRASE,black therapists near me,29,3,0.0
+"PH | Spec - Men, Women & Black Therapists",PHRASE,male therapist near me,8,0,0
+"PH | Spec - Men, Women & Black Therapists",PHRASE,therapist for men,,16,0.0
+"PH | Spec - ADHD, Addiction & Eating Disorders",PHRASE,adhd therapy treatment,,0,0
+"PH | Spec - ADHD, Addiction & Eating Disorders",PHRASE,adhd therapist near me,,0,0
+"PH | Spec - ADHD, Addiction & Eating Disorders",PHRASE,addiction therapist in my area,,0,0
+"PH | Spec - ADHD, Addiction & Eating Disorders",PHRASE,eating disorder therapist near me,43,0,0
+PH | Ins - General Insurance,PHRASE,therapist that accept insurance,3,0,0
+PH | Ins - General Insurance,PHRASE,therapist that take insurance,8,0,0.0
+PH | Ins - General Insurance,PHRASE,therapy covered by insurance,,0,0
+PH | Ins - General Insurance,PHRASE,find a therapist that takes my insurance,,0,0
+PH | Ins - General Insurance,PHRASE,therapists that take insurance near me,3,0,0
+PH | Ins - General Insurance,PHRASE,psychologist that take insurance,,0,0
+PH | Ins - General Insurance,PHRASE,no insurance therapy,5,0,0.0
+PH | Ins - General Insurance,PHRASE,therapy that takes insurance,11,0,0.0
+PH | Ins - General Insurance,PHRASE,tricare therapist,155,16,0.0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,therapist dallas,3,58,0.0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,therapists dallas,,9,0.0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,therapy dallas,,0,0.0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,counseling dallas,,42,0.0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,dallas counseling,,43,0.0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,dallas therapist,,75,8.0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,marriage counseling dallas,2,34,0.0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,couples therapy dallas,,207,0.0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,family counseling dallas,,0,0.0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,therapist fort worth,,74,6.0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,therapists fort worth,,5,0.0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,therapy fort worth,2,18,0.0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,counseling fort worth,,66,16.0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,fort worth counseling,,0,0.0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,fort worth therapist,,0,0.0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,marriage counseling fort worth,,0,0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,couples therapy fort worth,,48,0.0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,family counseling fort worth,,27,0.0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,therapist arlington,2,0,0.0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,therapists arlington,,0,0.0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,therapy arlington,6,8,0.0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,counseling arlington,16,8,0.0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,arlington counseling,2,0,0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,arlington therapist,8,46,0.0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,marriage counseling arlington,,8,0.0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,couples therapy arlington,,0,0.0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,family counseling arlington,,2,0.0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,therapist irving,,80,0.0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,therapists irving,,0,0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,therapy irving,,17,0.0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,counseling irving,,0,0.0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,irving counseling,,0,0.0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,irving therapist,,0,0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,marriage counseling irving,,0,0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,couples therapy irving,,0,0.0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,family counseling irving,,0,0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,therapist grand prairie,,69,0.0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,therapists grand prairie,,0,0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,therapy grand prairie,,78,3.0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,counseling grand prairie,,8,0.0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,grand prairie counseling,,0,0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,grand prairie therapist,,0,0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,marriage counseling grand prairie,,19,0.0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,couples therapy grand prairie,,8,0.0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,family counseling grand prairie,,14,0.0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,therapist carrollton,,0,0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,therapists carrollton,,0,0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,therapy carrollton,,0,0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,counseling carrollton,,0,0.0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,carrollton counseling,,0,0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,carrollton therapist,,0,0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,marriage counseling carrollton,,0,0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,couples therapy carrollton,,0,0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,family counseling carrollton,,0,0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,therapist mckinney,,0,0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,therapists mckinney,,20,0.0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,therapy mckinney,2,0,0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,counseling mckinney,,0,0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,mckinney counseling,,14,0.0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,mckinney therapist,,6,0.0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,marriage counseling mckinney,2,0,0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,couples therapy mckinney,,0,0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,family counseling mckinney,,0,0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,therapist little elm,,0,0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,therapists little elm,,0,0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,therapy little elm,,0,0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,counseling little elm,,0,0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,little elm counseling,,0,0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,little elm therapist,,0,0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,marriage counseling little elm,,0,0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,couples therapy little elm,,0,0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,family counseling little elm,,0,0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,therapist rowlett,,0,0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,therapists rowlett,,0,0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,therapy rowlett,,0,0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,counseling rowlett,,0,0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,rowlett counseling,,0,0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,rowlett therapist,,0,0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,marriage counseling rowlett,,0,0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,couples therapy rowlett,,0,0
+"PH | Loc: Dallas, Fort Worth & Arlington, TX",PHRASE,family counseling rowlett,,0,0
+"PH | Loc: Houston Area, TX",PHRASE,therapist houston,86,38,0.0
+"PH | Loc: Houston Area, TX",PHRASE,therapists houston,24,0,0.0
+"PH | Loc: Houston Area, TX",PHRASE,therapy houston,182,0,0.0
+"PH | Loc: Houston Area, TX",PHRASE,counseling houston,19,16,2.0
+"PH | Loc: Houston Area, TX",PHRASE,houston counseling,2,0,0.0
+"PH | Loc: Houston Area, TX",PHRASE,houston therapist,30,0,0.0
+"PH | Loc: Houston Area, TX",PHRASE,marriage counseling houston,484,0,0
+"PH | Loc: Houston Area, TX",PHRASE,couples therapy houston,311,62,0.0
+"PH | Loc: Houston Area, TX",PHRASE,family counseling houston,,3,0.0
+"PH | Loc: Houston Area, TX",PHRASE,therapist katy,32,0,0
+"PH | Loc: Houston Area, TX",PHRASE,therapists katy,2,70,0.0
+"PH | Loc: Houston Area, TX",PHRASE,therapy katy,27,0,0
+"PH | Loc: Houston Area, TX",PHRASE,counseling katy,6,0,0
+"PH | Loc: Houston Area, TX",PHRASE,katy counseling,2,4,0.0
+"PH | Loc: Houston Area, TX",PHRASE,katy therapist,2,0,0.0
+"PH | Loc: Houston Area, TX",PHRASE,marriage counseling katy,,0,0
+"PH | Loc: Houston Area, TX",PHRASE,couples therapy katy,,0,0
+"PH | Loc: Houston Area, TX",PHRASE,family counseling katy,,0,0
+"PH | Loc: Houston Area, TX",PHRASE,therapist cypress tx,37,3,0.0
+"PH | Loc: Houston Area, TX",PHRASE,therapists cypress tx,,0,0
+"PH | Loc: Houston Area, TX",PHRASE,therapy cypress tx,94,22,0.0
+"PH | Loc: Houston Area, TX",PHRASE,counseling cypress tx,51,9,0.0
+"PH | Loc: Houston Area, TX",PHRASE,cypress tx counseling,8,0,0
+"PH | Loc: Houston Area, TX",PHRASE,cypress tx therapist,,0,0
+"PH | Loc: Houston Area, TX",PHRASE,marriage counseling cypress tx,48,69,0.0
+"PH | Loc: Houston Area, TX",PHRASE,couples therapy cypress tx,32,37,0.0
+"PH | Loc: Houston Area, TX",PHRASE,family counseling cypress tx,6,43,0.0
+"PH | Loc: Houston Area, TX",PHRASE,therapist spring tx,,25,0.0
+"PH | Loc: Houston Area, TX",PHRASE,therapists spring tx,,0,0
+"PH | Loc: Houston Area, TX",PHRASE,therapy spring tx,,17,0.0
+"PH | Loc: Houston Area, TX",PHRASE,counseling spring tx,,0,0.0
+"PH | Loc: Houston Area, TX",PHRASE,spring tx counseling,,0,0
+"PH | Loc: Houston Area, TX",PHRASE,spring tx therapist,,0,0
+"PH | Loc: Houston Area, TX",PHRASE,marriage counseling spring tx,,27,0.0
+"PH | Loc: Houston Area, TX",PHRASE,couples therapy spring tx,,20,0.0
+"PH | Loc: Houston Area, TX",PHRASE,family counseling spring tx,,0,0.0
+"PH | Loc: Houston Area, TX",PHRASE,therapist the woodlands,,62,0.0
+"PH | Loc: Houston Area, TX",PHRASE,therapists the woodlands,,1,0.0
+"PH | Loc: Houston Area, TX",PHRASE,therapy the woodlands,,0,0.0
+"PH | Loc: Houston Area, TX",PHRASE,counseling the woodlands,,0,0.0
+"PH | Loc: Houston Area, TX",PHRASE,the woodlands counseling,,0,0.0
+"PH | Loc: Houston Area, TX",PHRASE,the woodlands therapist,,0,0
+"PH | Loc: Houston Area, TX",PHRASE,marriage counseling the woodlands,,40,0.0
+"PH | Loc: Houston Area, TX",PHRASE,couples therapy the woodlands,,15,0.0
+"PH | Loc: Houston Area, TX",PHRASE,family counseling the woodlands,,0,0.0
+"PH | Loc: Houston Area, TX",PHRASE,therapist conroe,,34,0.0
+"PH | Loc: Houston Area, TX",PHRASE,therapists conroe,,0,0
+"PH | Loc: Houston Area, TX",PHRASE,therapy conroe,,0,0.0
+"PH | Loc: Houston Area, TX",PHRASE,counseling conroe,,0,0
+"PH | Loc: Houston Area, TX",PHRASE,conroe counseling,,0,0
+"PH | Loc: Houston Area, TX",PHRASE,conroe therapist,,0,0
+"PH | Loc: Houston Area, TX",PHRASE,marriage counseling conroe,,0,0.0
+"PH | Loc: Houston Area, TX",PHRASE,couples therapy conroe,,0,0
+"PH | Loc: Houston Area, TX",PHRASE,family counseling conroe,,0,0
+"PH | Loc: Houston Area, TX",PHRASE,therapist kingwood,,6,0.0
+"PH | Loc: Houston Area, TX",PHRASE,therapists kingwood,,0,0
+"PH | Loc: Houston Area, TX",PHRASE,therapy kingwood,,23,2.0
+"PH | Loc: Houston Area, TX",PHRASE,counseling kingwood,,6,0.0
+"PH | Loc: Houston Area, TX",PHRASE,kingwood counseling,,0,0.0
+"PH | Loc: Houston Area, TX",PHRASE,kingwood therapist,,49,0.0
+"PH | Loc: Houston Area, TX",PHRASE,marriage counseling kingwood,2,116,0.0
+"PH | Loc: Houston Area, TX",PHRASE,couples therapy kingwood,2,0,0
+"PH | Loc: Houston Area, TX",PHRASE,family counseling kingwood,,0,0
+"PH | Loc: Houston Area, TX",PHRASE,therapist pearland,,0,0
+"PH | Loc: Houston Area, TX",PHRASE,therapists pearland,,0,0
+"PH | Loc: Houston Area, TX",PHRASE,therapy pearland,,0,0
+"PH | Loc: Houston Area, TX",PHRASE,counseling pearland,,0,0
+"PH | Loc: Houston Area, TX",PHRASE,pearland counseling,,11,0.0
+"PH | Loc: Houston Area, TX",PHRASE,pearland therapist,,0,0.0
+"PH | Loc: Houston Area, TX",PHRASE,marriage counseling pearland,2,0,0
+"PH | Loc: Houston Area, TX",PHRASE,couples therapy pearland,,0,0
+"PH | Loc: Houston Area, TX",PHRASE,family counseling pearland,,0,0
+"PH | Loc: Houston Area, TX",PHRASE,therapist pasadena tx,,0,0.0
+"PH | Loc: Houston Area, TX",PHRASE,therapists pasadena tx,,0,0
+"PH | Loc: Houston Area, TX",PHRASE,therapy pasadena tx,2,0,0.0
+"PH | Loc: Houston Area, TX",PHRASE,counseling pasadena tx,,0,0
+"PH | Loc: Houston Area, TX",PHRASE,pasadena tx counseling,,0,0
+"PH | Loc: Houston Area, TX",PHRASE,pasadena tx therapist,,0,0
+"PH | Loc: Houston Area, TX",PHRASE,marriage counseling pasadena tx,2,51,0.0
+"PH | Loc: Houston Area, TX",PHRASE,couples therapy pasadena tx,,0,0
+"PH | Loc: Houston Area, TX",PHRASE,family counseling pasadena tx,,0,0
+"PH | Loc: Houston Area, TX",PHRASE,therapist league city,,24,0.0
+"PH | Loc: Houston Area, TX",PHRASE,therapists league city,,0,0
+"PH | Loc: Houston Area, TX",PHRASE,therapy league city,,0,0
+"PH | Loc: Houston Area, TX",PHRASE,counseling league city,,14,0.0
+"PH | Loc: Houston Area, TX",PHRASE,league city counseling,3,16,0.0
+"PH | Loc: Houston Area, TX",PHRASE,league city therapist,,0,0.0
+"PH | Loc: Houston Area, TX",PHRASE,marriage counseling league city,,186,0.0
+"PH | Loc: Houston Area, TX",PHRASE,couples therapy league city,,58,0.0
+"PH | Loc: Houston Area, TX",PHRASE,family counseling league city,,32,0.0
+"PH | Loc: Houston Area, TX",PHRASE,therapist missouri city,,6,1.0
+"PH | Loc: Houston Area, TX",PHRASE,therapists missouri city,,0,0
+"PH | Loc: Houston Area, TX",PHRASE,therapy missouri city,,0,0
+"PH | Loc: Houston Area, TX",PHRASE,counseling missouri city,,0,0
+"PH | Loc: Houston Area, TX",PHRASE,missouri city counseling,,0,0
+"PH | Loc: Houston Area, TX",PHRASE,missouri city therapist,,0,0
+"PH | Loc: Houston Area, TX",PHRASE,marriage counseling missouri city,,5,0.0
+"PH | Loc: Houston Area, TX",PHRASE,couples therapy missouri city,,0,0
+"PH | Loc: Houston Area, TX",PHRASE,family counseling missouri city,,0,0
+"PH | Loc: Austin Area, TX",PHRASE,therapist austin,,0,0.0
+"PH | Loc: Austin Area, TX",PHRASE,therapists austin,,13,0.0
+"PH | Loc: Austin Area, TX",PHRASE,therapy austin,,0,0.0
+"PH | Loc: Austin Area, TX",PHRASE,counseling austin,,0,0.0
+"PH | Loc: Austin Area, TX",PHRASE,austin counseling,,0,0.0
+"PH | Loc: Austin Area, TX",PHRASE,austin therapist,,0,0.0
+"PH | Loc: Austin Area, TX",PHRASE,marriage counseling austin,,91,0.0
+"PH | Loc: Austin Area, TX",PHRASE,couples therapy austin,,58,0.0
+"PH | Loc: Austin Area, TX",PHRASE,family counseling austin,,0,0.0
+"PH | Loc: Austin Area, TX",PHRASE,therapist round rock,,102,4.0
+"PH | Loc: Austin Area, TX",PHRASE,therapists round rock,,0,0.0
+"PH | Loc: Austin Area, TX",PHRASE,therapy round rock,,48,0.0
+"PH | Loc: Austin Area, TX",PHRASE,counseling round rock,,0,1.0
+"PH | Loc: Austin Area, TX",PHRASE,round rock counseling,,0,0.0
+"PH | Loc: Austin Area, TX",PHRASE,round rock therapist,,0,0.0
+"PH | Loc: Austin Area, TX",PHRASE,marriage counseling round rock,,32,0.0
+"PH | Loc: Austin Area, TX",PHRASE,couples therapy round rock,,9,0.0
+"PH | Loc: Austin Area, TX",PHRASE,family counseling round rock,,0,0
+"PH | Loc: Austin Area, TX",PHRASE,therapist cedar park,,5,0.0
+"PH | Loc: Austin Area, TX",PHRASE,therapists cedar park,,7,0.0
+"PH | Loc: Austin Area, TX",PHRASE,therapy cedar park,,0,0.0
+"PH | Loc: Austin Area, TX",PHRASE,counseling cedar park,,0,0.0
+"PH | Loc: Austin Area, TX",PHRASE,cedar park counseling,,0,0
+"PH | Loc: Austin Area, TX",PHRASE,cedar park therapist,,0,0.0
+"PH | Loc: Austin Area, TX",PHRASE,marriage counseling cedar park,,9,0.0
+"PH | Loc: Austin Area, TX",PHRASE,couples therapy cedar park,,0,0.0
+"PH | Loc: Austin Area, TX",PHRASE,family counseling cedar park,,0,0
+"PH | Loc: Austin Area, TX",PHRASE,therapist pflugerville,,5,3.0
+"PH | Loc: Austin Area, TX",PHRASE,therapists pflugerville,,0,0
+"PH | Loc: Austin Area, TX",PHRASE,therapy pflugerville,,0,0.0
+"PH | Loc: Austin Area, TX",PHRASE,counseling pflugerville,,0,0
+"PH | Loc: Austin Area, TX",PHRASE,pflugerville counseling,,0,0.0
+"PH | Loc: Austin Area, TX",PHRASE,pflugerville therapist,,0,0.0
+"PH | Loc: Austin Area, TX",PHRASE,marriage counseling pflugerville,,117,21.5
+"PH | Loc: Austin Area, TX",PHRASE,couples therapy pflugerville,,0,0
+"PH | Loc: Austin Area, TX",PHRASE,family counseling pflugerville,,0,0
+"PH | Loc: Austin Area, TX",PHRASE,therapist georgetown,,0,0.0
+"PH | Loc: Austin Area, TX",PHRASE,therapists georgetown,,0,0
+"PH | Loc: Austin Area, TX",PHRASE,therapy georgetown,,3,0.0
+"PH | Loc: Austin Area, TX",PHRASE,counseling georgetown,,0,0.0
+"PH | Loc: Austin Area, TX",PHRASE,georgetown counseling,,4,0.0
+"PH | Loc: Austin Area, TX",PHRASE,georgetown therapist,,7,0.0
+"PH | Loc: Austin Area, TX",PHRASE,marriage counseling georgetown,2,0,0
+"PH | Loc: Austin Area, TX",PHRASE,couples therapy georgetown,,0,0.0
+"PH | Loc: Austin Area, TX",PHRASE,family counseling georgetown,,0,0
+"PH | Loc: Austin Area, TX",PHRASE,therapist bastrop,,5,0.0
+"PH | Loc: Austin Area, TX",PHRASE,therapists bastrop,,0,0
+"PH | Loc: Austin Area, TX",PHRASE,therapy bastrop,,0,0
+"PH | Loc: Austin Area, TX",PHRASE,counseling bastrop,,0,0
+"PH | Loc: Austin Area, TX",PHRASE,bastrop counseling,,15,0.0
+"PH | Loc: Austin Area, TX",PHRASE,bastrop therapist,,0,0
+"PH | Loc: Austin Area, TX",PHRASE,marriage counseling bastrop,,78,5.5
+"PH | Loc: Austin Area, TX",PHRASE,couples therapy bastrop,,0,0
+"PH | Loc: Austin Area, TX",PHRASE,family counseling bastrop,,0,0
+"PH | Loc: Austin Area, TX",PHRASE,therapist west lake hills,,0,0
+"PH | Loc: Austin Area, TX",PHRASE,therapists west lake hills,,0,0
+"PH | Loc: Austin Area, TX",PHRASE,therapy west lake hills,,0,0
+"PH | Loc: Austin Area, TX",PHRASE,counseling west lake hills,,0,0
+"PH | Loc: Austin Area, TX",PHRASE,west lake hills counseling,,0,0
+"PH | Loc: Austin Area, TX",PHRASE,west lake hills therapist,,0,0
+"PH | Loc: Austin Area, TX",PHRASE,marriage counseling west lake hills,,0,0
+"PH | Loc: Austin Area, TX",PHRASE,couples therapy west lake hills,,0,0
+"PH | Loc: Austin Area, TX",PHRASE,family counseling west lake hills,,0,0
+"PH | Loc: San Antonio, TX",PHRASE,therapist san antonio,755,0,0
+"PH | Loc: San Antonio, TX",PHRASE,therapists san antonio,93,37,3.0
+"PH | Loc: San Antonio, TX",PHRASE,therapy san antonio,386,264,16.0
+"PH | Loc: San Antonio, TX",PHRASE,counseling san antonio,342,0,0.0
+"PH | Loc: San Antonio, TX",PHRASE,san antonio counseling,283,4,0.0
+"PH | Loc: San Antonio, TX",PHRASE,san antonio therapist,40,0,0.0
+"PH | Loc: San Antonio, TX",PHRASE,marriage counseling san antonio,888,0,0
+"PH | Loc: San Antonio, TX",PHRASE,couples therapy san antonio,284,497,7.0
+"PH | Loc: San Antonio, TX",PHRASE,family counseling san antonio,6,0,0
+"PH | Loc: San Antonio, TX",PHRASE,therapist helotes,,0,0
+"PH | Loc: San Antonio, TX",PHRASE,therapists helotes,,0,0
+"PH | Loc: San Antonio, TX",PHRASE,therapy helotes,,0,0
+"PH | Loc: San Antonio, TX",PHRASE,counseling helotes,,0,0
+"PH | Loc: San Antonio, TX",PHRASE,helotes counseling,,0,0
+"PH | Loc: San Antonio, TX",PHRASE,helotes therapist,,0,0
+"PH | Loc: San Antonio, TX",PHRASE,marriage counseling helotes,,0,0
+"PH | Loc: San Antonio, TX",PHRASE,couples therapy helotes,,0,0
+"PH | Loc: San Antonio, TX",PHRASE,family counseling helotes,,0,0
+"PH | Loc: El Paso, TX",PHRASE,therapist el paso,404,0,0
+"PH | Loc: El Paso, TX",PHRASE,therapists el paso,56,22,1.0
+"PH | Loc: El Paso, TX",PHRASE,therapy el paso,760,0,0
+"PH | Loc: El Paso, TX",PHRASE,counseling el paso,49,38,0.0
+"PH | Loc: El Paso, TX",PHRASE,el paso counseling,11,0,0.0
+"PH | Loc: El Paso, TX",PHRASE,el paso therapist,30,0,0.0
+"PH | Loc: El Paso, TX",PHRASE,marriage counseling el paso,793,0,0
+"PH | Loc: El Paso, TX",PHRASE,couples therapy el paso,540,0,0
+"PH | Loc: El Paso, TX",PHRASE,family counseling el paso,187,0,0
+"PH | Loc: Lubbock, TX",PHRASE,therapist lubbock,169,59,0.0
+"PH | Loc: Lubbock, TX",PHRASE,therapists lubbock,6,0,0
+"PH | Loc: Lubbock, TX",PHRASE,therapy lubbock,53,44,0.0
+"PH | Loc: Lubbock, TX",PHRASE,counseling lubbock,54,0,0
+"PH | Loc: Lubbock, TX",PHRASE,lubbock counseling,10,0,0.0
+"PH | Loc: Lubbock, TX",PHRASE,lubbock therapist,30,16,0.0
+"PH | Loc: Lubbock, TX",PHRASE,marriage counseling lubbock,,196,14.0
+"PH | Loc: Lubbock, TX",PHRASE,couples therapy lubbock,,86,8.0
+"PH | Loc: Lubbock, TX",PHRASE,family counseling lubbock,,10,0.0
+"PH | Loc: Amarillo, TX",PHRASE,therapist amarillo,46,0,0
+"PH | Loc: Amarillo, TX",PHRASE,therapists amarillo,,9,0.0
+"PH | Loc: Amarillo, TX",PHRASE,therapy amarillo,27,0,0
+"PH | Loc: Amarillo, TX",PHRASE,counseling amarillo,29,71,0.0
+"PH | Loc: Amarillo, TX",PHRASE,amarillo counseling,2,0,0.0
+"PH | Loc: Amarillo, TX",PHRASE,amarillo therapist,3,48,0.0
+"PH | Loc: Amarillo, TX",PHRASE,marriage counseling amarillo,,0,0
+"PH | Loc: Amarillo, TX",PHRASE,couples therapy amarillo,,127,0.0
+"PH | Loc: Amarillo, TX",PHRASE,family counseling amarillo,,3,0.0
+"PH | Loc: Midland & Odessa, TX",PHRASE,therapist midland,2,0,0.0
+"PH | Loc: Midland & Odessa, TX",PHRASE,therapists midland,,0,0
+"PH | Loc: Midland & Odessa, TX",PHRASE,therapy midland,10,20,0.0
+"PH | Loc: Midland & Odessa, TX",PHRASE,counseling midland,5,0,0
+"PH | Loc: Midland & Odessa, TX",PHRASE,midland counseling,2,0,0
+"PH | Loc: Midland & Odessa, TX",PHRASE,midland therapist,27,0,0.0
+"PH | Loc: Midland & Odessa, TX",PHRASE,marriage counseling midland,,13,0.0
+"PH | Loc: Midland & Odessa, TX",PHRASE,couples therapy midland,,0,0.0
+"PH | Loc: Midland & Odessa, TX",PHRASE,family counseling midland,,0,0
+"PH | Loc: Midland & Odessa, TX",PHRASE,therapist odessa,11,2,0.0
+"PH | Loc: Midland & Odessa, TX",PHRASE,therapists odessa,,0,0
+"PH | Loc: Midland & Odessa, TX",PHRASE,therapy odessa,,0,0
+"PH | Loc: Midland & Odessa, TX",PHRASE,counseling odessa,,0,0
+"PH | Loc: Midland & Odessa, TX",PHRASE,odessa counseling,,0,0
+"PH | Loc: Midland & Odessa, TX",PHRASE,odessa therapist,,0,0
+"PH | Loc: Midland & Odessa, TX",PHRASE,marriage counseling odessa,,0,0
+"PH | Loc: Midland & Odessa, TX",PHRASE,couples therapy odessa,,0,0.0
+"PH | Loc: Midland & Odessa, TX",PHRASE,family counseling odessa,,0,0
+"PH | Loc: Corpus Christi, TX",PHRASE,therapist corpus christi,,0,0
+"PH | Loc: Corpus Christi, TX",PHRASE,therapists corpus christi,32,14,0.0
+"PH | Loc: Corpus Christi, TX",PHRASE,therapy corpus christi,322,0,0
+"PH | Loc: Corpus Christi, TX",PHRASE,counseling corpus christi,485,0,0
+"PH | Loc: Corpus Christi, TX",PHRASE,corpus christi counseling,29,0,0.0
+"PH | Loc: Corpus Christi, TX",PHRASE,corpus christi therapist,30,18,0.0
+"PH | Loc: Corpus Christi, TX",PHRASE,marriage counseling corpus christi,437,0,0
+"PH | Loc: Corpus Christi, TX",PHRASE,couples therapy corpus christi,78,142,6.0
+"PH | Loc: Corpus Christi, TX",PHRASE,family counseling corpus christi,6,46,3.3
+"PH | Loc: Beaumont, TX",PHRASE,therapist beaumont,,0,0.0
+"PH | Loc: Beaumont, TX",PHRASE,therapists beaumont,,0,0
+"PH | Loc: Beaumont, TX",PHRASE,therapy beaumont,19,0,0.0
+"PH | Loc: Beaumont, TX",PHRASE,counseling beaumont,,0,0
+"PH | Loc: Beaumont, TX",PHRASE,beaumont counseling,,0,0
+"PH | Loc: Beaumont, TX",PHRASE,beaumont therapist,13,11,0.0
+"PH | Loc: Beaumont, TX",PHRASE,marriage counseling beaumont,14,23,0.0
+"PH | Loc: Beaumont, TX",PHRASE,couples therapy beaumont,3,0,0
+"PH | Loc: Beaumont, TX",PHRASE,family counseling beaumont,,0,0
+"PH | Loc: College Station, TX",PHRASE,therapist college station,,57,0.0
+"PH | Loc: College Station, TX",PHRASE,therapists college station,,20,0.0
+"PH | Loc: College Station, TX",PHRASE,therapy college station,,45,0.0
+"PH | Loc: College Station, TX",PHRASE,counseling college station,,33,0.0
+"PH | Loc: College Station, TX",PHRASE,college station counseling,,0,0.0
+"PH | Loc: College Station, TX",PHRASE,college station therapist,,0,0.0
+"PH | Loc: College Station, TX",PHRASE,marriage counseling college station,61,21,0.0
+"PH | Loc: College Station, TX",PHRASE,couples therapy college station,10,27,0.0
+"PH | Loc: College Station, TX",PHRASE,family counseling college station,,0,0
+"PH | Loc: Waco, TX",PHRASE,therapist waco,80,110,0.0
+"PH | Loc: Waco, TX",PHRASE,therapists waco,21,0,0.0
+"PH | Loc: Waco, TX",PHRASE,therapy waco,,0,0.0
+"PH | Loc: Waco, TX",PHRASE,counseling waco,147,0,0
+"PH | Loc: Waco, TX",PHRASE,waco counseling,21,0,0.0
+"PH | Loc: Waco, TX",PHRASE,waco therapist,27,16,0.0
+"PH | Loc: Waco, TX",PHRASE,marriage counseling waco,77,0,0
+"PH | Loc: Waco, TX",PHRASE,couples therapy waco,24,89,11.0
+"PH | Loc: Waco, TX",PHRASE,family counseling waco,,2,0.0

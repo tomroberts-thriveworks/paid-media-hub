@@ -375,6 +375,15 @@ Bookings for Dec 7-8 are still filling in (upload lag), so CPBs here run a littl
   - **APPLIED via API:** Geo_Massachusetts moved to campaign-level goal "CG: Event 1 & Event 4" (6454999336); tCPA $40 -> $250 (E1+E4 basis; recent CPB $490, so expect lower spend). Verified.
   - Note: the repo client always sends partialFailure, which conversionGoalCampaignConfigs:mutate rejects, so this call was sent directly.
 
+## Texas restructure draft (2026-12-10, not built)
+- GGL_NBD_GSE_Geo_Texas (18607585805), 90 days (Sep 11-Dec 9): $145.6K, 581.7 Bookings*, CPB $250. Max Conversions, no target CPA, $4,400/day budget.
+- Broad drives it: 163 broad keywords = $103.0K / 402.4 bookings ($256); 121 phrase = $20.8K / 92.7 ($224).
+- Office-city searches (38 Texas office cities) = 32% of visible search-term impressions, 45% of visible cost, 68% of search-term bookings (all_conversions, Event 1/4).
+- Texas = 24% of ExactMatch Tier 1 impressions (user location), so EM groups here overlap EM T1 like MI/PA.
+- Draft: 42 new groups (11 EM, 19 PH themes, 12 PH Loc metro groups), 612 keywords (44 exact). EM picked by volume (est. Texas searches >= 2,500 / 90d from EM T1 x 24% / 15% IS). Online/virtual terms left out. Every converting Texas keyword is covered except "behaviour analyst".
+- Keep: 6 PH | Ins carrier groups and Payers - Tricare. Pause the other 20 old groups after new ads are approved.
+- File: docs/drafts/texas_restructure_draft_2026-12-10.csv. Awaiting Tom: approve build; whether to keep top 10 broad keywords live for ~2 weeks.
+
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.
 - CPB is flat across distance: $245-$273 in every band (Event 1-only CPB also flat, $760-$1,200, no trend). Same pattern for PMax and Search separately.
