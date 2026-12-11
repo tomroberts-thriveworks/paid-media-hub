@@ -428,6 +428,12 @@ Bookings for Dec 7-8 are still filling in (upload lag), so CPBs here run a littl
 - **Florida $10 CPC cap (Dec 11, Tom approved):** moved from standard Max Conv tCPA $240 to new portfolio TARGET_CPA ("GGL_NBD_GSE_Geo_Florida tCPA $240 CPC cap $10"), target unchanged. Recent avg CPC $7-10.
 - **Texas $10 CPC cap (Dec 11, Tom approved):** added $10 ceiling to its own portfolio 11871328392 ("TW Non-Brand | Texas | MaxConv | Custom Goals", Texas only). Note: that portfolio already carries a $250 target CPA (earlier notes said "no target" - wrong). Avg CPC Sep-Dec 9 $6.97; Dec 4-11 $7.12-9.52.
 
+## Weekend / off-hours control (checked 2026-12-11, read-only)
+- Weekends are controlled by **campaign ad schedules** (account time zone America/New_York), not a script or rule: no campaign status changes on weekends in the last 30 days of change history (only Tom/API changes).
+- Weekdays only: FL, GA, MI, VA, BroadMatch T3T4 (8-18); TX + all 3 PMax (8-19); MA, CO (8-22); NY (8-19/20, Thu 10-19); Region PsychMedication (8-17); PA, SC (9-18); NC (9-22); 4 Geo_USA_Therapy_LC (7-21, not spending).
+- Run weekends (Mon-Fri 8-23, Sat-Sun 8-18): EM Tier 1, Tier 2, T3T4, T1 Psych, T2 Psych, and Tier 1 Phrase/Broad/Virtual. Brand runs 24/7.
+- Scripts and automated rules aren't visible through the API; a holiday-pause script may exist (Tools > Bulk actions > Scripts).
+
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.
 - CPB is flat across distance: $245-$273 in every band (Event 1-only CPB also flat, $760-$1,200, no trend). Same pattern for PMax and Search separately.
