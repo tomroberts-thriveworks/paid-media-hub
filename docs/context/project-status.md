@@ -421,6 +421,11 @@ Bookings for Dec 7-8 are still filling in (upload lag), so CPBs here run a littl
 - **Completed 2026-12-10/11:** Tom imported the NY Editor file (418 phrase + 132 exact + 18 negatives; 53 old groups paused), switched NY goal to E1+E4, swapped both call assets to CallRail EXT (CO 804-835-6132, NY 804-637-3649) and enabled both campaigns. Dec 11 via API: CO budget 15328426775 $500 to $1,500 and portfolio 11958660374 tCPA $230 to $250; NY moved off ROAS portfolio 11510090330 to standard Max Conversions tCPA $250 on new standalone budget 16175479126 ($1,500); old NY budget 14517887279 and ROAS portfolio now unused.
 - **Ad fix 2026-12-11:** CO and NY "PH | Ins - UnitedHealthcare & Optum" ads were disapproved (Destination not working): my build used /insurance/unitedhealthcare/. Changed both to /insurance/united-healthcare-optum/ (the URL every other UHC ad uses); back in review. All other 71 CO/NY ads approved.
 
+## Florida switch + Massachusetts CPC cap (2026-12-11, Tom approved)
+- **Florida switch applied:** all 30 new FL ads approved; 30 new groups enabled, 18 old groups paused (with their broad keywords) plus "caring therapists davie". Carrier groups and "Payers - Insurance" stay live. Undo list: scratchpad fl/paused_old.json. Judge from ~Dec 18 against $266 CPB.
+- **Massachusetts CPC cap:** after the Dec 9 switch to E1+E4 with a $250 standard tCPA, avg CPC jumped from ~$5 (Sep-Dec 8 avg $5.08) to $16.84 / $20.63 / $25.01 (Dec 9-11), ~$2K/day on a $1,000 budget, 1 booking. Moved the campaign to new portfolio TARGET_CPA 12384706131 ("...Massachusetts tCPA $250 CPC cap $10"): target $250, CPC bid ceiling $10.
+- Watch: Michigan CPC $11 and Colorado $11.28 on Dec 11 (partial day); no cap on either yet.
+
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.
 - CPB is flat across distance: $245-$273 in every band (Event 1-only CPB also flat, $760-$1,200, no trend). Same pattern for PMax and Search separately.
