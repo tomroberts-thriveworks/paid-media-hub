@@ -426,6 +426,7 @@ Bookings for Dec 7-8 are still filling in (upload lag), so CPBs here run a littl
 - **Massachusetts CPC cap:** after the Dec 9 switch to E1+E4 with a $250 standard tCPA, avg CPC jumped from ~$5 (Sep-Dec 8 avg $5.08) to $16.84 / $20.63 / $25.01 (Dec 9-11), ~$2K/day on a $1,000 budget, 1 booking. Moved the campaign to new portfolio TARGET_CPA 12384706131 ("...Massachusetts tCPA $250 CPC cap $10"): target $250, CPC bid ceiling $10.
 - **$10 CPC cap added to Colorado and Michigan (Dec 11, Tom approved):** Colorado portfolio 11958660374 now tCPA $250 + $10 ceiling. Michigan moved from standard Max Conv tCPA $240 to new portfolio TARGET_CPA 12386369158 ("...Michigan tCPA $240 CPC cap $10"); its 8 EM ad-group targets ($290) kept. Dec 11 partial-day CPCs before the cap: CO $11.28, MI $11.00.
 - **Florida $10 CPC cap (Dec 11, Tom approved):** moved from standard Max Conv tCPA $240 to new portfolio TARGET_CPA ("GGL_NBD_GSE_Geo_Florida tCPA $240 CPC cap $10"), target unchanged. Recent avg CPC $7-10.
+- **Texas $10 CPC cap (Dec 11, Tom approved):** added $10 ceiling to its own portfolio 11871328392 ("TW Non-Brand | Texas | MaxConv | Custom Goals", Texas only). Note: that portfolio already carries a $250 target CPA (earlier notes said "no target" - wrong). Avg CPC Sep-Dec 9 $6.97; Dec 4-11 $7.12-9.52.
 
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.
