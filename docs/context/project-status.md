@@ -432,6 +432,7 @@ Bookings for Dec 7-8 are still filling in (upload lag), so CPBs here run a littl
 - Weekends are controlled by **campaign ad schedules** (account time zone America/New_York), not a script or rule: no campaign status changes on weekends in the last 30 days of change history (only Tom/API changes).
 - Weekdays only: FL, GA, MI, VA, BroadMatch T3T4 (8-18); TX + all 3 PMax (8-19); MA, CO (8-22); NY (8-19/20, Thu 10-19); Region PsychMedication (8-17); PA, SC (9-18); NC (9-22); 4 Geo_USA_Therapy_LC (7-21, not spending).
 - Run weekends (Mon-Fri 8-23, Sat-Sun 8-18): EM Tier 1, Tier 2, T3T4, T1 Psych, T2 Psych, and Tier 1 Phrase/Broad/Virtual. Brand runs 24/7.
+- **2026-12-11 (Tom approved): weekend on for all search campaigns, PMax stays weekday-only.** Added Sat + Sun 8am-6pm ET schedules (same as Tier 1) to 13 weekday-only search campaigns: FL, GA, MI, VA, TX, MA, CO, NY, PA, SC, NC, BroadMatch T3T4, Region PsychMedication. Weekday hours unchanged. Skipped the 4 non-spending Geo_USA_Therapy_LC. 26 criteria; resource names in scratchpad wk/weekend_added.json (remove those to revert).
 - Scripts and automated rules aren't visible through the API; a holiday-pause script may exist (Tools > Bulk actions > Scripts).
 
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
