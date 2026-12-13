@@ -439,7 +439,7 @@ Bookings for Dec 7-8 are still filling in (upload lag), so CPBs here run a littl
 Basis: Dec 5-11 Bookings* CPB (bookings complete). Non-brand $251.7K / 803 / $313.
 - Exact Match Tier 3 Tier 4 ($215 CPB): $200 to $220.
 - South Carolina ($222): $240 to $265; ad group Child/Kid/Pediatric $190 to $210.
-- Exact Match Tier 2 ($229): $200 to $220. Therapist Near Me $300 to $330; Therapy Grouped $200 to $220. Five leftover overrides at $15/$38 (Christian, EMDR, Shreveport, Child/Teen Grouped, Addiction, Grief/Loss: ~$30/week, starved) set to $220.
+- Exact Match Tier 2 ($229): $200 to $220. Therapist Near Me $300 to $330; Therapy Grouped $200 to $220. Six leftover overrides at $15/$38 (Christian, EMDR, Shreveport, Child/Teen Grouped, Addiction, Grief/Loss: ~$30/week, starved) set to $220.
 - BroadMatch Tier 3 Tier 4 ($229): $200 to $220; Child/Kid/Pediatric $150 to $165.
 - Exact Match Tier 2 Psych ($233): $200 to $220.
 - Michigan ($204): portfolio 12386369158 $240 to $265 ($10 cap kept); 8 EM groups $290 to $320.
