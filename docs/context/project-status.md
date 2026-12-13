@@ -447,6 +447,12 @@ Basis: Dec 5-11 Bookings* CPB (bookings complete). Non-brand $251.7K / 803 / $31
 - Not changed: New York ($210 on 2 bookings, live since Dec 11; $250 target set Dec 11).
 - Tier 1 Phrase since its Dec 7 tCPA switch (Dec 7-11): $8.7K / 34.0 / $254 CPB (Dec 1-6: $11.7K / 9.3 / $1,258). Broad Dec 7-11: $14.6K / 44.1 / $331. Both on shared portfolio 12374759252 ($250, $6 cap), losing 82-88% IS to rank; Phrase spend sliding ($2.1K to $1.2K/day). Recommendation pending Tom.
 
+## Exact Match Tier 1 + Tier 1 Psych moved to E1+E4 (2026-12-13, Tom approved, $350 target)
+- Before: both on account goals (click-to-calls, CallRail calls, website calls, directions + Event 1; no Event 4), bidding on ~4x real bookings (e.g. EM T1 Dec 10: 53.3 "conversions" vs 14.6 Bookings*). Targets $50 (EM T1) / $38 (Psych).
+- Now: campaign-level custom goal 6454999336 (E1+E4) on both. Portfolio 11842035263 (EM T1) and 11839984687 (Psych) target $350; CPC caps kept ($15 / $16). Renamed "... | tCPA $350 | E1+E4 | $15 cap" / "$16 cap".
+- 9 ad-group overrides set to $350 (were $38-85, set against the old goal): EM T1 Christian, Child Therapist, Marriage Counseling Near Me, Couples Therapy, Behavioral Health, Therapist Near Me; Psych Psychiatry, Psychiatrist Near Me, Psychiatrist.
+- Baseline Dec 5-11: EM T1 $17.4K / 61.8 / $282 CPB; Psych $5.7K / 22.5 / $253. 30-day: $206 / $195. Expect a ~1 week learning period; judge from ~Dec 21.
+
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.
 - CPB is flat across distance: $245-$273 in every band (Event 1-only CPB also flat, $760-$1,200, no trend). Same pattern for PMax and Search separately.
