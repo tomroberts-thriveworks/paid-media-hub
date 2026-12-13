@@ -435,6 +435,18 @@ Bookings for Dec 7-8 are still filling in (upload lag), so CPBs here run a littl
 - **2026-12-11 (Tom approved): weekend on for all search campaigns, PMax stays weekday-only.** Added Sat + Sun 8am-6pm ET schedules (same as Tier 1) to 13 weekday-only search campaigns: FL, GA, MI, VA, TX, MA, CO, NY, PA, SC, NC, BroadMatch T3T4, Region PsychMedication. Weekday hours unchanged. Skipped the 4 non-spending Geo_USA_Therapy_LC. 26 criteria; resource names in scratchpad wk/weekend_added.json (remove those to revert).
 - Scripts and automated rules aren't visible through the API; a holiday-pause script may exist (Tools > Bulk actions > Scripts).
 
+## Target CPA increases on sub-$250 campaigns (2026-12-13, Tom approved)
+Basis: Dec 5-11 Bookings* CPB (bookings complete). Non-brand $251.7K / 803 / $313.
+- Exact Match Tier 3 Tier 4 ($215 CPB): $200 to $220.
+- South Carolina ($222): $240 to $265; ad group Child/Kid/Pediatric $190 to $210.
+- Exact Match Tier 2 ($229): $200 to $220. Therapist Near Me $300 to $330; Therapy Grouped $200 to $220. Five leftover overrides at $15/$38 (Christian, EMDR, Shreveport, Child/Teen Grouped, Addiction, Grief/Loss: ~$30/week, starved) set to $220.
+- BroadMatch Tier 3 Tier 4 ($229): $200 to $220; Child/Kid/Pediatric $150 to $165.
+- Exact Match Tier 2 Psych ($233): $200 to $220.
+- Michigan ($204): portfolio 12386369158 $240 to $265 ($10 cap kept); 8 EM groups $290 to $320.
+- Texas ($249): portfolio 11871328392 $250 to $275 ($10 cap kept).
+- Not changed: New York ($210 on 2 bookings, live since Dec 11; $250 target set Dec 11).
+- Tier 1 Phrase since its Dec 7 tCPA switch (Dec 7-11): $8.7K / 34.0 / $254 CPB (Dec 1-6: $11.7K / 9.3 / $1,258). Broad Dec 7-11: $14.6K / 44.1 / $331. Both on shared portfolio 12374759252 ($250, $6 cap), losing 82-88% IS to rank; Phrase spend sliding ($2.1K to $1.2K/day). Recommendation pending Tom.
+
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.
 - CPB is flat across distance: $245-$273 in every band (Event 1-only CPB also flat, $760-$1,200, no trend). Same pattern for PMax and Search separately.
