@@ -98,18 +98,19 @@
   <li><strong>One metric:</strong> CPB on first bookings, measured the same way across channels (Bookings* where the platform has it, ROI-tracker first bookings for Meta lead forms).</li>
   <li><strong>Weekly budget moves:</strong> raise budget in steps (for example, +20–30% a week) while CPB is at or under target. Hold when it's near target, and cut back when it's above.</li>
   <li><strong>Supply-aware:</strong> concentrate spend in states with open capacity, using the same tiers as the spend calculator.</li>
-  <li><strong>Incrementality checks:</strong> geo holdouts for the channels whose in-platform numbers we can't fully trust (Meta, CTV/YouTube).</li>
+  <li><strong>Incrementality checks:</strong> geo-lift tests (my own tool, built on Meta's open-source GeoLift) for the channels whose in-platform numbers we can't fully trust: Meta, CTV/YouTube.</li>
 </ul>
 
 <h2>3. Channel by channel</h2>
 
 <div class="channel">
 <h3>Meta Ads <span class="tag t0">#1 · Scale</span></h3>
-<h4>Where we are</h4>
+<h4>What we learned in 2026</h4>
 <ul>
-  <li>~$24k/month (Nov), down from ~$29k in Oct. Lead-form funnel into Salesforce, since legal doesn't allow a Meta pixel on thriveworks.com.</li>
-  <li>Jun–Nov 2026: ~$125k spend, ~1,560 leads (~$80 CPL), 64 first bookings (ROI tracker), so ~$1,950 CPB. Under the agency in H1 2025, CPL was ~$33 and CPB ~$576 at a similar spend level.</li>
-  <li>There's creative already in the account that hasn't been tested, plus monthly budget for 5 videos and 20 statics.</li>
+  <li>This year we tested Meta lead forms with agents calling the leads. <strong>It didn't work</strong>, so past Meta CPB isn't a useful guide to what Meta can do with a different setup.</li>
+  <li><strong>Leads converted poorly:</strong> ~4% of Salesforce leads became first bookings (Jun–Nov).</li>
+  <li><strong>We couldn't call fast enough:</strong> median time to first contact rose from ~1 hour earlier in the year to <strong>~8–9 hours in Oct–Nov</strong>, and fewer than 7% of leads were reached within 30 minutes. That matters because show rates are highest for same-day bookings.</li>
+  <li>2027 approach: <span class="fill">Tom: describe the new setup, e.g. drive to online booking / click-to-call instead of lead forms</span></li>
 </ul>
 
 <h4>Competitors are running 5–40x more ads than we are</h4>
@@ -127,23 +128,11 @@
 </table>
 <p class="small">Counts are Meta's own estimates for ads run from each brand's Facebook Page. They exclude ads run by creators or partners, and they count separate versions of the same ad, so they run higher than what you see when scrolling a brand's page. Ad counts reflect how much creative a brand is testing, not exact spend. Still, the insurance-based players we compete with most directly (Grow, Headway, Rula) are running 14–40x more ads than we are, and Headway more than doubled in under two weeks.</p>
 
-<h4>What $100k in January could buy</h4>
-<table>
-<thead><tr><th>If CPB lands at…</th><th class="num">First bookings / month</th><th>Reference point</th></tr></thead>
-<tbody>
-<tr><td class="num">$1,950</td><td class="num">~50</td><td>Jun–Nov 2026 actual</td></tr>
-<tr><td class="num">$576</td><td class="num">~175</td><td>Agency era, H1 2025</td></tr>
-<tr><td class="num">$400</td><td class="num">~250</td><td></td></tr>
-<tr><td class="num">$250</td><td class="num">~400</td><td>Close to Google's average CPB</td></tr>
-</tbody>
-</table>
-
 <h4>What we need to scale it</h4>
 <ul>
   <li><strong>Creative volume.</strong> 4x the budget needs a lot more creative in rotation. Launch the untested assets in January and get the freelance pipeline producing at full capacity.</li>
-  <li><strong>Lead handling.</strong> At ~$80 CPL, $100k is ~1,250 leads a month, about 5x today. The Salesforce lead queue and the COE need to staff for it. Speed to lead matters a lot: same-day bookings show at ~90%, 7-day bookings at ~60%. I'll loop in Jim's team before January.</li>
-  <li><strong>Lead quality.</strong> Qualify on the form (state, insurance) so agents spend time on bookable leads.</li>
-  <li><strong>Measurement.</strong> Report weekly on first bookings from the ROI tracker. Add a geo holdout so we can see Meta's effect on search and brand demand too. Any booking-status feedback to Meta (for optimization) needs legal sign-off first.</li>
+  <li><strong>A funnel that doesn't depend on calling leads back.</strong> The lead-form test showed the bottleneck is follow-up speed, not demand.</li>
+  <li><strong>Measurement.</strong> Track first bookings weekly (UTMs and channel mapping into the ROI tracker), and run geo-lift tests with my own tool, built on Meta's open-source GeoLift, to measure Meta's true incremental effect, including on search and brand demand. Any booking-status feedback to Meta needs legal sign-off first.</li>
   <li><strong>Scaling rule.</strong> Set a January CPB target and step budget up or down weekly, the same way we run Google. <span class="fill">agree target CPB</span></li>
 </ul>
 </div>
@@ -157,9 +146,10 @@
 </ul>
 <h4>Goal: $50k in January at a $200 average CPB (~250 Bookings*/month)</h4>
 <ol>
-  <li><strong>Early January:</strong> confirm conversion tracking (Event 1 + Event 4) against the ROI tracker.</li>
-  <li><strong>January:</strong> import the Google keywords that work best (exact match winners, Tier 1 states, negatives, location assets). Bid on Event 1 + Event 4.</li>
-  <li><strong>Ongoing:</strong> scale on performance under the Google rules. Expand to Tier 2 states and psychiatry while CPB stays around $200.</li>
+  <li><strong>Replicate the Google structure.</strong> Start from the current Google Ads build: campaigns, keywords, negatives, location assets, Event 1 + Event 4 goals.</li>
+  <li><strong>Import as we restructure.</strong> The Google restructure is already underway. As each restructured Google campaign goes live, import it into Microsoft, so both accounts stay on the same build without doing the work twice.</li>
+  <li><strong>Check tracking early.</strong> Confirm Event 1 + Event 4 match the ROI tracker in early January.</li>
+  <li><strong>Scale on performance</strong> under the same rules as Google, around a $200 CPB.</li>
 </ol>
 <p>Microsoft's search volume is a fraction of Google's, so it will always be a smaller channel. At a $200 CPB, it's worth taking every efficient booking it can give us.</p>
 </div>
@@ -180,7 +170,7 @@
   <li><strong>Design:</strong> matched-market geo test. Run in selected test markets (DMAs) in high-supply states, and hold out comparable control markets.</li>
   <li><strong>What we measure:</strong> total first bookings (AMD/ROI tracker) in test vs. control markets, plus brand search volume, direct traffic and branded CPB. We don't judge it on platform view-through numbers.</li>
   <li><strong>Compliance:</strong> geo, demographic and contextual targeting only. No health-based audiences or remarketing.</li>
-  <li><strong>Before launch:</strong> work with the data team to confirm $50k/month in the chosen markets is big enough to detect a lift, and to pick the markets.</li>
+  <li><strong>How:</strong> I'll run the design, market selection, power analysis and readout with my own geo-lift tool, built on Meta's open-source GeoLift. Before launch, it confirms that $50k/month in the chosen markets is big enough to detect a lift.</li>
 </ul>
 </div>
 
@@ -250,7 +240,7 @@
 <thead><tr><th>Channel</th><th class="num">Today (monthly)</th><th class="num">January target</th><th>Scaling</th></tr></thead>
 <tbody>
 <tr><td>Meta</td><td class="num">~$24k</td><td class="num">$100k</td><td>Weekly, on CPB. Ceiling could approach Google-level spend.</td></tr>
-<tr><td>Microsoft</td><td class="num">~$30k</td><td class="num">$50k</td><td>Weekly, around a $200 CPB.</td></tr>
+<tr><td>Microsoft</td><td class="num">~$30k</td><td class="num">$50k</td><td>Mirror the Google restructure. Scale weekly around a $200 CPB.</td></tr>
 <tr><td>CTV / YouTube</td><td class="num">$0</td><td class="num">Set up the test</td><td>≥$50k/mo for 3 months once launched. Scale only on a measured lift.</td></tr>
 <tr><td>Affiliate</td><td class="num"><span class="fill">CJ</span></td><td class="num">Research</td><td>CPA/CPL terms. Direct buys with the best publishers.</td></tr>
 <tr><td>Apple Ads</td><td class="num">$0</td><td class="num">TBD</td><td>After today's call.</td></tr>
@@ -264,12 +254,11 @@
   <li>Agree to scope a <strong>CTV/YouTube incrementality test</strong> (≥$50k/month for 3 months) and pick a start date.</li>
   <li>Get access to CJ data, and decide on <strong>affiliate ownership</strong>.</li>
   <li>Headcount: <strong>a generalist paid media manager</strong>, with an agreed trigger for a dedicated affiliate hire.</li>
-  <li>Get COE / Salesforce capacity lined up for ~5x Meta lead volume.</li>
 </ol>
 
 <h2>Appendix: sources</h2>
 <ul class="small">
-  <li><strong>Our numbers:</strong> Google Ads API (read-only, Dec 2026). EMT Dashboard: "Data: BING Ads" and "Paid Social (Wkly)" tabs (Meta first bookings from the ROI tracker). Marketing Ad Spend Decision Calculator, "Affiliate" tab. Nov 2026 account review (CPC trend). All figures are aggregate; no patient-level data was used.</li>
+  <li><strong>Our numbers:</strong> Google Ads API (read-only, Dec 2026). EMT Dashboard: "Data: BING Ads" and "Paid Social (Wkly)" tabs (Meta leads, first bookings and time to first contact). Marketing Ad Spend Decision Calculator, "Affiliate" tab. Nov 2026 account review (CPC trend). All figures are aggregate; no patient-level data was used.</li>
   <li><strong>Competitor spend:</strong> <a href="https://www.sec.gov/Archives/edgar/data/1477449/000147744926000022/a2025annualreport.pdf">Teladoc 2025 annual report</a> (advertising $545.7M). <a href="https://www.fool.com/earnings/call-transcripts/2026/08/07/teladoc-health-tdoc-q2-2026-earnings-call-transcript/">Teladoc Q2 2026 earnings call</a> (BetterHelp marketing −17%, shift toward insurance). <a href="https://www.sec.gov/Archives/edgar/data/1803901/000119312526105146/talk-20251231.htm">Talkspace 2025 10-K</a> (sales and marketing $53.8M).</li>
   <li><strong>Meta ad counts:</strong> <a href="https://www.facebook.com/ads/library">Meta Ad Library</a>, live US ads, pulled Dec 14 and Dec 3, 2026.</li>
   <li><strong>TV/CTV:</strong> <a href="https://www.ispot.tv/brands/nA3/betterhelp">iSpot: BetterHelp</a>, <a href="https://www.ispot.tv/brands/ZBc/talkspace">iSpot: Talkspace</a>, <a href="https://www.ispot.tv/products/kZo/mobile-applications">iSpot: mobile applications (Rula)</a>. Spend figures require an iSpot subscription.</li>
