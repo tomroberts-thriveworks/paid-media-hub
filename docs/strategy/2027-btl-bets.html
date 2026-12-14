@@ -3,14 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>2027 BTL bets: my perspective (draft for offsite)</title>
+<title>2027 below-the-line bets: my perspective (draft for offsite)</title>
 <style>
   :root {
     color-scheme: light;
     --surface-1: #ffffff; --surface-2: #f6f6f4; --border: #e2e2de;
     --text-primary: #191919; --text-secondary: #5f5f5f;
-    --accent: #1f5fae; --series-1: #257de0; --series-2: #f47230;
-    --grid: #ececec; --hl: #fff6d6; --hl-border: #e8c75a;
+    --accent: #1f5fae; --hl: #fff6d6; --hl-border: #e8c75a;
     --p0: #e6f0fb; --p1: #eaf6ee; --p2: #fbf2e4; --p3: #f1f1f1;
   }
   @media (prefers-color-scheme: dark) {
@@ -18,8 +17,7 @@
       color-scheme: dark;
       --surface-1: #191919; --surface-2: #222220; --border: #3a3a37;
       --text-primary: #efefef; --text-secondary: #a3a3a3;
-      --accent: #6fa8ec; --series-1: #338ced; --series-2: #e76624;
-      --grid: #2e2e2e; --hl: #3a3420; --hl-border: #8a7430;
+      --accent: #6fa8ec; --hl: #3a3420; --hl-border: #8a7430;
       --p0: #1d2a3a; --p1: #1d3024; --p2: #3a2f1f; --p3: #2a2a2a;
     }
   }
@@ -28,11 +26,11 @@
          font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
   main { max-width: 920px; margin: 0 auto; padding: 40px 24px 80px; }
   h1 { font-size: 30px; line-height: 1.2; margin: 0 0 6px; }
-  h2 { font-size: 22px; margin: 48px 0 10px; padding-top: 16px; border-top: 1px solid var(--border); }
-  h3 { font-size: 18px; margin: 28px 0 6px; }
-  h4 { font-size: 15px; margin: 18px 0 4px; text-transform: uppercase; letter-spacing: .04em; color: var(--text-secondary); }
+  h2 { font-size: 22px; margin: 44px 0 10px; padding-top: 16px; border-top: 1px solid var(--border); }
+  h3 { font-size: 18px; margin: 26px 0 6px; }
+  h4 { font-size: 14px; margin: 18px 0 4px; text-transform: uppercase; letter-spacing: .04em; color: var(--text-secondary); }
   p, li { max-width: 72ch; }
-  ul { padding-left: 22px; } li { margin: 4px 0; }
+  ul, ol { padding-left: 22px; } li { margin: 4px 0; }
   .meta { color: var(--text-secondary); font-size: 14px; margin-bottom: 24px; }
   .callout { background: var(--surface-2); border-left: 4px solid var(--accent); padding: 14px 18px; border-radius: 6px; margin: 18px 0; }
   .callout p:first-child { margin-top: 0; } .callout p:last-child { margin-bottom: 0; }
@@ -49,332 +47,233 @@
   .stat .l { font-size: 13px; color: var(--text-secondary); }
   .channel { border: 1px solid var(--border); border-radius: 10px; padding: 4px 20px 14px; margin: 18px 0; }
   .channel h3 { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
-  .chart-wrap { position: relative; margin: 10px 0 4px; }
-  .chart-wrap svg { width: 100%; height: auto; display: block; }
-  .tip { position: absolute; pointer-events: none; background: var(--surface-1); border: 1px solid var(--border);
-         border-radius: 6px; padding: 8px 10px; font-size: 13px; box-shadow: 0 2px 8px rgba(0,0,0,.12); display: none; white-space: nowrap; }
-  .tip .sw { display: inline-block; width: 10px; height: 3px; border-radius: 2px; margin-right: 6px; vertical-align: middle; }
-  .caption { font-size: 13px; color: var(--text-secondary); }
-  details { margin: 6px 0 14px; font-size: 14px; } summary { cursor: pointer; color: var(--accent); }
   .small { font-size: 13px; color: var(--text-secondary); }
   a { color: var(--accent); }
+  @media print { .channel { break-inside: avoid; } h2 { break-after: avoid; } }
 </style>
 </head>
 <body>
 <main>
 
 <h1>2027 below-the-line bets: my perspective</h1>
-<div class="meta">Tom Roberts, Paid Media · Draft for the offsite · December 14, 2026 · Not polished on purpose. It's meant to start the discussion.</div>
+<div class="meta">Tom Roberts, Paid Media · Draft for the offsite · December 2026 · Not polished on purpose. It's meant to start the discussion.</div>
 
 <div class="callout">
 <p><strong>The short version</strong></p>
 <ul>
-  <li><strong>Google is still the business, and it has hit diminishing returns.</strong> From Jan to Oct 2026, monthly Google spend rose about 50% while Bookings* rose only 6–17% (depending on which months you compare). The extra spend bought bookings at roughly <strong>$475 each, against a ~$200 average</strong>. That's the bar every new bet has to beat. Beating our average isn't enough.</li>
-  <li><strong>#1 priority: make Google efficient again and fix its signals.</strong> It's the biggest upside in absolute bookings, and it's the work that frees budget for everything else.</li>
-  <li><strong>#1 new-channel bet: Microsoft Ads non-brand.</strong> It's the same intent as Google, cheap to stand up, and has room to grow 3–7x from where it is today. We have to fix its conversion tracking first.</li>
-  <li><strong>Paid affiliate is the most interesting "other" opportunity.</strong> The CPBs are good, insurance-accepted care is a wedge BetterHelp can't match, and listicle placements also feed AI answers. It needs an owner more than it needs a dedicated hire on day one.</li>
-  <li><strong>Meta and ChatGPT get time-boxed tests with kill criteria. Reddit and Apple Ads aren't 2027 priorities.</strong> Meta is at ~$1,950 CPB. Even fully fixed it's a small channel. ChatGPT won't serve ads in mental-health conversations, which caps it. Reddit bans mental-health targeting. Apple Ads only promotes apps, and I couldn't find a Thriveworks app.</li>
+  <li><strong>Why below the line:</strong> on Google, CPCs are what limit scale, not budget or impression share. We could likely double Google bookings by roughly doubling CPCs, but CPB would double too unless conversion rate goes up. New growth has to come from new channels.</li>
+  <li><strong>#1 bet: Meta.</strong> We spend ~$24k/month, far below what competitors appear to be spending. Step 1 is <strong>$100k in January</strong>. Over time, Meta could plausibly reach Google-level spend.</li>
+  <li><strong>#2 bet: Microsoft Ads.</strong> It will always be a smaller channel. Goal: <strong>$50k in January at a $200 average CPB</strong>.</li>
+  <li><strong>#3 bet: CTV and/or YouTube for brand growth.</strong> At least <strong>$50k/month for 3 months</strong>, run as an incrementality test.</li>
+  <li><strong>Research:</strong> direct affiliate buys (start from CJ's top performers) and Apple Ads (call with Apple today).</li>
+  <li><strong>Lower priority:</strong> Reddit (allowed, but with heavy restrictions) and ChatGPT (not accepting telehealth right now).</li>
+  <li><strong>Operating rule:</strong> Meta and Microsoft scale on performance the same way Google does. Budgets move weekly against a CPB target.</li>
 </ul>
 </div>
 
-<h2>1. Where we're starting from</h2>
-
+<h2>1. Why below the line</h2>
 <div class="stats">
-  <div class="stat"><div class="v">~$11.6M</div><div class="l">Google annual run-rate (Sep–Oct 2026 avg ≈ $968k/mo)</div></div>
-  <div class="stat"><div class="v">~4,800</div><div class="l">Google Bookings* per month at that run-rate (CPB ≈ $202)</div></div>
-  <div class="stat"><div class="v">~$475</div><div class="l">Marginal CPB on the spend added Jan→Oct 2026</div></div>
-  <div class="stat"><div class="v">97%+</div><div class="l">Google's share of paid search spend (Bing ≈ $30k/mo in Nov)</div></div>
+  <div class="stat"><div class="v">15–30%</div><div class="l">Search impression share on our main non-brand campaigns</div></div>
+  <div class="stat"><div class="v">70–85%</div><div class="l">Of impressions lost to ad rank (bids and quality). Almost none lost to budget.</div></div>
+  <div class="stat"><div class="v">+63%</div><div class="l">CPC year over year ($4.19 → $6.81, from the Nov account review)</div></div>
 </div>
+<p>Low impression share looks like headroom, but buying that share means paying higher CPCs. If conversion rate stays the same, <strong>doubling bookings on Google means roughly doubling CPCs, and CPB doubles with it</strong>. Google stays our core channel, and we'll keep optimizing it. But the step-change in volume has to come from channels where we're under-invested today.</p>
 
-<h3>Google spend has grown much faster than Bookings*</h3>
-<p class="caption">Monthly Google Ads spend and Bookings*, indexed to January 2026 = 100. Hover for actuals. Nov–Dec are left out: brand ads were dark from Oct 27 to early Dec, and recent conversions are still landing.</p>
-<div class="chart-wrap" id="chart">
-  <svg viewBox="0 0 860 340" role="img" aria-labelledby="chartTitle chartDesc">
-    <title id="chartTitle">Google spend vs Bookings*, indexed to Jan 2026</title>
-    <desc id="chartDesc">From January to October 2026, spend index rose to about 150 while the Bookings* index rose to about 106.</desc>
-  </svg>
-  <div class="tip" id="tip"></div>
-</div>
-<details>
-  <summary>Table view</summary>
-  <table id="chartTable"><thead><tr><th>Month (2026)</th><th class="num">Spend</th><th class="num">Bookings*</th><th class="num">CPB</th></tr></thead><tbody></tbody></table>
-</details>
-
-<p><strong>What this means for 2027.</strong> Average CPB (~$200) makes Google look comfortably efficient. At the margin, the last ~$320k/month we added bought bookings at about $475. With a ~69% show rate, that's roughly <strong>$690 per kept first session</strong>. Talk therapy LTV is $462–$498 (gross profit) and psychiatry is $331–$459. So <strong>some of our marginal Google spend is probably below break-even on LTV</strong>. Two consequences:</p>
-<ul>
-  <li>The "bar" for a new channel is <strong>Google's marginal CPB (~$475)</strong>, not its average. A channel at a $300 CPB is accretive if the dollars come from the margin of Google.</li>
-  <li>The best Google work in 2027 isn't spending more. It's getting more out of the same spend, and knowing which dollars to move. That makes measurement a bet in its own right (section 4).</li>
-</ul>
-<p class="small">Caveats: these are Google-attributed Bookings*, not reconciled to the ROI tracker. Seasonality (January is a strong demand month) and the Osano consent banner (from May 27) both affect the comparison. Treat ~$475 as directionally right, not precise. Comparing year over year gives a similar answer: Sep–Oct 2025 averaged $570k for ~3,980 Bookings*, so the extra ~$400k/mo bought ~810 Bookings*, ≈ $490 each.</p>
-
-<h2>2. How I'd prioritize</h2>
-<p>I scored each channel on five things: incremental bookings at real scale, likely CPB against the ~$475 bar, how well we can measure it under our HIPAA constraints, effort, and compliance risk.</p>
-
+<h2>2. Priorities</h2>
 <table>
-<thead><tr><th>Priority</th><th>Channel</th><th>2027 role</th><th class="num">Est. upside (Bookings*/yr)</th><th>Likely CPB</th><th>Confidence</th></tr></thead>
+<thead><tr><th>Priority</th><th>Channel</th><th>2027 role</th><th class="num">Today</th><th>January plan</th></tr></thead>
 <tbody>
-<tr><td><span class="tag t0">P0 · Core</span></td><td><strong>Google Ads</strong></td><td>Optimize and measure. Free up budget from the margin.</td><td class="num">+2,900–5,700<br><span class="small">or $1–1.5M saved at flat volume</span></td><td>$180–220 avg</td><td>High</td></tr>
-<tr><td><span class="tag t1">P1 · Scale</span></td><td><strong>Microsoft Ads</strong></td><td>Grow non-brand from ~$12k to $45–90k/mo after fixing tracking.</td><td class="num">+1,800–4,500</td><td>$200–300 (target)</td><td>Medium</td></tr>
-<tr><td><span class="tag t1">P1 · Build</span></td><td><strong>Paid affiliate (CJ / publishers)</strong></td><td>Give it an owner. Grow the top publishers. Fix attribution.</td><td class="num">2–3x current <span class="fill">fill from CJ</span></td><td>"Favorable" <span class="fill">fill from CJ</span></td><td>Medium</td></tr>
-<tr><td><span class="tag t2">P2 · Test</span></td><td><strong>Meta Ads</strong></td><td>90-day rebuild with a hard gate, then scale it or pause it.</td><td class="num">+0–400<br><span class="small">or ~$200k/yr saved if paused</span></td><td>$1,950 today; gate ≤$600</td><td>Low–Med</td></tr>
-<tr><td><span class="tag t2">P2 · Test</span></td><td><strong>ChatGPT Ads</strong></td><td>Measure properly at a small fixed budget, then decide in Q2.</td><td class="num">Unknown, likely small near-term</td><td>Unknown</td><td>Low</td></tr>
-<tr><td><span class="tag t3">P3 · Not now</span></td><td><strong>Reddit Ads</strong></td><td>No mental-health targeting allowed. Small H2 test at most.</td><td class="num">~0–150</td><td>Likely high</td><td>Low</td></tr>
-<tr><td><span class="tag t3">P3 · N/A</span></td><td><strong>Apple Ads</strong></td><td>App-install only. Revisit if Product ships a booking app.</td><td class="num">0 today</td><td>n/a</td><td>n/a</td></tr>
+<tr><td><span class="tag t0">#1 · Scale</span></td><td><strong>Meta Ads</strong></td><td>Biggest opportunity. Scale on performance, possibly up to Google-level spend.</td><td class="num">~$24k/mo</td><td>$100k</td></tr>
+<tr><td><span class="tag t0">#2 · Scale</span></td><td><strong>Microsoft Ads</strong></td><td>Smaller but efficient. Scale on performance.</td><td class="num">~$30k/mo</td><td>$50k at $200 CPB</td></tr>
+<tr><td><span class="tag t1">#3 · Test</span></td><td><strong>CTV / YouTube</strong></td><td>Brand growth. A 3-month incrementality test.</td><td class="num">$0</td><td>Plan and set up the test; ≥$50k/mo once it launches</td></tr>
+<tr><td><span class="tag t2">Research</span></td><td><strong>Direct affiliate</strong></td><td>Use CJ to find top performers, then explore direct buys.</td><td class="num"><span class="fill">CJ</span></td><td>Pull CJ data, build the publisher list</td></tr>
+<tr><td><span class="tag t2">Research</span></td><td><strong>Apple Ads</strong></td><td>To be decided after today's call.</td><td class="num">$0</td><td>Decide after the call</td></tr>
+<tr><td><span class="tag t3">Lower</span></td><td><strong>Reddit Ads</strong></td><td>Allowed but heavily restricted. Lower opportunity.</td><td class="num">$0</td><td>None</td></tr>
+<tr><td><span class="tag t3">Not now</span></td><td><strong>ChatGPT Ads</strong></td><td>Not accepting telehealth right now. Revisit if that changes.</td><td class="num">Small</td><td>None</td></tr>
 </tbody>
 </table>
-<p class="small">Upside ranges are my estimates from the data in this doc and stated assumptions. They're for ranking the bets, not for a forecast. For scale, Google drove ~48.8k Bookings* over the last 12 months.</p>
+
+<h3>How we scale: the same rules as Google</h3>
+<ul>
+  <li><strong>One metric:</strong> CPB on first bookings, measured the same way across channels (Bookings* where the platform has it, ROI-tracker first bookings for Meta lead forms).</li>
+  <li><strong>Weekly budget moves:</strong> raise budget in steps (for example, +20–30% a week) while CPB is at or under target. Hold when it's near target, and cut back when it's above.</li>
+  <li><strong>Supply-aware:</strong> concentrate spend in states with open capacity, using the same tiers as the spend calculator.</li>
+  <li><strong>Incrementality checks:</strong> geo holdouts for the channels whose in-platform numbers we can't fully trust (Meta, CTV/YouTube).</li>
+</ul>
 
 <h2>3. Channel by channel</h2>
 
 <div class="channel">
-<h3>Google Ads <span class="tag t0">P0 · Core</span></h3>
+<h3>Meta Ads <span class="tag t0">#1 · Scale</span></h3>
 <h4>Where we are</h4>
 <ul>
-  <li>Last 12 months: <strong>$9.3M, 48.8k Bookings*, $190 CPB</strong>. Non-brand Search is ~61% of spend and PMax ~35%. Psychiatry is ~31% of Google spend at a similar CPB (~$230).</li>
-  <li>Non-brand Search loses <strong>70–85% of impression share to rank</strong> and almost none to budget. More money alone won't buy much more volume. Ad rank, relevance and bids will.</li>
-  <li>184 "buried" keywords book at $151 CPB but lose 78% of their impressions to rank. 71% of ad groups get fewer than 5 bookings a month, so learning is spread thin.</li>
-  <li>Brand ads on "thriveworks" were effectively dark from <strong>Oct 27 to the end of November</strong>. Weekly Bookings* on that keyword went from ~140–250 to ~0. That's up to ~1,000 attributed Bookings*. It recovered the week of Dec 7.</li>
+  <li>~$24k/month (Nov), down from ~$29k in Oct. Lead-form funnel into Salesforce, since legal doesn't allow a Meta pixel on thriveworks.com.</li>
+  <li>Jun–Nov 2026: ~$125k spend, ~1,560 leads (~$80 CPL), 64 first bookings (ROI tracker), so ~$1,950 CPB. Under the agency in H1 2025, CPL was ~$33 and CPB ~$576 at a similar spend level.</li>
+  <li>There's creative already in the account that hasn't been tested, plus monthly budget for 5 videos and 20 statics.</li>
 </ul>
-<h4>Opportunities</h4>
-<ul>
-  <li><strong>Efficiency (largest, fastest).</strong> Finish the structural work: break out the winning keywords, keep ad groups to 5–10 keywords, finish the Tier 1 rebuild, put the remaining campaigns on Event 1 + Event 4 goals, and clean up negatives. Moving share to $150-CPB keywords and away from the long tail is where most of the upside is.</li>
-  <li><strong>Signal quality.</strong> Opt-in consent states hold ~42% of online bookings, and their marketing-consent rate is ~24 points lower. My rough estimate is that <strong>~10% of Event 1s never reach bidding</strong>. Work with Anfernee's team on consent-mode / enhanced-conversion options that legal will approve. Then look at Event 2 (kept session) as a value signal, so we bid toward people who show up.</li>
-  <li><strong>Supply-aware spend.</strong> Show rates drop from ~90% for same-day bookings to ~60% for 7-day bookings. Feeding near-term availability (3- and 7-day buckets, already requested from Diego) into state budgets and targets should improve cost per kept appointment, not just CPB.</li>
-  <li><strong>Psychiatry growth</strong> (the OKR is +8.9% psych NCV, and psych has the better margin). Relaunch California, add more states where psych capacity is open, and test value rules by service line.</li>
-  <li><strong>Brand protection.</strong> Daily automated alerts on brand impression share and spend through the API, so an outage like Oct 27 is caught in hours, not weeks.</li>
-</ul>
-<h4>Upside</h4>
-<p>At flat spend, I think <strong>+5–10% Bookings*</strong> (≈ +2,900–5,700 a year) is realistic. The alternative is the same volume for ~$1–1.5M less, which could fund Microsoft and affiliate. Either way, Google's main job in 2027 is to become the place we take budget from, not the place we add it to.</p>
-<h4>A free experiment we shouldn't waste</h4>
-<p>The brand outage was effectively a 5-week brand holdout. If total first bookings from AMD/ROI barely moved in November, much of our brand spend isn't incremental, and we can cut the brand budget. If they dropped by about the attributed amount, brand is doing real work. I'd like to ask Diego for this cut before the offsite.</p>
-</div>
 
-<div class="channel">
-<h3>Microsoft Ads <span class="tag t1">P1 · Scale</span></h3>
-<h4>Where we are</h4>
-<ul>
-  <li>November spend was ~<strong>$30k</strong>: ~$18k brand and ~$12k non-brand (BNG_NRD_BSE_National-Tier1 plus a small ExactMatch Tier 1). That's about 3% of Google.</li>
-  <li><strong>The reported conversions don't look believable yet.</strong> The EMT Bing tab shows 19 conversions on $18k of brand in November (~$970 per conversion) and 5 on $12k of non-brand. Brand has always been our most efficient line, so this looks like a tracking gap (for example, Event 4 not reaching Microsoft, or the wrong goal) rather than real performance.</li>
-  <li>Bing brand spend jumped from ~$2–3k/mo to $13–18k in Oct–Nov, right when Google brand went dark. That needs a look: it could be real displaced demand, or "thrive …" style broad-match leakage.</li>
-</ul>
-<h4>Opportunity</h4>
-<ul>
-  <li>It's the same high-intent searches as Google. Microsoft users skew older and more desktop, which fits an insurance-paying audience. CPCs are usually below Google's, and Copilot placements give us a compliant path into AI-style answers.</li>
-  <li>Setup is cheap: import the Google structure that works (the winning keywords, Tier 1 states, negatives, location assets) instead of building from scratch.</li>
-</ul>
-<h4>What I'd do</h4>
-<ol>
-  <li><strong>Q1, weeks 1–4:</strong> fix conversion tracking (Event 1 + Event 4 offline import, matching Google's definition) and confirm it against the ROI tracker. Audit brand leakage.</li>
-  <li><strong>Q1, weeks 5–12:</strong> import the Google winners into Tier 1 states, bid on Event 1 + Event 4, and step the budget up from $12k toward $45k/mo as long as CPB stays ≤ ~$300.</li>
-  <li><strong>Q2+:</strong> expand to Tier 2 states and psychiatry, up to ~$90k/mo if CPB holds.</li>
-</ol>
-<h4>Upside</h4>
-<p>Assumption: Bing non-brand can reach 5–10% of Google non-brand spend ($45–90k/mo) at a $200–300 CPB. That's <strong>~1,800–4,500 Bookings* a year</strong>, well under the $475 bar. It's the most predictable new volume available to us.</p>
-</div>
-
-<div class="channel">
-<h3>Paid affiliate (CJ, publisher listicles) <span class="tag t1">P1 · Build</span></h3>
-<p>The full answer to your affiliate questions is in <a href="#affiliate">section 5</a>. In short: it's a real opportunity, it's under-managed, and I'd put it on the paid side with a phased staffing plan.</p>
-</div>
-
-<div class="channel">
-<h3>Meta Ads <span class="tag t2">P2 · Time-boxed test</span></h3>
-<h4>Where we are (EMT Paid Social tab, first bookings from the ROI tracker)</h4>
+<h4>Competitors appear to be spending far more</h4>
 <table>
-<thead><tr><th>Period</th><th class="num">Spend</th><th class="num">Leads (SF)</th><th class="num">CPL</th><th class="num">First bookings</th><th class="num">CPB</th><th class="num">Lead → booking</th></tr></thead>
+<thead><tr><th>Advertiser</th><th class="num">Running Meta ads</th><th>Spend signal</th></tr></thead>
 <tbody>
-<tr><td>H1 2025 (agency, ex-Mar)</td><td class="num">$113.5k</td><td class="num">3,415</td><td class="num">~$33</td><td class="num">197</td><td class="num">~$576</td><td class="num">5.8%</td></tr>
-<tr><td>Jun–Nov 2026</td><td class="num">$124.8k</td><td class="num">1,561</td><td class="num">~$80</td><td class="num">64</td><td class="num">~$1,950</td><td class="num">4.1%</td></tr>
+<tr><td>BetterHelp</td><td class="num">~840–1,400</td><td>Teladoc reported <strong>$546M</strong> in advertising for 2025, mostly BetterHelp. BetterHelp marketing was down 17% YoY in Q2 2026 as it moves toward insurance, so it's becoming more of a direct competitor.</td></tr>
+<tr><td>Grow Therapy</td><td class="num">~850</td><td>Private. Insurance-based, so a direct competitor.</td></tr>
+<tr><td>Headspace</td><td class="num">~140</td><td>Private.</td></tr>
+<tr><td>Talkspace</td><td class="num">~100</td><td>$53.8M sales and marketing in 2025 (all channels). National TV.</td></tr>
+<tr><td><strong>Thriveworks</strong></td><td class="num"><span class="fill">check Ad Library</span></td><td>~$24k/month (~$0.3M/yr run-rate)</td></tr>
 </tbody>
 </table>
+<p class="small">Running-ad counts are third-party snapshots from Oct–Nov 2026. They vary by tracker and change daily (BetterHelp shows anywhere from ~130 to ~1,400). Ad counts show how much creative a brand is testing. They aren't a precise spend measure, but they show a big gap. ~31 therapy brands had ~5,700 Meta ads running in October. Before the offsite I'll pull a same-day count for each brand from the <a href="https://www.facebook.com/ads/library">Meta Ad Library</a>, including ours.</p>
+
+<h4>What $100k in January could buy</h4>
+<table>
+<thead><tr><th>If CPB lands at…</th><th class="num">First bookings / month</th><th>Reference point</th></tr></thead>
+<tbody>
+<tr><td class="num">$1,950</td><td class="num">~50</td><td>Jun–Nov 2026 actual</td></tr>
+<tr><td class="num">$576</td><td class="num">~175</td><td>Agency era, H1 2025</td></tr>
+<tr><td class="num">$400</td><td class="num">~250</td><td></td></tr>
+<tr><td class="num">$250</td><td class="num">~400</td><td>Close to Google's average CPB</td></tr>
+</tbody>
+</table>
+
+<h4>What we need to scale it</h4>
 <ul>
-  <li>The problem is mainly <strong>at the top of the funnel</strong>: cost per lead is ~2.4x what it was. Lead quality slipped too, but less.</li>
-  <li>2026 year to date: ~$224k for ~186 first bookings (~$1,200 CPB). Even at agency-era efficiency, ~$25k/mo buys ~45 bookings a month. <strong>Meta is a small channel for us whatever happens</strong>, because no pixel means no website optimization.</li>
-</ul>
-<h4>What I'd do</h4>
-<ul>
-  <li><strong>A 90-day rebuild sprint (Q1)</strong> at the current ~$20–25k/mo, without adding budget. Test the creative already in the account. Tighten the lead form (insurance and state questions to qualify leads). Check speed-to-lead with the COE (same-day contact is where show rates are highest). Look at whether a legal-approved lead-quality feedback loop from Salesforce is possible. <strong>That needs legal sign-off first, because a booking status sent to Meta could count as PHI.</strong></li>
-  <li><strong>Gate at day 90:</strong> CPL ≤ ~$40 and CPB ≤ ~$600, measured on ROI first bookings. If it passes, scale carefully and add a geo-lift test so we can see Meta's effect on search and brand. If it fails, pause it and move the ~$250k/yr to Microsoft or affiliate.</li>
+  <li><strong>Creative volume.</strong> 4x the budget needs a lot more creative in rotation. Launch the untested assets in January and get the freelance pipeline producing at full capacity.</li>
+  <li><strong>Lead handling.</strong> At ~$80 CPL, $100k is ~1,250 leads a month, about 5x today. The Salesforce lead queue and the COE need to staff for it. Speed to lead matters a lot: same-day bookings show at ~90%, 7-day bookings at ~60%. I'll loop in Jim's team before January.</li>
+  <li><strong>Lead quality.</strong> Qualify on the form (state, insurance) so agents spend time on bookable leads.</li>
+  <li><strong>Measurement.</strong> Report weekly on first bookings from the ROI tracker. Add a geo holdout so we can see Meta's effect on search and brand demand too. Any booking-status feedback to Meta (for optimization) needs legal sign-off first.</li>
+  <li><strong>Scaling rule.</strong> Set a January CPB target and step budget up or down weekly, the same way we run Google. <span class="fill">agree target CPB</span></li>
 </ul>
 </div>
 
 <div class="channel">
-<h3>ChatGPT Ads <span class="tag t2">P2 · Measure first</span></h3>
+<h3>Microsoft Ads <span class="tag t0">#2 · Scale</span></h3>
 <h4>Where we are</h4>
 <ul>
-  <li>Turned on mid-2026. I don't yet have a performance read I'd trust. <span class="fill">add spend / clicks / Event 1 to date</span></li>
-  <li><strong>Structural ceiling:</strong> OpenAI's policy keeps ads away from personal-health and mental-health conversations, and a model makes that call per conversation. So our highest-intent moments ("I've been anxious, should I see someone?") aren't eligible. The policy has also been revised several times in 2026, so the ground keeps moving.</li>
-  <li>Conversion tracking would need the same HIPAA review as any pixel. We can still measure through UTM'd landing pages → Event 1 (online channel mapping) and a dedicated call-tracking number for Event 4.</li>
+  <li>~$30k in November: ~$18k brand, ~$12k non-brand.</li>
+  <li>The conversions reported in the EMT Bing tab look too low to be real (19 conversions on $18k of brand in November). Before scaling, we need Event 1 + Event 4 reaching Microsoft the same way they reach Google.</li>
 </ul>
-<h4>What I'd do</h4>
+<h4>Goal: $50k in January at a $200 average CPB (~250 Bookings*/month)</h4>
+<ol>
+  <li><strong>Early January:</strong> confirm conversion tracking (Event 1 + Event 4) against the ROI tracker.</li>
+  <li><strong>January:</strong> import the Google keywords that work best (exact match winners, Tier 1 states, negatives, location assets). Bid on Event 1 + Event 4.</li>
+  <li><strong>Ongoing:</strong> scale on performance under the Google rules. Expand to Tier 2 states and psychiatry while CPB stays around $200.</li>
+</ol>
+<p>Microsoft's search volume is a fraction of Google's, so it will always be a smaller channel. At a $200 CPB, it's worth taking every efficient booking it can give us.</p>
+</div>
+
+<div class="channel">
+<h3>CTV and/or YouTube <span class="tag t1">#3 · Brand growth test</span></h3>
+<h4>Why</h4>
+<p>Everything we run today captures existing demand. Real brand growth below the line means reaching people before they search. CTV and YouTube are the natural channels for that, and they're where the big brands in our space already are.</p>
+<h4>Competitor activity</h4>
 <ul>
-  <li>Keep a small fixed budget. Set up clean measurement in January (UTMs, mapping rows, a tracking number). Read it at the end of Q1 against the $475 bar, and decide in Q2 whether to scale, hold or stop.</li>
-  <li>The bigger AI-search lever for 2027 is probably <strong>being cited</strong>: AEO with Kaitlin and Nectiv, plus affiliate listicles that AI answers pull from. Paid placement in AI answers matters less while the policy blocks our category.</li>
+  <li><strong>BetterHelp</strong> and <strong>Talkspace</strong> run national TV (Talkspace's spots feature Michael Phelps). <strong>Rula</strong> launched a national brand campaign, including a TV spot ("Mind Games").</li>
+  <li>For scale: Teladoc (BetterHelp) spent $546M on advertising in 2025, and Talkspace spent $53.8M on sales and marketing.</li>
+  <li>Exact TV/CTV spend for each competitor sits behind paid tools (iSpot, MediaRadar). If we want hard numbers, a vendor demo or a one-off report would get them. <span class="fill">worth requesting?</span></li>
+</ul>
+<h4>Test design (proposed)</h4>
+<ul>
+  <li><strong>Budget:</strong> at least $50k/month for 3 months ($150k), plus a 4-week read after the campaign ends.</li>
+  <li><strong>Design:</strong> matched-market geo test. Run in selected test markets (DMAs) in high-supply states, and hold out comparable control markets.</li>
+  <li><strong>What we measure:</strong> total first bookings (AMD/ROI tracker) in test vs. control markets, plus brand search volume, direct traffic and branded CPB. We don't judge it on platform view-through numbers.</li>
+  <li><strong>Compliance:</strong> geo, demographic and contextual targeting only. No health-based audiences or remarketing.</li>
+  <li><strong>Before launch:</strong> work with the data team to confirm $50k/month in the chosen markets is big enough to detect a lift, and to pick the markets.</li>
 </ul>
 </div>
 
 <div class="channel">
-<h3>Reddit Ads <span class="tag t3">P3 · Not now</span></h3>
+<h3>Direct affiliate <span class="tag t2">Research</span></h3>
+<p>Detailed answers to Melanie's affiliate questions are in <a href="#affiliate">section 4</a>. The plan in brief: use CJ data to find which publishers drive our bookings, then go direct to the best of them for bigger placements.</p>
+</div>
+
+<div class="channel">
+<h3>Apple Ads <span class="tag t2">Research · call today</span></h3>
+<p>I don't know much about this channel yet. I have a call with Apple today. Questions I plan to ask:</p>
 <ul>
-  <li>Reddit's policy <strong>prohibits targeting mental-health communities, and health-based user targeting, under any circumstances</strong>. Telemedicine advertisers also have to work through a Reddit sales rep.</li>
-  <li>That leaves broad geo and interest targeting, with no pixel and weak attribution. The cost and measurement risk are high, and the upside is small.</li>
-  <li>Reddit matters a lot <em>organically</em>: threads show up in Google and AI answers for "therapist recommendations". That's an SEO/community question, not a paid one.</li>
-  <li>If we have spare capacity in H2: a 6-week, ~$15k Tier 1 test measured on UTM'd Event 1 plus a geo comparison. Otherwise skip it.</li>
+  <li>Apple Ads promotes App Store apps. Do we need our own app, or is there any format that drives to a website or booking flow? (I couldn't find a Thriveworks app in the App Store.)</li>
+  <li>What are the rules for health and telehealth advertisers?</li>
+  <li>What's the volume for therapy and psychiatry searches in the App Store, and who's bidding (BetterHelp, Talkspace, Headspace)?</li>
+  <li>How does conversion measurement work without sharing user-level data?</li>
+</ul>
+<p><span class="fill">add takeaways from the call</span></p>
+</div>
+
+<div class="channel">
+<h3>Reddit Ads <span class="tag t3">Lower</span></h3>
+<ul>
+  <li><strong>Allowed, but heavily restricted.</strong> Reddit's policy prohibits targeting mental-health communities or targeting users on health data. Telemedicine advertisers have to work through a Reddit sales rep.</li>
+  <li>That leaves broad geo and interest targeting, with weak measurement. My view is that it's a lower opportunity than Meta, Microsoft or CTV/YouTube.</li>
+  <li>If there's room later in the year, a small test through a Reddit rep would settle it.</li>
 </ul>
 </div>
 
 <div class="channel">
-<h3>Apple Ads (Apple Search Ads) <span class="tag t3">P3 · Not applicable today</span></h3>
+<h3>ChatGPT Ads <span class="tag t3">Not now</span></h3>
 <ul>
-  <li>Apple Ads only promotes App Store apps. I couldn't find a Thriveworks app in the App Store. <span class="fill">confirm with Maya / Dave</span></li>
-  <li>Even if a client app exists, installs would mostly come from existing clients (Mason's world), not first bookings.</li>
-  <li>Revisit only if Product ships an app that lets new clients book.</li>
+  <li>ChatGPT isn't accepting telehealth advertisers right now, and its policy keeps ads away from mental-health conversations.</li>
+  <li>There's long-term potential, but it isn't a priority for 2027. Revisit if the policy changes.</li>
 </ul>
 </div>
 
-<h2>4. Other opportunities worth considering</h2>
-<ul>
-  <li><strong>Incrementality measurement program (an enabler, and I think a must).</strong> Geo holdouts for brand, location assets (the Tier 1 Virtual test), Meta and new channels. Plus one cross-channel view of CPB and cost per kept appointment, built on the ROI tracker rather than each platform's own claims. Without this we'll keep funding Google's margin by default.</li>
-  <li><strong>Insurance-intent search.</strong> "Therapist that takes Aetna/BCBS/UHC near me" is where we beat BetterHelp, which doesn't take insurance. Build payer ad groups and landing pages more widely (California already has them).</li>
-  <li><strong>Weekend and daypart economics.</strong> Weekend CPB test (already discussed with Melanie). Low risk, quick read.</li>
-  <li><strong>Psychology Today as a benchmark (Afton's channel).</strong> ~$77k/mo for roughly 570–990 COE first bookings a month in 2025 (~$100–155 CAC). It shows that third-party, insurance-led placements can be very efficient. It's a useful reference point for affiliate.</li>
-  <li><strong>Later, not H1:</strong> YouTube / Demand Gen (the last Demand Gen run spent $32k for 3 Bookings*; health personalization limits make it hard), CTV, TikTok, Pinterest, programmatic. All of these need geo-lift measurement before we can judge them. I'd rather earn that capability on Microsoft and Meta first.</li>
-</ul>
-
-<h2 id="affiliate">5. Paid affiliate marketing</h2>
+<h2 id="affiliate">4. Paid affiliate marketing</h2>
 
 <h3>My experience</h3>
-<p><span class="fill">Tom: add your own background here: programs you've run, networks (CJ/Impact/Rakuten), publisher deals, CPA vs. flat-fee negotiations.</span></p>
+<p><span class="fill">Tom: add your background (programs, networks, publisher deals).</span></p>
 
 <h3>How big an opportunity is it?</h3>
-<p><strong>Meaningful, but limited by inventory, not budget.</strong> My reasoning:</p>
+<p>Probably meaningful, but limited by inventory rather than budget. There are only so many "best therapy" placements worth buying. Reasons I'm positive about it:</p>
 <ul>
-  <li><strong>Economics.</strong> The current Verywell structure in the spend calculator is CPL-based: $20 in the "highest payout" states, $10 in "next payout" states, $0 elsewhere. That's tied to our supply tiers, which is the right instinct. Even at a modest lead-to-booking rate, that implies CPBs well under Google's ~$200 average and far under its ~$475 margin. <span class="fill">fill: CJ last-12-month spend, leads, first bookings, CPB, top 5 publishers</span></li>
-  <li><strong>We have a real wedge.</strong> Listicles like "Best Online Therapy 2027" are dominated by cash-pay brands. Our story is insurance accepted (585+ plans), in-person and online, and psychiatry, and it fits the "best therapy that takes insurance" and "best online psychiatry" angles that BetterHelp can't own. We already hold Verywell Mind and Healthline "best of" badges.</li>
-  <li><strong>It also feeds AI search.</strong> The publishers that rank "best therapy" lists are among the most-cited sources in AI answers. A placement buys bookings now and visibility in AI answers later. That links straight to Kaitlin's AEO work.</li>
-  <li><strong>The ceiling.</strong> The relevant publisher universe is small, maybe 10–20 sites across a few media groups (Dotdash Meredith, RVO Health/Healthline, Forbes Health, Choosing Therapy, Everyday Health, and others). Volume is concentrated, so this is a relationship and negotiation game rather than a spend-and-optimize one.</li>
-  <li><strong>Risks to manage.</strong> (1) Attribution overlap: many listicle readers would have searched "Thriveworks" anyway, so we need to check how many affiliate bookings also had a brand click, and avoid paying twice. (2) Affiliate brand-bidding on Google and Bing, which needs a clear CJ policy. (3) HIPAA: confirm how CJ tracks conversions on thriveworks.com and that no PHI reaches CJ or publishers. That's the same legal standard that blocked the Meta pixel.</li>
+  <li><strong>Economics.</strong> CPBs are already favorable. The current Verywell terms in the spend calculator are CPL-based ($20 in the highest-payout states, $10 in the next tier) and tied to our supply tiers.</li>
+  <li><strong>A real wedge.</strong> "Best therapy that takes insurance" and "best online psychiatry" are angles we can win: 585+ plans, in-person and online, psychiatry. We already hold Verywell Mind and Healthline "best of" badges.</li>
+  <li><strong>AI visibility.</strong> These publishers are heavily cited in AI answers, so placements also help Kaitlin's AEO work.</li>
 </ul>
-<p><strong>My working estimate:</strong> with an active owner, <strong>2–3x current volume within 12 months</strong> at a CPB still well under the $475 bar, mostly from expanding the top 5–10 publishers (more placements, psychiatry and insurance angles, more states) and adding 3–5 new ones. I'll firm this up once I have the CJ numbers.</p>
-
-<h3>My interest in owning it</h3>
-<p><span class="fill">Tom: edit to your own position.</span> Yes, I'm interested, and the onboarding guide already flags it as a long-term fit for paid media. It's a performance channel with CPA economics. It overlaps with paid search in attribution and brand-bidding. And it should be judged with the same CPB lens and the same incrementality checks. Coordinating with Afton matters, since it sits next to the directory channels she owns, so the handover should be explicit about where the lines are.</p>
-
-<h3>Dedicated hire, or headcount elsewhere?</h3>
-<table>
-<thead><tr><th>Option</th><th>Pros</th><th>Cons</th></tr></thead>
-<tbody>
-<tr><td><strong>A. Dedicated affiliate manager</strong></td><td>Full focus. Fastest publisher outreach.</td><td>Probably under-used at first: volume sits with a few publishers. Hard to justify before CJ data shows the headroom.</td></tr>
-<tr><td><strong>B. Generalist paid media manager (recommended)</strong></td><td>Covers Microsoft and Meta execution, launch SOPs, reporting, and affiliate operations. Those channels are under-managed today ("haven't been able to invest time").</td><td>Affiliate competes for that person's time. Needs clear quarterly goals.</td></tr>
-<tr><td><strong>C. Agency / OPM on performance fees</strong></td><td>Low fixed cost. Brings existing publisher relationships.</td><td>Margin leakage. Less control over brand claims and compliance.</td></tr>
-</tbody>
-</table>
-<p><strong>My recommendation: B, with a trigger for A.</strong> In H1, I'd own affiliate strategy and the top publisher relationships myself, while the new paid media manager runs CJ day to day along with Microsoft and Meta execution. If affiliate reaches an agreed scale (for example, a set share of first bookings or monthly spend), or it's clearly limited by outreach capacity, we make the case for a dedicated hire with data behind it. A performance-fee OPM is a fallback for the long tail of publishers.</p>
-
-<h2>6. Where I'd put time and budget</h2>
-<table>
-<thead><tr><th>Area</th><th class="num">My time (H1 2027)</th><th>Budget direction</th></tr></thead>
-<tbody>
-<tr><td>Google optimization and signals</td><td class="num">~45%</td><td>Flat to down. Take marginal dollars out as efficiency improves.</td></tr>
-<tr><td>Measurement and incrementality</td><td class="num">~15%</td><td>Small: tooling and data-team time.</td></tr>
-<tr><td>Microsoft Ads</td><td class="num">~15%</td><td>Up: $12k → $45–90k/mo non-brand, gated on CPB.</td></tr>
-<tr><td>Affiliate</td><td class="num">~15%</td><td>Up, on CPA/CPL terms, inside the $475 bar.</td></tr>
-<tr><td>Meta + ChatGPT tests</td><td class="num">~10%</td><td>Flat (Meta ~$20–25k/mo, ChatGPT small) until each passes its gate.</td></tr>
-</tbody>
-</table>
-<p>Net effect: move roughly <strong>5–10% of Google's marginal spend</strong> into channels where the next booking costs less, and prove it with holdouts rather than platform-reported numbers.</p>
-
-<h2>7. What I'd like us to decide at the offsite</h2>
+<h4>Research plan</h4>
 <ol>
-  <li>Agree on <strong>marginal CPB (and cost per kept appointment)</strong> as the bar for every channel, instead of average CPB.</li>
-  <li>Approve <strong>Microsoft non-brand scale-up</strong>, gated on fixing tracking in Q1.</li>
-  <li>Move <strong>paid affiliate under paid media</strong>, with a clear handoff from Afton and access to CJ.</li>
-  <li>Headcount: <strong>a generalist paid media manager</strong> (option B), with an agreed trigger for a dedicated affiliate hire.</li>
-  <li><strong>90-day gates for Meta and ChatGPT</strong>, with pause criteria agreed now.</li>
-  <li>Data-team support for <strong>geo holdouts</strong>, starting with the November brand-outage readout.</li>
+  <li>Pull 12 months of CJ data: spend, leads and first bookings by publisher. <span class="fill">CJ numbers</span></li>
+  <li>Rank publishers by CPB and volume, and find the top performers.</li>
+  <li>Approach the top publishers about direct buys: more placements, psychiatry and insurance angles, more states.</li>
+  <li>Check for overlap with brand search, so we're not paying an affiliate for someone who'd have booked through brand anyway. Set a clear brand-bidding policy for affiliates.</li>
+  <li>Confirm with legal how CJ tracks conversions, so no PHI reaches CJ or publishers.</li>
 </ol>
 
-<h2>Appendix: sources and caveats</h2>
+<h3>My interest in owning it</h3>
+<p><span class="fill">Tom: edit to your own position.</span> Yes, I'm interested. It's a performance channel that should be judged with the same CPB lens as paid media, and it overlaps with paid search on attribution and brand bidding. Any handoff should be coordinated with Afton, since it sits next to the directory channels she owns.</p>
+
+<h3>Dedicated hire, or headcount elsewhere?</h3>
+<p><strong>My recommendation: a generalist paid media manager first, and a dedicated affiliate hire once the data supports it.</strong> Scaling Meta to $100k+ and Microsoft to $50k, plus a CTV/YouTube test, adds a lot of execution work: creative rotation, budget moves, reporting, launch SOPs. A generalist could cover that and run CJ day to day, while I own the strategy and the top publisher relationships. If affiliate volume grows past an agreed level, or outreach capacity becomes the bottleneck, we make the case for a dedicated hire with data behind it.</p>
+
+<h2>5. Budget picture for early 2027</h2>
+<table>
+<thead><tr><th>Channel</th><th class="num">Today (monthly)</th><th class="num">January target</th><th>Scaling</th></tr></thead>
+<tbody>
+<tr><td>Meta</td><td class="num">~$24k</td><td class="num">$100k</td><td>Weekly, on CPB. Ceiling could approach Google-level spend.</td></tr>
+<tr><td>Microsoft</td><td class="num">~$30k</td><td class="num">$50k</td><td>Weekly, around a $200 CPB.</td></tr>
+<tr><td>CTV / YouTube</td><td class="num">$0</td><td class="num">Set up the test</td><td>≥$50k/mo for 3 months once launched. Scale only on a measured lift.</td></tr>
+<tr><td>Affiliate</td><td class="num"><span class="fill">CJ</span></td><td class="num">Research</td><td>CPA/CPL terms. Direct buys with the best publishers.</td></tr>
+<tr><td>Apple Ads</td><td class="num">$0</td><td class="num">TBD</td><td>After today's call.</td></tr>
+</tbody>
+</table>
+
+<h2>6. What I'd like us to decide at the offsite</h2>
+<ol>
+  <li>Approve <strong>Meta at $100k in January</strong>, with a CPB target and weekly scaling rules.</li>
+  <li>Approve <strong>Microsoft at $50k in January</strong>, targeting a $200 CPB.</li>
+  <li>Agree to scope a <strong>CTV/YouTube incrementality test</strong> (≥$50k/month for 3 months) and pick a start date.</li>
+  <li>Get access to CJ data, and decide on <strong>affiliate ownership</strong>.</li>
+  <li>Headcount: <strong>a generalist paid media manager</strong>, with an agreed trigger for a dedicated affiliate hire.</li>
+  <li>Get COE / Salesforce capacity lined up for ~5x Meta lead volume.</li>
+</ol>
+
+<h2>Appendix: sources</h2>
 <ul class="small">
-  <li><strong>Google Ads:</strong> pulled from the Google Ads API (read-only) on Dec 14, 2026. Bookings* = Event 1 + Event 4 (all conversions). CPB = spend ÷ Bookings*. Proxy-goaled campaigns are counted on Bookings* only. Event tracking began mid-2025, so comparisons before Jul 2025 are invalid.</li>
-  <li><strong>Microsoft:</strong> EMT Dashboard, "Data: BING Ads" tab (platform conversions; definition not yet verified).</li>
-  <li><strong>Meta:</strong> EMT Dashboard, "Paid Social (Wkly)" tab. First bookings from the ROI tracker, leads from Salesforce.</li>
-  <li><strong>Affiliate:</strong> Marketing Ad Spend Decision Calculator, "Affiliate" tab (Verywell tiers and CPL). CJ performance not yet pulled.</li>
-  <li><strong>Economics:</strong> onboarding guide (LTV, CAC, show rates, consent rates).</li>
-  <li><strong>Platform policies (checked Dec 2026, and they change often):</strong> <a href="https://openai.com/policies/ad-policies/">OpenAI ad policies</a>, <a href="https://help.openai.com/en/articles/20001047-ads-and-privacy-controls-in-chatgpt">Ads in ChatGPT (help center)</a>, <a href="https://business.reddithelp.com/s/article/Reddit-Advertising-Policy-Targeting-Guidelines">Reddit targeting guidelines</a>, <a href="https://business.reddithelp.com/s/article/healthcare-products-and-services-policy">Reddit healthcare policy</a>.</li>
-  <li>All figures are aggregate ad and booking counts. No patient-level data was used.</li>
+  <li><strong>Our numbers:</strong> Google Ads API (read-only, Dec 2026). EMT Dashboard: "Data: BING Ads" and "Paid Social (Wkly)" tabs (Meta first bookings from the ROI tracker). Marketing Ad Spend Decision Calculator, "Affiliate" tab. Nov 2026 account review (CPC trend). All figures are aggregate; no patient-level data was used.</li>
+  <li><strong>Competitor spend:</strong> <a href="https://www.sec.gov/Archives/edgar/data/1477449/000147744926000022/a2025annualreport.pdf">Teladoc 2025 annual report</a> (advertising $545.7M). <a href="https://www.fool.com/earnings/call-transcripts/2026/08/07/teladoc-health-tdoc-q2-2026-earnings-call-transcript/">Teladoc Q2 2026 earnings call</a> (BetterHelp marketing −17%, shift toward insurance). <a href="https://www.sec.gov/Archives/edgar/data/1803901/000119312526105146/talk-20251231.htm">Talkspace 2025 10-K</a> (sales and marketing $53.8M).</li>
+  <li><strong>Meta ad counts (third-party snapshots, Oct–Nov 2026):</strong> <a href="https://www.gomarble.ai/library/brands/betterhelp/">GoMarble (BetterHelp)</a>, <a href="https://admanage.ai/ad-library/betterhelp">AdManage (BetterHelp)</a>, <a href="https://www.adside.ai/tools/ad-library/betterhelp">Adside (BetterHelp)</a>, <a href="https://www.sprites.ai/therapy-ads">Sprites (therapy brands)</a>, <a href="https://www.sprites.ai/mental-health-ads">Sprites (mental health brands)</a>.</li>
+  <li><strong>TV/CTV:</strong> <a href="https://www.ispot.tv/brands/nA3/betterhelp">iSpot: BetterHelp</a>, <a href="https://www.ispot.tv/brands/ZBc/talkspace">iSpot: Talkspace</a>, <a href="https://www.ispot.tv/products/kZo/mobile-applications">iSpot: mobile applications (Rula)</a>. Spend figures require an iSpot subscription.</li>
+  <li><strong>Platform policies:</strong> <a href="https://business.reddithelp.com/s/article/Reddit-Advertising-Policy-Targeting-Guidelines">Reddit targeting guidelines</a>, <a href="https://business.reddithelp.com/s/article/healthcare-products-and-services-policy">Reddit healthcare policy</a>, <a href="https://openai.com/policies/ad-policies/">OpenAI ad policies</a>.</li>
 </ul>
 
 </main>
-
-<script>
-(function () {
-  // Monthly Google Ads totals, Jan-Oct 2026 (API pull, Dec 14 2026). Spend in $k.
-  const months = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct"];
-  const spend  = [645, 644, 810, 723, 677, 812, 778, 951, 972, 965];
-  const book   = [4257, 3952, 4626, 4190, 3623, 3546, 4077, 4573, 5056, 4520];
-  const idx = (a) => a.map(v => v / a[0] * 100);
-  const series = [
-    { name: "Spend", vals: idx(spend), color: "var(--series-1)" },
-    { name: "Bookings*", vals: idx(book), color: "var(--series-2)" }
-  ];
-
-  // table view
-  const tb = document.querySelector("#chartTable tbody");
-  months.forEach((m, i) => {
-    const tr = document.createElement("tr");
-    tr.innerHTML = `<td>${m}</td><td class="num">$${spend[i]}k</td><td class="num">${book[i].toLocaleString()}</td><td class="num">$${Math.round(spend[i]*1000/book[i])}</td>`;
-    tb.appendChild(tr);
-  });
-
-  const svg = document.querySelector("#chart svg");
-  const NS = "http://www.w3.org/2000/svg";
-  const W = 860, H = 340, m = { l: 44, r: 150, t: 16, b: 34 };
-  const yMin = 70, yMax = 160;
-  const x = i => m.l + i * (W - m.l - m.r) / (months.length - 1);
-  const y = v => m.t + (yMax - v) / (yMax - yMin) * (H - m.t - m.b);
-  const el = (tag, attrs, text) => { const e = document.createElementNS(NS, tag);
-    for (const k in attrs) e.setAttribute(k, attrs[k]); if (text != null) e.textContent = text; svg.appendChild(e); return e; };
-
-  // grid + y labels
-  for (let v = 80; v <= 160; v += 20) {
-    el("line", { x1: m.l, x2: W - m.r, y1: y(v), y2: y(v), stroke: v === 100 ? "var(--text-secondary)" : "var(--grid)", "stroke-width": 1, "stroke-dasharray": v === 100 ? "3 3" : "" });
-    el("text", { x: m.l - 8, y: y(v) + 4, "text-anchor": "end", "font-size": 12, fill: "var(--text-secondary)" }, v);
-  }
-  months.forEach((mo, i) => el("text", { x: x(i), y: H - 12, "text-anchor": "middle", "font-size": 12, fill: "var(--text-secondary)" }, mo));
-
-  // lines + end labels
-  series.forEach(s => {
-    const d = s.vals.map((v, i) => (i ? "L" : "M") + x(i).toFixed(1) + " " + y(v).toFixed(1)).join(" ");
-    el("path", { d, fill: "none", stroke: s.color, "stroke-width": 2, "stroke-linejoin": "round", "stroke-linecap": "round" });
-    const last = s.vals[s.vals.length - 1];
-    el("circle", { cx: x(months.length - 1), cy: y(last), r: 4, fill: s.color, stroke: "var(--surface-1)", "stroke-width": 2 });
-    el("text", { x: x(months.length - 1) + 10, y: y(last) + 4, "font-size": 13, "font-weight": 600, fill: "var(--text-primary)" },
-       `${s.name} ${last >= 100 ? "+" : ""}${Math.round(last - 100)}%`);
-  });
-
-  // hover layer: crosshair + tooltip
-  const cross = el("line", { y1: m.t, y2: H - m.b, stroke: "var(--text-secondary)", "stroke-width": 1, opacity: 0 });
-  const dots = series.map(s => el("circle", { r: 5, fill: s.color, stroke: "var(--surface-1)", "stroke-width": 2, opacity: 0 }));
-  const hit = el("rect", { x: m.l - 20, y: m.t, width: W - m.l - m.r + 40, height: H - m.t - m.b, fill: "transparent" });
-  const tip = document.getElementById("tip"), wrap = document.getElementById("chart");
-  function show(evt) {
-    const r = svg.getBoundingClientRect(), sx = (evt.clientX - r.left) * W / r.width;
-    const i = Math.max(0, Math.min(months.length - 1, Math.round((sx - m.l) / ((W - m.l - m.r) / (months.length - 1)))));
-    cross.setAttribute("x1", x(i)); cross.setAttribute("x2", x(i)); cross.setAttribute("opacity", .5);
-    series.forEach((s, k) => { dots[k].setAttribute("cx", x(i)); dots[k].setAttribute("cy", y(s.vals[i])); dots[k].setAttribute("opacity", 1); });
-    tip.innerHTML = `<strong>${months[i]} 2026</strong><br>
-      <span class="sw" style="background:var(--series-1)"></span>Spend $${spend[i]}k (index ${Math.round(series[0].vals[i])})<br>
-      <span class="sw" style="background:var(--series-2)"></span>Bookings* ${book[i].toLocaleString()} (index ${Math.round(series[1].vals[i])})<br>
-      CPB $${Math.round(spend[i]*1000/book[i])}`;
-    tip.style.display = "block";
-    const px = x(i) * r.width / W, left = px > r.width * 0.6 ? px - tip.offsetWidth - 14 : px + 14;
-    tip.style.left = left + "px"; tip.style.top = "10px";
-  }
-  function hide() { tip.style.display = "none"; cross.setAttribute("opacity", 0); dots.forEach(d => d.setAttribute("opacity", 0)); }
-  hit.addEventListener("mousemove", show); hit.addEventListener("mouseleave", hide);
-  hit.addEventListener("touchstart", e => show(e.touches[0]), { passive: true });
-})();
-</script>
 </body>
 </html>
