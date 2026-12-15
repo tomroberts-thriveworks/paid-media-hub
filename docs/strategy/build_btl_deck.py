@@ -37,7 +37,7 @@ plan = {
  "Meta (BTL)":      [75,75,75,65,65,65,65,65,65,70,70,72.8],
  "Microsoft Ads":   orig["Microsoft Ads"],
  "CTV test":        [0,0,0,0,50,50,50,0,0,0,0,0],
- "YouTube test (placeholder)": [0,0,0,0,0,0,0,30,30,30,0,0],
+ "Google Ads (YouTube test)": [0,0,0,0,0,0,0,30,30,30,0,0],
  "Apple Maps ads":  [5]*12,
  "B2B paid media (held)": orig["LinkedIn"],
 }
@@ -112,7 +112,7 @@ for r in (n-2, n-1):
             for rr in p.runs: rr.font.bold = True
 card(s, 0.6, 4.95, 5.9, 1.9)
 text(s, "What moved", 0.85, 5.05, 5.4, 0.4, 16, TEAL, bold=True, font=HEAD)
-text(s, ["CTV test on the CTV line; YouTube placeholder on Google BTL", "Reddit $50k + Apple $40k + part of Meta fund the tests", "Meta: $100k/month Jan–Mar incl. ATL to prove $200 CPB", "Microsoft as budgeted; $210k B2B hold unchanged"], 0.85, 5.45, 5.4, 1.4, 13, INK, bullets=True, space=4)
+text(s, ["YouTube test sits under Google Ads ($30k/month, Aug–Oct)", "Reddit $50k + Apple $40k + part of Meta fund the tests", "Meta: $100k/month Jan–Mar incl. ATL to prove $200 CPB", "Microsoft as budgeted; $210k B2B hold unchanged"], 0.85, 5.45, 5.4, 1.4, 13, INK, bullets=True, space=4)
 card(s, 6.8, 4.95, 5.9, 1.9, fill=ROSE)
 text(s, "Beyond the BTL budget", 7.05, 5.05, 5.4, 0.4, 16, CORAL, bold=True, font=HEAD)
 text(s, [f"Meta to $300k/month by Dec 2027 needs ~${300-meta_total[-1]:.0f}k/month more", "Fund from Google ATL when Meta's CPB beats Google's at the margin"], 7.05, 5.45, 5.4, 1.4, 13, INK, bullets=True, space=4)
