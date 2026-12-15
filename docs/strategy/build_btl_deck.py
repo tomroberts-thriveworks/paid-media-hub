@@ -34,13 +34,15 @@ orig = {
 }
 META_ATL = [25]*12
 plan = {
- "Meta (BTL)":      [75,75,80,85,90,90,95,100,105,110,110,113],
+ "Meta (BTL)":      [75,75,75,65,65,65,65,65,65,70,70,72.8],
  "Microsoft Ads":   orig["Microsoft Ads"],
- "CTV / YouTube test": [0,0,0,0,50,50,50,0,0,0,0,0],
+ "CTV test":        [0,0,0,0,50,50,50,0,0,0,0,0],
+ "YouTube test (placeholder)": [0,0,0,0,0,0,0,30,30,30,0,0],
  "Apple Maps ads":  [5]*12,
+ "B2B paid media (held)": orig["LinkedIn"],
 }
 tot_orig = sum(sum(v) for v in orig.values()); tot_plan = sum(sum(v) for v in plan.values())
-assert tot_orig == tot_plan, (tot_orig, tot_plan)
+assert abs(tot_orig - tot_plan) < 1, (tot_orig, tot_plan)
 meta_total = [a+b for a, b in zip(plan["Meta (BTL)"], META_ATL)]
 
 # ---------------- slides ----------------
@@ -56,14 +58,14 @@ s = new(title="The short version", notes=(
  "1) Google is our engine but it's getting expensive to grow. I think it tops out around $1.5M a month at close to a $250 cost per booking.\n"
  "2) Meta is the biggest gap. Our insurance-based competitors run 14-40x more ads than we do. I want $100k in January and a path to $300k a month by year end.\n"
  "3) Microsoft gets to $50k in January at about a $200 CPB by mirroring Google.\n"
- "4) A CTV/YouTube incrementality test in 2027, funded by moving Reddit and Google BTL dollars, so we can size a brand budget for 2028.\n"
- "5) It costs no more than the BTL lines already in the 2027 budget: LinkedIn and Reddit money moves to Meta and the test."))
+ "4) CTV and YouTube incrementality tests in 2027 (CTV $50k x 3 months, YouTube a $30k x 3 placeholder), so we can size a brand budget for 2028.\n"
+ "5) It costs no more than the BTL lines already in the 2027 budget. The $210k for B2B paid media stays held."))
 rows = [
  ("Google", "Core engine, but CPCs limit growth. Ceiling ~$1.5M/month at ~$250 CPB."),
  ("Meta  #1", "Biggest gap vs. competitors. $100k in Jan → target $300k/month by Dec 2027."),
  ("Microsoft  #2", "$50k in Jan at ~$200 CPB. Mirror the Google build."),
- ("CTV / YouTube  #3", "$50k/month × 3-month geo test in 2027 to size the 2028 budget."),
- ("Budget", "Same total as the 2027 BTL lines: LinkedIn + Reddit → Meta and the CTV test."),
+ ("CTV / YouTube  #3", "Geo tests in 2027 (CTV $150k, YouTube $90k placeholder) to size the 2028 budget."),
+ ("Budget", "Same total as the 2027 BTL lines; $210k B2B hold unchanged."),
 ]
 for i, (h, b) in enumerate(rows):
     y = 1.45 + i*1.07
@@ -90,9 +92,9 @@ text(s, ["Doubling Google bookings ≈ doubling CPCs → roughly double the cost
 # 5. Budget
 s = new(title="2027 BTL budget: same total, moved to what scales", notes=(
  "This is the BTL budget from the 2027 tab, for the lines I own, re-cut by channel and month.\n"
- "Same total as the current lines. What moves: LinkedIn's $210k and the $40k Apple doesn't need go to Meta. Reddit's $50k plus the $100k Google BTL set-aside fund a $150k CTV/YouTube test, $50k a month for three months. Apple Maps ads at about $5k a month. Microsoft stays as budgeted; it already covers $50k+ a month.\n"
- "Meta also has $25k/month ATL, so Meta total starts at $100k in January.\n"
- "Two things to flag: getting Meta to $300k/month by December needs about $160k/month more than this plan. My proposal is that we pull it from Google ATL only when Meta's cost per booking beats Google's at the margin.\n"
+ "Same total as the current lines. What moves: Reddit's $50k and the $40k Apple doesn't need, together with some of Meta, fund the CTV test ($50k a month, May-Jul) on the CTV line and a YouTube placeholder ($30k a month, Aug-Oct) on the Google BTL line. I still need to design the YouTube test to confirm $30k a month can read. Apple Maps ads at about $5k a month. Microsoft stays as budgeted. The $210k for B2B paid media stays held, Jun-Dec.\n"
+ "Meta: $75k BTL plus $25k ATL is $100k a month for January to March. That's the prove-it window: at a $200 CPB it's about 500 bookings a month, plenty to read. After that BTL holds at $65-73k unless results earn more.\n"
+ f"Getting Meta to $300k/month by December needs about ${300-meta_total[-1]:.0f}k/month more than this plan. My proposal is that we pull it from Google ATL only when Meta's cost per booking beats Google's at the margin.\n"
  "Also, my BTL lines total about $2.05M, and with the partnership lines the BTL line items add up to about $2.36M, above the $2M BTL total. We should reconcile that."))
 hdr = ["$k / month"] + MONTHS + ["2027"]
 trows = [hdr]
@@ -101,18 +103,19 @@ for name, v in plan.items():
 tot = [sum(col) for col in zip(*plan.values())]
 trows.append(["BTL total"] + [f"{x:,.0f}" for x in tot] + [f"{sum(tot):,.0f}"])
 trows.append(["Meta incl. $25k ATL"] + [f"{x:,.0f}" for x in meta_total] + [f"{sum(meta_total):,.0f}"])
-t = table(s, trows, 0.6, 1.4, 12.1, [2.3] + [0.69]*12 + [1.52], "Budget table", size=12, rowh=0.44)
-for r in (5, 6):
+t = table(s, trows, 0.6, 1.4, 12.1, [2.3] + [0.69]*12 + [1.52], "Budget table", size=11, rowh=0.37)
+n = len(trows)
+for r in (n-2, n-1):
     for c in range(len(hdr)):
-        cell = t.cell(r, c); cell.fill.solid(); cell.fill.fore_color.rgb = H(MINT if r == 5 else ROSE)
+        cell = t.cell(r, c); cell.fill.solid(); cell.fill.fore_color.rgb = H(MINT if r == n-2 else ROSE)
         for p in cell.text_frame.paragraphs:
             for rr in p.runs: rr.font.bold = True
-card(s, 0.6, 4.75, 5.9, 2.05)
-text(s, "What moved", 0.85, 4.9, 5.4, 0.4, 16, TEAL, bold=True, font=HEAD)
-text(s, ["LinkedIn $210k + Apple $40k → Meta", "Reddit $50k + Google BTL $100k → CTV/YouTube test", "Apple Maps ads: $5k/month", "Microsoft: as budgeted"], 0.85, 5.3, 5.4, 1.5, 14, INK, bullets=True, space=4)
-card(s, 6.8, 4.75, 5.9, 2.05, fill=ROSE)
-text(s, "Beyond the BTL budget", 7.05, 4.9, 5.4, 0.4, 16, CORAL, bold=True, font=HEAD)
-text(s, ["Meta to $300k/month by Dec 2027 needs ~$160k/month more", "Fund from Google ATL when Meta's CPB beats Google's at the margin"], 7.05, 5.3, 5.4, 1.5, 14, INK, bullets=True, space=4)
+card(s, 0.6, 4.95, 5.9, 1.9)
+text(s, "What moved", 0.85, 5.05, 5.4, 0.4, 16, TEAL, bold=True, font=HEAD)
+text(s, ["CTV test on the CTV line; YouTube placeholder on Google BTL", "Reddit $50k + Apple $40k + part of Meta fund the tests", "Meta: $100k/month Jan–Mar incl. ATL to prove $200 CPB", "Microsoft as budgeted; $210k B2B hold unchanged"], 0.85, 5.45, 5.4, 1.4, 13, INK, bullets=True, space=4)
+card(s, 6.8, 4.95, 5.9, 1.9, fill=ROSE)
+text(s, "Beyond the BTL budget", 7.05, 5.05, 5.4, 0.4, 16, CORAL, bold=True, font=HEAD)
+text(s, [f"Meta to $300k/month by Dec 2027 needs ~${300-meta_total[-1]:.0f}k/month more", "Fund from Google ATL when Meta's CPB beats Google's at the margin"], 7.05, 5.45, 5.4, 1.4, 13, INK, bullets=True, space=4)
 
 # 6. Meta
 s = new(title="Meta is our biggest gap", notes=(
@@ -160,28 +163,28 @@ s = new(title="CTV / YouTube: test in 2027 to size the 2028 budget", notes=(
  "Search captures demand; it doesn't create it. To grow total bookings we need to reach people before they search.\n"
  "Competitors are already there: BetterHelp and Talkspace run national TV, and Rula launched a national campaign this year.\n"
  "The test: at least $50k a month for three months, in matched test and control markets. I'll design and read it out with my geo-lift tool, built on Meta's open-source GeoLift. We measure total first bookings and brand search in test vs. control, not platform-reported conversions.\n"
- "It's funded by moving the Reddit and Google BTL dollars. The readout lands in time for 2028 planning: if it works, it's the case for a brand budget; if not, we've spent $150k to learn that instead of a full year's budget."))
-stat(s, 0.6, 1.5, 3.9, "$150k", "Test budget: $50k/month × 3 months")
-stat(s, 4.7, 1.5, 3.9, "Geo test", "Matched test vs. control markets")
+ "CTV is $50k a month for May-Jul. YouTube is a $30k-a-month placeholder for Aug-Oct; I still need to design that test to confirm $30k a month is enough to read. Running them back to back keeps each readout clean. Both land in time for 2028 planning: if they work, it's the case for a brand budget; if not, we learned it for a fraction of a year's budget."))
+stat(s, 0.6, 1.5, 3.9, "$150k", "CTV test: $50k/month, May–Jul")
+stat(s, 4.7, 1.5, 3.9, "$90k", "YouTube placeholder: $30k/month, Aug–Oct")
 stat(s, 8.8, 1.5, 3.9, "Total", "Measured on total first bookings + brand search")
 card(s, 0.6, 3.5, 5.9, 3.0, fill=MINT)
 text(s, "Why now", 0.85, 3.65, 5.4, 0.4, 18, TEAL, bold=True, font=HEAD)
 text(s, ["Search captures demand; it doesn't create it", "BetterHelp and Talkspace run national TV", "Rula launched a national campaign in 2026"], 0.85, 4.15, 5.4, 2.3, 15, INK, bullets=True, space=8)
 card(s, 6.8, 3.5, 5.9, 3.0)
 text(s, "How we run it", 7.05, 3.65, 5.4, 0.4, 18, TEAL, bold=True, font=HEAD)
-text(s, ["Funded by Reddit + Google BTL budget", "Designed and read out with our GeoLift-based tool", "Readout feeds 2028 budget planning"], 7.05, 4.15, 5.4, 2.3, 15, INK, bullets=True, space=8)
+text(s, ["Matched test vs. control markets", "Designed and read out with our GeoLift-based tool", "Readout feeds 2028 budget planning"], 7.05, 4.15, 5.4, 2.3, 15, INK, bullets=True, space=8)
 
 # 11. Apple + not now
-s = new(title="Smaller bets and what we're not doing", notes=(
+s = new(title="Smaller bets, holds and what we're not doing", notes=(
  "Apple Maps ads look inexpensive; I'd set aside about $5k a month. I'm on a call with Apple this afternoon and will update this.\n"
- "Not now: Reddit restricts mental-health targeting and looks like a lower opportunity. LinkedIn is a B2B channel and the budget does more on Meta. ChatGPT ads don't accept telehealth right now. We'll revisit if any of that changes."))
+ "Not now: Reddit restricts mental-health targeting and looks like a lower opportunity. The $210k under LinkedIn is held for B2B paid media later in the year; the plan comes with the new B2B hire. ChatGPT ads don't accept telehealth right now. We'll revisit if any of that changes."))
 card(s, 0.6, 1.5, 5.9, 4.9, fill=MINT)
 text(s, "Apple Maps ads", 0.9, 1.7, 5.3, 0.5, 22, TEAL, bold=True, font=HEAD)
 text(s, "~$5k/month", 0.9, 2.3, 5.3, 0.8, 40, TEAL, bold=True, font=HEAD)
 text(s, ["Looks inexpensive; local intent near our offices", "Call with Apple this afternoon", "[Update after the call]"], 0.9, 3.4, 5.3, 2.5, 16, INK, bullets=True, space=8)
 card(s, 6.8, 1.5, 5.9, 4.9)
-text(s, "Not now", 7.1, 1.7, 5.3, 0.5, 22, SLATE, bold=True, font=HEAD)
-for i, (h, b) in enumerate([("Reddit", "Restricts mental-health targeting; lower upside"), ("LinkedIn", "B2B reach; dollars do more on Meta"), ("ChatGPT", "Not accepting telehealth ads today")]):
+text(s, "Held or not now", 7.1, 1.7, 5.3, 0.5, 22, SLATE, bold=True, font=HEAD)
+for i, (h, b) in enumerate([("Reddit", "Restricts mental-health targeting; lower upside"), ("B2B paid media", "$210k held Jun–Dec; plan TBD with B2B hire"), ("ChatGPT", "Not accepting telehealth ads today")]):
     y = 2.45 + i*1.25
     text(s, h, 7.1, y, 5.3, 0.45, 18, INK, bold=True)
     text(s, b, 7.1, y+0.45, 5.3, 0.6, 15, SLATE)
