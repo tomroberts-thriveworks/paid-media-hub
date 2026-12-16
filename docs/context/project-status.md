@@ -464,6 +464,15 @@ Basis: Dec 5-11 Bookings* CPB (bookings complete). Non-brand $251.7K / 803 / $31
 - Fixed 2026-12-16 ~1pm ET: 15 categories set non-biddable. All enabled spending campaigns now have 0 biddable standard categories (only the 4 non-spending Geo_USA_Therapy_LC remain on account goals).
 - Lesson for API goal switches: set goal_config_level CAMPAIGN + custom goal AND set every campaign_conversion_goal biddable=false; verify with metrics.conversions by conversion_action the next day.
 
+## Target tightening after the Dec 14-15 overspend (2026-12-16, Tom approved)
+Mon Dec 14: $74.6K / 213 Bookings* vs ~$50K/day the week before (mostly the goal bug above).
+- EM Tier 1: portfolio 11842035263 $250 to $225, CPC cap $15 to $10 (renamed "... tCPA $225 | E1+E4 | $10 cap"); its 6 ad-group targets to $225. 30-day CPB $224.
+- EM Tier 1 Psych: portfolio 11839984687 $250 to $200, cap $16 to $10; 3 ad-group targets to $200. 30-day CPB $196.
+- EM Tier 2: back to $200 (from $220); Therapist Near Me $330 to $300; other overrides $220 to $200.
+- South Carolina: back to $240 (from $265); Child/Kid/Pediatric $210 to $190.
+- PMax Psychiatry $250 to $225 (Mon CPB $335; Dec 5-11 $297). PMax TalkTherapy Tier 3 Tier 4 $250 to $225 (Mon $328; Dec 5-11 $292).
+- Unchanged: Massachusetts ($250 + $10 cap; watch after the goal fix), PMax TalkTherapy V2 ($210), Tier 1 Broad/Phrase portfolio, Virtual (hold).
+
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.
 - CPB is flat across distance: $245-$273 in every band (Event 1-only CPB also flat, $760-$1,200, no trend). Same pattern for PMax and Search separately.
