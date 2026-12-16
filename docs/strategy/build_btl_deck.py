@@ -58,20 +58,21 @@ s = new(title="The short version", notes=(
  "1) Google is our engine but it's getting expensive to grow. I think it tops out around $1.5M a month at close to a $250 cost per booking.\n"
  "2) Meta is the biggest gap. Our insurance-based competitors run 14-40x more ads than we do. I want $100k in January and a path to $300k a month by year end.\n"
  "3) Microsoft gets to $50k in January at about a $200 CPB by mirroring Google.\n"
- "4) CTV and YouTube incrementality tests in 2027 (CTV $50k x 3 months, YouTube a $30k x 3 placeholder), so we can size a brand budget for 2028.\n"
+ "4) Two separate incrementality tests in 2027: CTV at $50k a month for May-Jul, then YouTube at $30k a month for Aug-Oct under Google Ads, which is a placeholder until I design that test. Together they size a brand budget for 2028.\n"
  "5) It costs no more than the BTL lines already in the 2027 budget. The $210k for B2B paid media stays held."))
 rows = [
  ("Google", "Core engine, but CPCs limit growth. Ceiling ~$1.5M/month at ~$250 CPB."),
  ("Meta  #1", "Biggest gap vs. competitors. $100k in Jan → target $300k/month by Dec 2027."),
  ("Microsoft  #2", "$50k in Jan at ~$200 CPB. Mirror the Google build."),
- ("CTV / YouTube  #3", "Geo tests in 2027 (CTV $150k, YouTube $90k placeholder) to size the 2028 budget."),
+ ("CTV  #3", "$50k/month May–Jul geo test ($150k) to size a 2028 brand budget."),
+ ("YouTube  #4", "$30k/month Aug–Oct under Google Ads ($90k placeholder); test design TBD."),
  ("Budget", "Same total as the 2027 BTL lines; $210k B2B hold unchanged."),
 ]
 for i, (h, b) in enumerate(rows):
-    y = 1.45 + i*1.07
-    card(s, 0.6, y, 12.1, 0.92, fill=PALE if i % 2 == 0 else MINT)
-    text(s, h, 0.9, y, 3.0, 0.92, 20, TEAL, bold=True, font=HEAD, anchor=MSO_ANCHOR.MIDDLE)
-    text(s, b, 4.0, y, 8.5, 0.92, 18, INK, anchor=MSO_ANCHOR.MIDDLE)
+    y = 1.4 + i*0.92
+    card(s, 0.6, y, 12.1, 0.8, fill=PALE if i % 2 == 0 else MINT)
+    text(s, h, 0.9, y, 3.0, 0.8, 20, TEAL, bold=True, font=HEAD, anchor=MSO_ANCHOR.MIDDLE)
+    text(s, b, 4.0, y, 8.5, 0.8, 18, INK, anchor=MSO_ANCHOR.MIDDLE)
 
 # 4. Why beyond Google
 s = new(title="Why we need to grow beyond Google", notes=(
@@ -86,7 +87,7 @@ card(s, 0.6, 3.6, 12.1, 2.9, fill=MINT)
 text(s, "What that means", 0.95, 3.8, 11.4, 0.5, 20, TEAL, bold=True, font=HEAD)
 text(s, ["Doubling Google bookings ≈ doubling CPCs → roughly double the cost per booking, unless conversion rate rises.",
          "Google stays the core. We keep pushing it toward ~$1.5M/month as CPB allows.",
-         "New growth has to come from audiences that aren't searching yet: Meta, Microsoft, CTV/YouTube."],
+         "New growth has to come from audiences that aren't searching yet: Meta, Microsoft, CTV, YouTube."],
      0.95, 4.4, 11.4, 2.0, 18, INK, bullets=True, space=10)
 
 # 5. Budget
@@ -157,22 +158,29 @@ for i, st in enumerate(steps):
     circle_num(s, 0.8, y+0.15, i+1, d=0.5)
     text(s, st, 1.55, y, 11, 0.8, 20, INK, anchor=MSO_ANCHOR.MIDDLE)
 
-# 10. CTV / YouTube
-s = new(title="CTV / YouTube: test in 2027 to size the 2028 budget", notes=(
- "This is a test-and-learn play, not a scale channel yet. We run a clean test in 2027 so we go into 2028 budgeting with a real number for what brand video is worth.\n"
- "Search captures demand; it doesn't create it. To grow total bookings we need to reach people before they search.\n"
- "Competitors are already there: BetterHelp and Talkspace run national TV, and Rula launched a national campaign this year.\n"
- "The test: at least $50k a month for three months, in matched test and control markets. I'll design and read it out with my geo-lift tool, built on Meta's open-source GeoLift. We measure total first bookings and brand search in test vs. control, not platform-reported conversions.\n"
- "CTV is $50k a month for May-Jul. YouTube is a $30k-a-month placeholder for Aug-Oct; I still need to design that test to confirm $30k a month is enough to read. Running them back to back keeps each readout clean. Both land in time for 2028 planning: if they work, it's the case for a brand budget; if not, we learned it for a fraction of a year's budget."))
-stat(s, 0.6, 1.5, 3.9, "$150k", "CTV test: $50k/month, May–Jul")
-stat(s, 4.7, 1.5, 3.9, "$90k", "YouTube placeholder: $30k/month, Aug–Oct")
-stat(s, 8.8, 1.5, 3.9, "Total", "Measured on total first bookings + brand search")
-card(s, 0.6, 3.5, 5.9, 3.0, fill=MINT)
-text(s, "Why now", 0.85, 3.65, 5.4, 0.4, 18, TEAL, bold=True, font=HEAD)
-text(s, ["Search captures demand; it doesn't create it", "BetterHelp and Talkspace run national TV", "Rula launched a national campaign in 2026"], 0.85, 4.15, 5.4, 2.3, 15, INK, bullets=True, space=8)
-card(s, 6.8, 3.5, 5.9, 3.0)
-text(s, "How we run it", 7.05, 3.65, 5.4, 0.4, 18, TEAL, bold=True, font=HEAD)
-text(s, ["Matched test vs. control markets", "Designed and read out with our GeoLift-based tool", "Readout feeds 2028 budget planning"], 7.05, 4.15, 5.4, 2.3, 15, INK, bullets=True, space=8)
+# 10. CTV and YouTube: two separate tests
+s = new(title="CTV and YouTube: two tests to size the 2028 budget", notes=(
+ "These are test-and-learn plays, not scale channels yet. We run two clean, separate tests in 2027 so we go into 2028 budgeting with a real number for what video is worth.\n"
+ "Why: search captures demand; it doesn't create it. To grow total bookings we need to reach people before they search. BetterHelp and Talkspace run national TV, and Rula launched a national campaign this year.\n"
+ "CTV is its own line: $50k a month for May-Jul, $150k total.\n"
+ "YouTube sits under Google Ads: a $30k-a-month placeholder for Aug-Oct, $90k total. I still need to design that test to confirm $30k a month is enough to read.\n"
+ "They run back to back so each readout is clean. I'll design and read out both with my geo-lift tool, built on Meta's open-source GeoLift, measuring total first bookings and brand search in test vs. control markets, not platform-reported conversions.\n"
+ "Both readouts land in time for 2028 planning."))
+tests = [
+ ("CTV", "$150k", "$50k/month, May–Jul", MINT, ["Budget line: CTV – BTL", "Streaming TV in matched test markets", "Closest to how competitors buy brand (national TV)"]),
+ ("YouTube", "$90k", "$30k/month, Aug–Oct (placeholder)", PALE, ["Budget line: under Google Ads", "Runs in Google Ads alongside search", "Test design TBD: confirm $30k/month can read"]),
+]
+for n, (h, big, sub, fill, items) in enumerate(tests):
+    x = 0.6 + n*6.2
+    card(s, x, 1.4, 5.9, 3.75, fill=fill)
+    text(s, h, x+0.3, 1.55, 5.3, 0.5, 24, TEAL, bold=True, font=HEAD)
+    text(s, big, x+0.3, 2.1, 2.6, 0.8, 40, TEAL, bold=True, font=HEAD)
+    text(s, sub, x+2.75, 2.1, 2.9, 0.8, 15, SLATE, anchor=MSO_ANCHOR.MIDDLE)
+    text(s, items, x+0.3, 3.15, 5.3, 1.9, 15, INK, bullets=True, space=8)
+card(s, 0.6, 5.35, 12.1, 1.45)
+text(s, "Both tests", 0.9, 5.47, 3.0, 0.4, 18, TEAL, bold=True, font=HEAD)
+text(s, ["Run back to back so each readout is clean", "Geo-lift: matched test vs. control markets (our GeoLift-based tool)"], 0.9, 5.9, 5.8, 0.9, 14, INK, bullets=True, space=4)
+text(s, ["Measured on total first bookings + brand search", "Readouts feed 2028 budget planning"], 6.9, 5.9, 5.6, 0.9, 14, INK, bullets=True, space=4)
 
 # 11. Apple + not now
 s = new(title="Smaller bets, holds and what we're not doing", notes=(
@@ -194,8 +202,8 @@ s = new(title="What this needs from each team", notes=(
  "This is the slide I most want to discuss. Here's what the plan requires so each team can plan for it."))
 asks = [
  ("Leadership & finance", ["Approve the BTL reallocation", "Agree the rule for moving Google ATL to Meta when Meta's CPB beats Google's"]),
- ("Brand & compliance", ["Fast review lane for new Meta ads", "Sign off on the CTV/YouTube test plan"]),
- ("Paid media", ["Weekly CPB readout across Google, Microsoft and Meta", "Microsoft build, Meta launch, CTV/YouTube test design and readout"]),
+ ("Brand & compliance", ["Fast review lane for new Meta ads", "Sign off on the CTV and YouTube test plans"]),
+ ("Paid media", ["Weekly CPB readout across Google, Microsoft and Meta", "Microsoft build, Meta launch, CTV and YouTube test designs and readouts"]),
 ]
 for i, (h, items) in enumerate(asks):
     x = 0.6 + i*4.1
