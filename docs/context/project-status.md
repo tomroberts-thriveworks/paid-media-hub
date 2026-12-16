@@ -458,6 +458,12 @@ Basis: Dec 5-11 Bookings* CPB (bookings complete). Non-brand $251.7K / 803 / $31
 - Plan (docs/drafts/new_campaign_tracking_default_2026-12-16.md): one CallRail website pool keyed on custom landing param `tw_pool=ggl_default` (forward 4286) + one Google Ads Assets EXT (forward 4278). New campaigns get a campaign tracking template = account template + `&tw_pool=ggl_default`, and the shared EXT as call asset. Mapping row per campaign with DEFAULT numbers.
 - 2026-12-16: Tom submitted the DEFAULT numbers to CallRail; waiting on CallRail to complete the ticket adding the swap numbers. Confirm the pool's landing param before building templates.
 
+## Goal bug fixed: call categories still biddable on EM T1, EM T1 Psych, Massachusetts (2026-12-16)
+- Cause (my API switches Dec 9 MA, Dec 13 EM T1/Psych): set campaign custom goal 6454999336 (E1+E4) but left the campaign's 5 standard goal categories biddable (PHONE_CALL_LEAD web + call-from-ads, BOOK_APPOINTMENT web, CONTACT call-from-ads, QUALIFIED_LEAD web). The bidder counted CallRail click-to-calls + website Phone Calls on top of E1+E4.
+- Effect: EM T1 Dec 14 = 101 "conversions" vs 21 bookings; with the $250 target (old $50 x ~4.3 = ~$217/booking) it bid up: $3.1K/day to $12.1K (Mon) / $12.0K (Tue), CPC ~$7 to ~$11.50. EM T1 Psych $1.0K to $4.0K/day. Same bug explains MA's Dec 9-11 CPC spike ($5 to $17-25) and $2K/day since.
+- Fixed 2026-12-16 ~1pm ET: 15 categories set non-biddable. All enabled spending campaigns now have 0 biddable standard categories (only the 4 non-spending Geo_USA_Therapy_LC remain on account goals).
+- Lesson for API goal switches: set goal_config_level CAMPAIGN + custom goal AND set every campaign_conversion_goal biddable=false; verify with metrics.conversions by conversion_action the next day.
+
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.
 - CPB is flat across distance: $245-$273 in every band (Event 1-only CPB also flat, $760-$1,200, no trend). Same pattern for PMax and Search separately.
