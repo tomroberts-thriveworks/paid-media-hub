@@ -456,6 +456,7 @@ Basis: Dec 5-11 Bookings* CPB (bookings complete). Non-brand $251.7K / 803 / $31
 ## New-campaign call tracking: shared DEFAULT numbers (2026-12-16, Tom)
 - Tom: skip per-campaign NICE + CallRail setup. New campaigns use "Paid Search - GGL - DEFAULT - LP" 833-966-4286 and "- EXT" 833-966-4278 (NICE ID 10597447; already in Paid Search Mapping row 33). 18-number NICE ticket superseded, not submitted.
 - Plan (docs/drafts/new_campaign_tracking_default_2026-12-16.md): one CallRail website pool keyed on custom landing param `tw_pool=ggl_default` (forward 4286) + one Google Ads Assets EXT (forward 4278). New campaigns get a campaign tracking template = account template + `&tw_pool=ggl_default`, and the shared EXT as call asset. Mapping row per campaign with DEFAULT numbers.
+- 2026-12-16: Tom submitted the DEFAULT numbers to CallRail; waiting on CallRail to complete the ticket adding the swap numbers. Confirm the pool's landing param before building templates.
 
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.
