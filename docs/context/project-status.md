@@ -473,6 +473,13 @@ Mon Dec 14: $74.6K / 213 Bookings* vs ~$50K/day the week before (mostly the goal
 - PMax Psychiatry $250 to $225 (Mon CPB $335; Dec 5-11 $297). PMax TalkTherapy Tier 3 Tier 4 $250 to $225 (Mon $328; Dec 5-11 $292).
 - Unchanged: Massachusetts ($250 + $10 cap; watch after the goal fix), PMax TalkTherapy V2 ($210), Tier 1 Broad/Phrase portfolio, Virtual (hold).
 
+## Push spend up in NY, Texas, Colorado (2026-12-16, Tom asked)
+- Dec 14-16: all three rank-limited, 0% lost to budget. TX IS 32% (68% lost rank), $1.5K/day vs $4.4K budget, CPB $183 after switch. CO IS 11%, ~$370/day vs $1.5K, 0 bookings since relaunch. NY IS 13%, ~$550/day vs $1.5K, CPB $305 (2 days).
+- Texas portfolio 11871328392: $275 to $325, CPC cap $10 to $15.
+- Colorado portfolio 11958660374: $250 to $325, cap $10 to $15; its 32 ad-group targets $250 to $325.
+- New York: campaign $250 to $325 (standard strategy, no cap); its 41 ad-group targets $250 to $325.
+- Watch: spend should rise over 2-3 days; if CPB climbs past ~$300, step back to $300.
+
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.
 - CPB is flat across distance: $245-$273 in every band (Event 1-only CPB also flat, $760-$1,200, no trend). Same pattern for PMax and Search separately.
