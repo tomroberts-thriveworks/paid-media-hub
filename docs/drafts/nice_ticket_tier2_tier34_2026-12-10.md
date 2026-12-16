@@ -1,3 +1,5 @@
+> **Superseded 2026-12-16:** new campaigns use the shared Google DEFAULT NICE numbers instead (see new_campaign_tracking_default_2026-12-16.md). Do not submit.
+
 # NICE number request — Tier 2 / Tier 3 Tier 4 TalkTherapy + PMax Virtual (draft)
 
 Submit at: Thriveworks Helpdesk > Request a Service > WFM Request/Issues > Nice New Phone Number
