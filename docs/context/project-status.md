@@ -480,6 +480,15 @@ Mon Dec 14: $74.6K / 213 Bookings* vs ~$50K/day the week before (mostly the goal
 - New York: campaign $250 to $325 (standard strategy, no cap); its 41 ad-group targets $250 to $325.
 - Watch: spend should rise over 2-3 days; if CPB climbs past ~$300, step back to $300.
 
+## Booking-flow pause + Virtual tCPA + NY push + Massachusetts terms (2026-12-17)
+- **All campaigns paused by Tom 9:43am ET** (web UI) for a booking-flow issue: 25 campaigns incl. Brand and all 3 PMax. Only the 4 non-spending Geo_USA_Therapy_LC remain enabled. Re-enable the same 25 when the flow is fixed.
+- **Virtual (24470038992): Manual CPC to Maximize Conversions, tCPA $500** (Tom). Campaign goal E1+E4, 0 biddable categories (verified). Earlier portfolio attempt (Dec 6-7, $250 + $6 cap) nearly stopped serving; this one has no cap. Budget $3,000.
+- **New York: target $325 to $500** (campaign + 41 ad groups), to get spend to $1K+/day (Tom). Budget $1,500. It was rank-limited (IS 13%, 87% lost rank, ~$550-735/day).
+- **Massachusetts search terms (Nov 17-Dec 16): $18.7K, 15.5 bookings, $1,207 CPB** (prior 90 days: $3.7K, 12, $307). Not restructured: 162 broad + 123 phrase keywords.
+  - "Others - Mental Health" (broad): $7.7K / 1 booking, matching local agencies and navigational searches (CHD, BHN, MHA, Advocates, CCBC, Manet, DMH, street addresses, phone-number searches). "Service - Psychology": $4.5K / 3.5.
+  - Only 37% of spend has visible terms; visible: $6.9K / 4 bookings; non-therapy terms $4.5K / 1.
+  - Recommended: pause "Others - Mental Health" (and its broad keywords), then restructure MA like TX/FL.
+
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.
 - CPB is flat across distance: $245-$273 in every band (Event 1-only CPB also flat, $760-$1,200, no trend). Same pattern for PMax and Search separately.
