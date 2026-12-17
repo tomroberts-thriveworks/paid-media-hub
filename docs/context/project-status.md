@@ -489,6 +489,14 @@ Mon Dec 14: $74.6K / 213 Bookings* vs ~$50K/day the week before (mostly the goal
   - Only 37% of spend has visible terms; visible: $6.9K / 4 bookings; non-therapy terms $4.5K / 1.
   - Recommended: pause "Others - Mental Health" (and its broad keywords), then restructure MA like TX/FL.
 
+## Massachusetts restructure (2026-12-17, campaign paused for booking-flow issue)
+- Campaign GGL_NBD_GSE_Geo_Massachusetts (12079161578) rebuilt on the Colorado template; built while paused, ready to re-enable with the other 24 campaigns.
+- 26 new phrase groups: 19 service/specialty (copied from Colorado, minus 'mental health near me', 'mental healthcare provider', 'mental specialist'), 6 location groups (Boston Metro, MetroWest, Worcester & Leominster, Attleboro, Salem, Springfield & Amherst), PH | Ins - General Insurance (no Tricare) and PH | Ins - Harvard Pilgrim & Tufts (new, -> /insurance-self-pay/).
+- 6 existing PH | Ins carrier groups extended with Colorado phrasings + BCBS of Massachusetts terms.
+- Totals now enabled: 32 groups, 704 phrase keywords, 18 ad-group phrase negatives, 32 ads (26 new in review, 6 approved). No keywords blocked by existing negatives.
+- Paused all 15 old broad groups incl. Others - Mental Health ($7.7K/1 booking in 30d). List: scratchpad ma/paused_old.json.
+- Bidding unchanged: portfolio tCPA $250, $10 CPC cap, E1+E4 only (call categories off since Dec 16). Budget $1,000/day.
+
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.
 - CPB is flat across distance: $245-$273 in every band (Event 1-only CPB also flat, $760-$1,200, no trend). Same pattern for PMax and Search separately.
