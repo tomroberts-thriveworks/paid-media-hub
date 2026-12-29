@@ -1,0 +1,777 @@
+Campaign,Ad Group,Keyword,Criterion Type,Status
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - Medicare,medicare mental health,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - Medicare,medicare therapy,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - Medicare,medicare counseling,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - Medicare,medicare therapist,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - Medicare,medicare psychologist,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - Medicare,medicare counselor,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - Medicare,medicare marriage counseling,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - Medicare,medicare couples therapy,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Svc - Marriage & Couples,marriage counseling,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Svc - Marriage & Couples,relationship counseling,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Svc - Marriage & Couples,premarital counseling,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Svc - Marriage & Couples,couples counseling,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Svc - Marriage & Couples,marriage therapist,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Svc - Marriage & Couples,couples therapy,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Svc - Marriage & Couples,couples counselor,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Svc - Marriage & Couples,divorce therapist near me,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - Aetna,aetna mental health,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - Aetna,aetna therapist,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - Aetna,aetna psychologist,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - Aetna,aetna counseling,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - Aetna,aetna therapy,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - Aetna,aetna marriage counseling,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - Aetna,aetna couples therapy,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - Aetna,aetna counselor,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - Cigna,cigna counseling,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - Cigna,cigna counselor,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - Cigna,cigna therapist,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - Cigna,cigna therapy,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - Cigna,cigna marriage counseling,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - Cigna,cigna psychologist,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - Cigna,cigna mental health,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - Cigna,cigna couples therapy,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Svc - Therapist,find a therapist,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Svc - Therapist,therapist,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Svc - Therapist,therapy,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Svc - Therapist,talk therapy,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Svc - Therapist,mental health therapist,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Svc - Therapist,therapist near me,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Svc - Therapist,therapy near me,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Svc - Therapist,therapists near me,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Svc - Therapist,best therapist near me,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Svc - Therapist,in person therapy near me,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Spec - Grief,grief counseling,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Spec - Grief,grief counselor near me,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Spec - Grief,counseling for grieving,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - UnitedHealthcare & Optum,united healthcare mental health,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - UnitedHealthcare & Optum,united healthcare psychologist,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - UnitedHealthcare & Optum,optum mental health,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - UnitedHealthcare & Optum,united healthcare counseling,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - UnitedHealthcare & Optum,united healthcare marriage counseling,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - UnitedHealthcare & Optum,uhc mental health,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - UnitedHealthcare & Optum,united healthcare therapist,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - UnitedHealthcare & Optum,united healthcare counselor,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - UnitedHealthcare & Optum,unitedhealthcare therapist,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - UnitedHealthcare & Optum,optum therapy,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - UnitedHealthcare & Optum,uhc therapy,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - UnitedHealthcare & Optum,united healthcare therapy,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - UnitedHealthcare & Optum,uhc therapist,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - UnitedHealthcare & Optum,united healthcare couples therapy,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - UnitedHealthcare & Optum,unitedhealthcare mental health,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - UnitedHealthcare & Optum,umr therapist,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - UnitedHealthcare & Optum,unitedhealthcare counseling,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - UnitedHealthcare & Optum,unitedhealthcare therapy,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - UnitedHealthcare & Optum,optum counseling,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - UnitedHealthcare & Optum,optum therapist,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - UnitedHealthcare & Optum,umr mental health,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - Blue Cross Blue Shield,blue cross blue shield therapist,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - Blue Cross Blue Shield,blue cross counseling,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - Blue Cross Blue Shield,blue cross therapist,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - Blue Cross Blue Shield,blue cross blue shield mental health,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - Blue Cross Blue Shield,blue cross mental health,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - Blue Cross Blue Shield,bcbs therapist,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - Blue Cross Blue Shield,bcbs counseling,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - Blue Cross Blue Shield,blue cross blue shield therapy,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - Blue Cross Blue Shield,bcbs therapy,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - Blue Cross Blue Shield,blue cross blue shield marriage counseling,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - Blue Cross Blue Shield,bcbs mental health,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - Blue Cross Blue Shield,blue cross blue shield psychologist,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - Blue Cross Blue Shield,blue cross blue shield couples therapy,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - Blue Cross Blue Shield,blue cross therapy,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - Blue Cross Blue Shield,blue cross blue shield counseling,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - Blue Cross Blue Shield,blue cross blue shield counselor,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Svc - Teen,teen counseling,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Svc - Teen,therapy for teens,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Svc - Teen,youth therapist near me,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Svc - Teen,teen behavioral health near me,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Apprch - CBT & DBT,cognitive therapy,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Apprch - CBT & DBT,cognitive behavioral therapy,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Apprch - CBT & DBT,cbt therapy,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Apprch - CBT & DBT,dbt therapy,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Apprch - CBT & DBT,dialectical behavior therapy,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Apprch - Christian,christian counseling,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Apprch - Christian,christian marriage counseling,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Apprch - Christian,christian therapist,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Apprch - Christian,christian couples counseling,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Spec - Addiction,addiction counselor,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Spec - Addiction,substance abuse counselor near me,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Spec - Addiction,addiction therapists near me,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Spec - Addiction,alcohol counseling near me,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Spec - Anxiety, Depression & OCD",depression counseling,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Spec - Anxiety, Depression & OCD",anxiety counseling,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Spec - Anxiety, Depression & OCD",therapy for depression,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Spec - Anxiety, Depression & OCD",therapy for anxiety,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Spec - Anxiety, Depression & OCD",get help for depression,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Spec - Anxiety, Depression & OCD",depression therapist,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Spec - Anxiety, Depression & OCD",anxiety therapist,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Spec - Anxiety, Depression & OCD",ocd therapist near me,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Spec - Anxiety, Depression & OCD",ocd counseling near me,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Spec - LGBTQ,lgbtq counseling,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Spec - LGBTQ,lgbt therapist,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Spec - LGBTQ,lgbtq couples therapy,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Spec - LGBTQ,lgbtq therapist,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Svc - Psychotherapy,psychotherapy,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Svc - Psychotherapy,psychotherapist,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Svc - Psychotherapy,psychotherapy services,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Svc - Psychotherapy,psychotherapist near me,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Svc - Psychotherapy,psychotherapy near me,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Svc - Psychotherapy,psychotherapists near me,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Svc - Family,family therapy,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Svc - Family,family counseling services,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Svc - Family,co parenting counselors,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Svc - Family,family therapy near me,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Svc - Counseling,counseling,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Svc - Counseling,counseling services,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Svc - Counseling,mental health counselor,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Svc - Counseling,counseling near me,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Svc - Counseling,counselling near me,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Svc - Psychologist,psychological services,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Svc - Psychologist,psychologist,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Svc - Psychologist,psychologist near me,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Svc - Child,children psychologist,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Svc - Child,child therapist,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Svc - Child,children's counseling,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Svc - Child,child behavioral therapist near me,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Svc - Child,pediatric therapist near me,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Svc - Child,counselors for children,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Svc - Child,children mental health services,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - Humana,humana therapist,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - Humana,humana mental health,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - Humana,humana psychologist,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - Humana,humana counseling,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - Humana,humana counselor,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - Humana,humana therapy,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Ins - Humana,humana marriage counseling,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Svc - Mental Health,mental health help,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Svc - Mental Health,mental health doctors near me,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Svc - Mental Health,mental health therapist near me,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Svc - Mental Health,adult therapy near me,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Apprch - EMDR,emdr,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Apprch - EMDR,emdr therapy,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Apprch - EMDR,emdr trauma therapy near me,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Spec - Trauma,ptsd therapist,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Spec - Trauma,trauma therapy,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Spec - Trauma,trauma therapist,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Spec - Trauma,trauma counseling,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Spec - Trauma,trauma informed therapy,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Spec - Anger Management,anger management,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Spec - Anger Management,anger management therapy,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Spec - Anger Management,anger management counseling,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,PH | Spec - Anger Management,anger management therapist,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Huntsville, AL",therapist huntsville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Huntsville, AL",therapy huntsville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Huntsville, AL",counseling huntsville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Huntsville, AL",counselor huntsville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Huntsville, AL",marriage counseling huntsville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Huntsville, AL",couples therapy huntsville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Huntsville, AL",couples counseling huntsville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Huntsville, AL",psychologist huntsville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Huntsville, AL",child psychologist huntsville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Huntsville, AL",mental health huntsville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Huntsville, AL",family counseling huntsville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Birmingham, AL",therapist birmingham,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Birmingham, AL",therapy birmingham,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Birmingham, AL",counseling birmingham,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Birmingham, AL",counselor birmingham,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Birmingham, AL",marriage counseling birmingham,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Birmingham, AL",couples therapy birmingham,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Birmingham, AL",couples counseling birmingham,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Birmingham, AL",psychologist birmingham,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Birmingham, AL",child psychologist birmingham,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Birmingham, AL",mental health birmingham,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Birmingham, AL",family counseling birmingham,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Tuscaloosa, AL",therapist tuscaloosa,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Tuscaloosa, AL",therapy tuscaloosa,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Tuscaloosa, AL",counseling tuscaloosa,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Tuscaloosa, AL",counselor tuscaloosa,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Tuscaloosa, AL",marriage counseling tuscaloosa,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Tuscaloosa, AL",couples therapy tuscaloosa,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Tuscaloosa, AL",couples counseling tuscaloosa,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Tuscaloosa, AL",psychologist tuscaloosa,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Tuscaloosa, AL",child psychologist tuscaloosa,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Tuscaloosa, AL",mental health tuscaloosa,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Tuscaloosa, AL",family counseling tuscaloosa,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Montgomery, AL",therapist montgomery,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Montgomery, AL",therapy montgomery,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Montgomery, AL",counseling montgomery,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Montgomery, AL",counselor montgomery,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Montgomery, AL",marriage counseling montgomery,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Montgomery, AL",couples therapy montgomery,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Montgomery, AL",couples counseling montgomery,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Montgomery, AL",psychologist montgomery,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Montgomery, AL",child psychologist montgomery,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Montgomery, AL",mental health montgomery,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Montgomery, AL",family counseling montgomery,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Maumelle, AR",therapist maumelle,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Maumelle, AR",therapy maumelle,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Maumelle, AR",counseling maumelle,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Maumelle, AR",counselor maumelle,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Maumelle, AR",marriage counseling maumelle,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Maumelle, AR",couples therapy maumelle,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Maumelle, AR",couples counseling maumelle,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Maumelle, AR",psychologist maumelle,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Maumelle, AR",child psychologist maumelle,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Maumelle, AR",mental health maumelle,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Maumelle, AR",family counseling maumelle,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: North Little Rock, AR",therapist north little rock,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: North Little Rock, AR",therapy north little rock,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: North Little Rock, AR",counseling north little rock,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: North Little Rock, AR",counselor north little rock,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: North Little Rock, AR",marriage counseling north little rock,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: North Little Rock, AR",couples therapy north little rock,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: North Little Rock, AR",couples counseling north little rock,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: North Little Rock, AR",psychologist north little rock,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: North Little Rock, AR",child psychologist north little rock,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: North Little Rock, AR",mental health north little rock,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: North Little Rock, AR",family counseling north little rock,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Conway, AR",therapist conway,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Conway, AR",therapy conway,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Conway, AR",counseling conway,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Conway, AR",counselor conway,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Conway, AR",marriage counseling conway,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Conway, AR",couples therapy conway,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Conway, AR",couples counseling conway,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Conway, AR",psychologist conway,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Conway, AR",child psychologist conway,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Conway, AR",mental health conway,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Conway, AR",family counseling conway,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Bentonville, AR",therapist bentonville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Bentonville, AR",therapy bentonville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Bentonville, AR",counseling bentonville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Bentonville, AR",counselor bentonville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Bentonville, AR",marriage counseling bentonville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Bentonville, AR",couples therapy bentonville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Bentonville, AR",couples counseling bentonville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Bentonville, AR",psychologist bentonville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Bentonville, AR",child psychologist bentonville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Bentonville, AR",mental health bentonville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Bentonville, AR",family counseling bentonville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Fayetteville, AR",therapist fayetteville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Fayetteville, AR",therapy fayetteville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Fayetteville, AR",counseling fayetteville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Fayetteville, AR",counselor fayetteville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Fayetteville, AR",marriage counseling fayetteville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Fayetteville, AR",couples therapy fayetteville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Fayetteville, AR",couples counseling fayetteville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Fayetteville, AR",psychologist fayetteville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Fayetteville, AR",child psychologist fayetteville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Fayetteville, AR",mental health fayetteville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Fayetteville, AR",family counseling fayetteville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Jonesboro, AR",therapist jonesboro,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Jonesboro, AR",therapy jonesboro,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Jonesboro, AR",counseling jonesboro,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Jonesboro, AR",counselor jonesboro,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Jonesboro, AR",marriage counseling jonesboro,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Jonesboro, AR",couples therapy jonesboro,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Jonesboro, AR",couples counseling jonesboro,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Jonesboro, AR",psychologist jonesboro,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Jonesboro, AR",child psychologist jonesboro,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Jonesboro, AR",mental health jonesboro,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Jonesboro, AR",family counseling jonesboro,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Colorado Springs, CO",therapist colorado springs,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Colorado Springs, CO",therapy colorado springs,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Colorado Springs, CO",counseling colorado springs,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Colorado Springs, CO",counselor colorado springs,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Colorado Springs, CO",marriage counseling colorado springs,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Colorado Springs, CO",couples therapy colorado springs,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Colorado Springs, CO",couples counseling colorado springs,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Colorado Springs, CO",psychologist colorado springs,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Colorado Springs, CO",child psychologist colorado springs,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Colorado Springs, CO",mental health colorado springs,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Colorado Springs, CO",family counseling colorado springs,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Pueblo, CO",therapist pueblo,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Pueblo, CO",therapy pueblo,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Pueblo, CO",counseling pueblo,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Pueblo, CO",counselor pueblo,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Pueblo, CO",marriage counseling pueblo,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Pueblo, CO",couples therapy pueblo,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Pueblo, CO",couples counseling pueblo,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Pueblo, CO",psychologist pueblo,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Pueblo, CO",child psychologist pueblo,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Pueblo, CO",mental health pueblo,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Pueblo, CO",family counseling pueblo,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Loveland, CO",therapist loveland,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Loveland, CO",therapy loveland,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Loveland, CO",counseling loveland,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Loveland, CO",counselor loveland,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Loveland, CO",marriage counseling loveland,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Loveland, CO",couples therapy loveland,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Loveland, CO",couples counseling loveland,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Loveland, CO",psychologist loveland,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Loveland, CO",child psychologist loveland,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Loveland, CO",mental health loveland,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Loveland, CO",family counseling loveland,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Greeley, CO",therapist greeley,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Greeley, CO",therapy greeley,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Greeley, CO",counseling greeley,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Greeley, CO",counselor greeley,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Greeley, CO",marriage counseling greeley,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Greeley, CO",couples therapy greeley,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Greeley, CO",couples counseling greeley,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Greeley, CO",psychologist greeley,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Greeley, CO",child psychologist greeley,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Greeley, CO",mental health greeley,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Greeley, CO",family counseling greeley,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Longmont, CO",therapist longmont,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Longmont, CO",therapy longmont,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Longmont, CO",counseling longmont,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Longmont, CO",counselor longmont,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Longmont, CO",marriage counseling longmont,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Longmont, CO",couples therapy longmont,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Longmont, CO",couples counseling longmont,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Longmont, CO",psychologist longmont,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Longmont, CO",child psychologist longmont,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Longmont, CO",mental health longmont,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Longmont, CO",family counseling longmont,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Boulder, CO",therapist boulder,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Boulder, CO",therapy boulder,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Boulder, CO",counseling boulder,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Boulder, CO",counselor boulder,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Boulder, CO",marriage counseling boulder,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Boulder, CO",couples therapy boulder,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Boulder, CO",couples counseling boulder,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Boulder, CO",psychologist boulder,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Boulder, CO",child psychologist boulder,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Boulder, CO",mental health boulder,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Boulder, CO",family counseling boulder,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Aurora, CO",therapist aurora,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Aurora, CO",therapy aurora,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Aurora, CO",counseling aurora,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Aurora, CO",counselor aurora,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Aurora, CO",marriage counseling aurora,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Aurora, CO",couples therapy aurora,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Aurora, CO",couples counseling aurora,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Aurora, CO",psychologist aurora,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Aurora, CO",child psychologist aurora,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Aurora, CO",mental health aurora,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Aurora, CO",family counseling aurora,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Centennial, CO",therapist centennial,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Centennial, CO",therapy centennial,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Centennial, CO",counseling centennial,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Centennial, CO",counselor centennial,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Centennial, CO",marriage counseling centennial,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Centennial, CO",couples therapy centennial,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Centennial, CO",couples counseling centennial,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Centennial, CO",psychologist centennial,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Centennial, CO",child psychologist centennial,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Centennial, CO",mental health centennial,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Centennial, CO",family counseling centennial,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Littleton, CO",therapist littleton,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Littleton, CO",therapy littleton,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Littleton, CO",counseling littleton,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Littleton, CO",counselor littleton,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Littleton, CO",marriage counseling littleton,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Littleton, CO",couples therapy littleton,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Littleton, CO",couples counseling littleton,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Littleton, CO",psychologist littleton,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Littleton, CO",child psychologist littleton,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Littleton, CO",mental health littleton,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Littleton, CO",family counseling littleton,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Westminster, CO",therapist westminster,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Westminster, CO",therapy westminster,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Westminster, CO",counseling westminster,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Westminster, CO",counselor westminster,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Westminster, CO",marriage counseling westminster,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Westminster, CO",couples therapy westminster,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Westminster, CO",couples counseling westminster,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Westminster, CO",psychologist westminster,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Westminster, CO",child psychologist westminster,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Westminster, CO",mental health westminster,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Westminster, CO",family counseling westminster,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Cheshire, CT",therapist cheshire,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Cheshire, CT",therapy cheshire,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Cheshire, CT",counseling cheshire,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Cheshire, CT",counselor cheshire,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Cheshire, CT",marriage counseling cheshire,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Cheshire, CT",couples therapy cheshire,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Cheshire, CT",couples counseling cheshire,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Cheshire, CT",psychologist cheshire,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Cheshire, CT",child psychologist cheshire,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Cheshire, CT",mental health cheshire,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Cheshire, CT",family counseling cheshire,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Stamford, CT",therapist stamford,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Stamford, CT",therapy stamford,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Stamford, CT",counseling stamford,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Stamford, CT",counselor stamford,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Stamford, CT",marriage counseling stamford,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Stamford, CT",couples therapy stamford,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Stamford, CT",couples counseling stamford,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Stamford, CT",psychologist stamford,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Stamford, CT",child psychologist stamford,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Stamford, CT",mental health stamford,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Stamford, CT",family counseling stamford,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Milford, CT",therapist milford,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Milford, CT",therapy milford,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Milford, CT",counseling milford,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Milford, CT",counselor milford,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Milford, CT",marriage counseling milford,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Milford, CT",couples therapy milford,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Milford, CT",couples counseling milford,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Milford, CT",psychologist milford,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Milford, CT",child psychologist milford,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Milford, CT",mental health milford,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Milford, CT",family counseling milford,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: West Hartford, CT",therapist west hartford,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: West Hartford, CT",therapy west hartford,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: West Hartford, CT",counseling west hartford,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: West Hartford, CT",counselor west hartford,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: West Hartford, CT",marriage counseling west hartford,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: West Hartford, CT",couples therapy west hartford,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: West Hartford, CT",couples counseling west hartford,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: West Hartford, CT",psychologist west hartford,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: West Hartford, CT",child psychologist west hartford,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: West Hartford, CT",mental health west hartford,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: West Hartford, CT",family counseling west hartford,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Fairfield, CT",therapist fairfield,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Fairfield, CT",therapy fairfield,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Fairfield, CT",counseling fairfield,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Fairfield, CT",counselor fairfield,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Fairfield, CT",marriage counseling fairfield,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Fairfield, CT",couples therapy fairfield,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Fairfield, CT",couples counseling fairfield,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Fairfield, CT",psychologist fairfield,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Fairfield, CT",child psychologist fairfield,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Fairfield, CT",mental health fairfield,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Fairfield, CT",family counseling fairfield,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Norwalk, CT",therapist norwalk,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Norwalk, CT",therapy norwalk,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Norwalk, CT",counseling norwalk,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Norwalk, CT",counselor norwalk,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Norwalk, CT",marriage counseling norwalk,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Norwalk, CT",couples therapy norwalk,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Norwalk, CT",couples counseling norwalk,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Norwalk, CT",psychologist norwalk,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Norwalk, CT",child psychologist norwalk,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Norwalk, CT",mental health norwalk,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Norwalk, CT",family counseling norwalk,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: New Haven, CT",therapist new haven,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: New Haven, CT",therapy new haven,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: New Haven, CT",counseling new haven,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: New Haven, CT",counselor new haven,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: New Haven, CT",marriage counseling new haven,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: New Haven, CT",couples therapy new haven,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: New Haven, CT",couples counseling new haven,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: New Haven, CT",psychologist new haven,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: New Haven, CT",child psychologist new haven,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: New Haven, CT",mental health new haven,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: New Haven, CT",family counseling new haven,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Manchester, CT",therapist manchester,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Manchester, CT",therapy manchester,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Manchester, CT",counseling manchester,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Manchester, CT",counselor manchester,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Manchester, CT",marriage counseling manchester,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Manchester, CT",couples therapy manchester,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Manchester, CT",couples counseling manchester,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Manchester, CT",psychologist manchester,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Manchester, CT",child psychologist manchester,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Manchester, CT",mental health manchester,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Manchester, CT",family counseling manchester,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Lafayette, IN",therapist lafayette,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Lafayette, IN",therapy lafayette,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Lafayette, IN",counseling lafayette,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Lafayette, IN",counselor lafayette,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Lafayette, IN",marriage counseling lafayette,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Lafayette, IN",couples therapy lafayette,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Lafayette, IN",couples counseling lafayette,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Lafayette, IN",psychologist lafayette,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Lafayette, IN",child psychologist lafayette,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Lafayette, IN",mental health lafayette,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Lafayette, IN",family counseling lafayette,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Munster, IN",therapist munster,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Munster, IN",therapy munster,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Munster, IN",counseling munster,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Munster, IN",counselor munster,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Munster, IN",marriage counseling munster,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Munster, IN",couples therapy munster,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Munster, IN",couples counseling munster,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Munster, IN",psychologist munster,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Munster, IN",child psychologist munster,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Munster, IN",mental health munster,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Munster, IN",family counseling munster,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Indianapolis, IN",therapist indianapolis,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Indianapolis, IN",therapy indianapolis,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Indianapolis, IN",counseling indianapolis,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Indianapolis, IN",counselor indianapolis,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Indianapolis, IN",marriage counseling indianapolis,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Indianapolis, IN",couples therapy indianapolis,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Indianapolis, IN",couples counseling indianapolis,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Indianapolis, IN",psychologist indianapolis,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Indianapolis, IN",child psychologist indianapolis,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Indianapolis, IN",mental health indianapolis,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Indianapolis, IN",family counseling indianapolis,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Noblesville, IN",therapist noblesville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Noblesville, IN",therapy noblesville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Noblesville, IN",counseling noblesville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Noblesville, IN",counselor noblesville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Noblesville, IN",marriage counseling noblesville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Noblesville, IN",couples therapy noblesville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Noblesville, IN",couples counseling noblesville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Noblesville, IN",psychologist noblesville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Noblesville, IN",child psychologist noblesville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Noblesville, IN",mental health noblesville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Noblesville, IN",family counseling noblesville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Carmel, IN",therapist carmel,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Carmel, IN",therapy carmel,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Carmel, IN",counseling carmel,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Carmel, IN",counselor carmel,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Carmel, IN",marriage counseling carmel,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Carmel, IN",couples therapy carmel,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Carmel, IN",couples counseling carmel,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Carmel, IN",psychologist carmel,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Carmel, IN",child psychologist carmel,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Carmel, IN",mental health carmel,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Carmel, IN",family counseling carmel,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Fort Wayne, IN",therapist fort wayne,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Fort Wayne, IN",therapy fort wayne,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Fort Wayne, IN",counseling fort wayne,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Fort Wayne, IN",counselor fort wayne,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Fort Wayne, IN",marriage counseling fort wayne,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Fort Wayne, IN",couples therapy fort wayne,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Fort Wayne, IN",couples counseling fort wayne,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Fort Wayne, IN",psychologist fort wayne,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Fort Wayne, IN",child psychologist fort wayne,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Fort Wayne, IN",mental health fort wayne,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Fort Wayne, IN",family counseling fort wayne,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Baton Rouge, LA",therapist baton rouge,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Baton Rouge, LA",therapy baton rouge,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Baton Rouge, LA",counseling baton rouge,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Baton Rouge, LA",counselor baton rouge,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Baton Rouge, LA",marriage counseling baton rouge,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Baton Rouge, LA",couples therapy baton rouge,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Baton Rouge, LA",couples counseling baton rouge,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Baton Rouge, LA",psychologist baton rouge,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Baton Rouge, LA",child psychologist baton rouge,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Baton Rouge, LA",mental health baton rouge,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Baton Rouge, LA",family counseling baton rouge,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Lafayette, LA",therapist lafayette,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Lafayette, LA",therapy lafayette,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Lafayette, LA",counseling lafayette,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Lafayette, LA",counselor lafayette,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Lafayette, LA",marriage counseling lafayette,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Lafayette, LA",couples therapy lafayette,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Lafayette, LA",couples counseling lafayette,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Lafayette, LA",psychologist lafayette,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Lafayette, LA",child psychologist lafayette,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Lafayette, LA",mental health lafayette,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Lafayette, LA",family counseling lafayette,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Shreveport, LA",therapist shreveport,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Shreveport, LA",therapy shreveport,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Shreveport, LA",counseling shreveport,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Shreveport, LA",counselor shreveport,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Shreveport, LA",marriage counseling shreveport,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Shreveport, LA",couples therapy shreveport,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Shreveport, LA",couples counseling shreveport,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Shreveport, LA",psychologist shreveport,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Shreveport, LA",child psychologist shreveport,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Shreveport, LA",mental health shreveport,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Shreveport, LA",family counseling shreveport,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: New Orleans, LA",therapist new orleans,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: New Orleans, LA",therapy new orleans,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: New Orleans, LA",counseling new orleans,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: New Orleans, LA",counselor new orleans,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: New Orleans, LA",marriage counseling new orleans,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: New Orleans, LA",couples therapy new orleans,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: New Orleans, LA",couples counseling new orleans,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: New Orleans, LA",psychologist new orleans,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: New Orleans, LA",child psychologist new orleans,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: New Orleans, LA",mental health new orleans,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: New Orleans, LA",family counseling new orleans,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Monroe, LA",therapist monroe,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Monroe, LA",therapy monroe,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Monroe, LA",counseling monroe,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Monroe, LA",counselor monroe,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Monroe, LA",marriage counseling monroe,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Monroe, LA",couples therapy monroe,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Monroe, LA",couples counseling monroe,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Monroe, LA",psychologist monroe,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Monroe, LA",child psychologist monroe,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Monroe, LA",mental health monroe,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Monroe, LA",family counseling monroe,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Kansas City, MO",therapist kansas city,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Kansas City, MO",therapy kansas city,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Kansas City, MO",counseling kansas city,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Kansas City, MO",counselor kansas city,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Kansas City, MO",marriage counseling kansas city,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Kansas City, MO",couples therapy kansas city,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Kansas City, MO",couples counseling kansas city,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Kansas City, MO",psychologist kansas city,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Kansas City, MO",child psychologist kansas city,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Kansas City, MO",mental health kansas city,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Kansas City, MO",family counseling kansas city,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: St. Louis, MO",therapist st louis,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: St. Louis, MO",therapy st louis,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: St. Louis, MO",counseling st louis,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: St. Louis, MO",counselor st louis,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: St. Louis, MO",marriage counseling st louis,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: St. Louis, MO",couples therapy st louis,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: St. Louis, MO",couples counseling st louis,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: St. Louis, MO",psychologist st louis,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: St. Louis, MO",child psychologist st louis,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: St. Louis, MO",mental health st louis,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: St. Louis, MO",family counseling st louis,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Springfield, MO",therapist springfield,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Springfield, MO",therapy springfield,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Springfield, MO",counseling springfield,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Springfield, MO",counselor springfield,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Springfield, MO",marriage counseling springfield,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Springfield, MO",couples therapy springfield,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Springfield, MO",couples counseling springfield,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Springfield, MO",psychologist springfield,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Springfield, MO",child psychologist springfield,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Springfield, MO",mental health springfield,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Springfield, MO",family counseling springfield,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Arnold, MO",therapist arnold,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Arnold, MO",therapy arnold,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Arnold, MO",counseling arnold,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Arnold, MO",counselor arnold,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Arnold, MO",marriage counseling arnold,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Arnold, MO",couples therapy arnold,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Arnold, MO",couples counseling arnold,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Arnold, MO",psychologist arnold,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Arnold, MO",child psychologist arnold,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Arnold, MO",mental health arnold,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Arnold, MO",family counseling arnold,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: St. Charles, MO",therapist st charles,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: St. Charles, MO",therapy st charles,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: St. Charles, MO",counseling st charles,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: St. Charles, MO",counselor st charles,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: St. Charles, MO",marriage counseling st charles,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: St. Charles, MO",couples therapy st charles,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: St. Charles, MO",couples counseling st charles,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: St. Charles, MO",psychologist st charles,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: St. Charles, MO",child psychologist st charles,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: St. Charles, MO",mental health st charles,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: St. Charles, MO",family counseling st charles,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Cincinnati, OH",therapist cincinnati,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Cincinnati, OH",therapy cincinnati,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Cincinnati, OH",counseling cincinnati,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Cincinnati, OH",counselor cincinnati,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Cincinnati, OH",marriage counseling cincinnati,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Cincinnati, OH",couples therapy cincinnati,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Cincinnati, OH",couples counseling cincinnati,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Cincinnati, OH",psychologist cincinnati,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Cincinnati, OH",child psychologist cincinnati,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Cincinnati, OH",mental health cincinnati,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Cincinnati, OH",family counseling cincinnati,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Cleveland, OH",therapist cleveland,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Cleveland, OH",therapy cleveland,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Cleveland, OH",counseling cleveland,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Cleveland, OH",counselor cleveland,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Cleveland, OH",marriage counseling cleveland,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Cleveland, OH",couples therapy cleveland,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Cleveland, OH",couples counseling cleveland,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Cleveland, OH",psychologist cleveland,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Cleveland, OH",child psychologist cleveland,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Cleveland, OH",mental health cleveland,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Cleveland, OH",family counseling cleveland,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Toledo, OH",therapist toledo,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Toledo, OH",therapy toledo,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Toledo, OH",counseling toledo,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Toledo, OH",counselor toledo,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Toledo, OH",marriage counseling toledo,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Toledo, OH",couples therapy toledo,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Toledo, OH",couples counseling toledo,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Toledo, OH",psychologist toledo,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Toledo, OH",child psychologist toledo,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Toledo, OH",mental health toledo,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Toledo, OH",family counseling toledo,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Columbus, OH",therapist columbus,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Columbus, OH",therapy columbus,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Columbus, OH",counseling columbus,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Columbus, OH",counselor columbus,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Columbus, OH",marriage counseling columbus,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Columbus, OH",couples therapy columbus,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Columbus, OH",couples counseling columbus,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Columbus, OH",psychologist columbus,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Columbus, OH",child psychologist columbus,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Columbus, OH",mental health columbus,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Columbus, OH",family counseling columbus,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Beachwood, OH",therapist beachwood,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Beachwood, OH",therapy beachwood,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Beachwood, OH",counseling beachwood,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Beachwood, OH",counselor beachwood,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Beachwood, OH",marriage counseling beachwood,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Beachwood, OH",couples therapy beachwood,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Beachwood, OH",couples counseling beachwood,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Beachwood, OH",psychologist beachwood,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Beachwood, OH",child psychologist beachwood,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Beachwood, OH",mental health beachwood,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Beachwood, OH",family counseling beachwood,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Dayton, OH",therapist dayton,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Dayton, OH",therapy dayton,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Dayton, OH",counseling dayton,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Dayton, OH",counselor dayton,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Dayton, OH",marriage counseling dayton,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Dayton, OH",couples therapy dayton,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Dayton, OH",couples counseling dayton,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Dayton, OH",psychologist dayton,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Dayton, OH",child psychologist dayton,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Dayton, OH",mental health dayton,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Dayton, OH",family counseling dayton,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Lakewood, OH",therapist lakewood,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Lakewood, OH",therapy lakewood,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Lakewood, OH",counseling lakewood,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Lakewood, OH",counselor lakewood,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Lakewood, OH",marriage counseling lakewood,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Lakewood, OH",couples therapy lakewood,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Lakewood, OH",couples counseling lakewood,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Lakewood, OH",psychologist lakewood,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Lakewood, OH",child psychologist lakewood,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Lakewood, OH",mental health lakewood,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Lakewood, OH",family counseling lakewood,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Memphis, TN",therapist memphis,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Memphis, TN",therapy memphis,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Memphis, TN",counseling memphis,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Memphis, TN",counselor memphis,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Memphis, TN",marriage counseling memphis,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Memphis, TN",couples therapy memphis,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Memphis, TN",couples counseling memphis,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Memphis, TN",psychologist memphis,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Memphis, TN",child psychologist memphis,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Memphis, TN",mental health memphis,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Memphis, TN",family counseling memphis,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Nashville, TN",therapist nashville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Nashville, TN",therapy nashville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Nashville, TN",counseling nashville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Nashville, TN",counselor nashville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Nashville, TN",marriage counseling nashville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Nashville, TN",couples therapy nashville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Nashville, TN",couples counseling nashville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Nashville, TN",psychologist nashville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Nashville, TN",child psychologist nashville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Nashville, TN",mental health nashville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Nashville, TN",family counseling nashville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Chattanooga, TN",therapist chattanooga,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Chattanooga, TN",therapy chattanooga,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Chattanooga, TN",counseling chattanooga,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Chattanooga, TN",counselor chattanooga,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Chattanooga, TN",marriage counseling chattanooga,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Chattanooga, TN",couples therapy chattanooga,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Chattanooga, TN",couples counseling chattanooga,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Chattanooga, TN",psychologist chattanooga,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Chattanooga, TN",child psychologist chattanooga,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Chattanooga, TN",mental health chattanooga,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Chattanooga, TN",family counseling chattanooga,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Johnson City, TN",therapist johnson city,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Johnson City, TN",therapy johnson city,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Johnson City, TN",counseling johnson city,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Johnson City, TN",counselor johnson city,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Johnson City, TN",marriage counseling johnson city,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Johnson City, TN",couples therapy johnson city,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Johnson City, TN",couples counseling johnson city,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Johnson City, TN",psychologist johnson city,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Johnson City, TN",child psychologist johnson city,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Johnson City, TN",mental health johnson city,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Johnson City, TN",family counseling johnson city,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Knoxville, TN",therapist knoxville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Knoxville, TN",therapy knoxville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Knoxville, TN",counseling knoxville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Knoxville, TN",counselor knoxville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Knoxville, TN",marriage counseling knoxville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Knoxville, TN",couples therapy knoxville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Knoxville, TN",couples counseling knoxville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Knoxville, TN",psychologist knoxville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Knoxville, TN",child psychologist knoxville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Knoxville, TN",mental health knoxville,Phrase,Enabled
+GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase,"PH | Loc: Knoxville, TN",family counseling knoxville,Phrase,Enabled
