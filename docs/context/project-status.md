@@ -507,7 +507,7 @@ Mon Dec 14: $74.6K / 213 Bookings* vs ~$50K/day the week before (mostly the goal
 - ExactMatch_Tier 1_PsychMedication (23197002879): 18 new exact groups created PAUSED with one ad each (copied from the top Service - Psychiatry ad) and 121 exact kws; 2 kws added to the existing Psychiatrist / Psychiatrist Near Me groups. Switch once ads approve: enable the 18, pause EM | Service - Psychiatry and the enabled EM | Loc: city groups (pauses the 182 dropped kws). State: scratchpad psy/em_state.json.
 - New GGL_NBD_GSE_Tier 1_Psych_Phrase (24680612147), PAUSED: 23 groups, 270 phrase kws, 23 ads; budget $1,000; new portfolio "TW Non-brand | Tier 1 Psych Phrase | tCPA $200 | E1+E4 | $10 cap"; goal = custom E1+E4 with all 5 standard categories biddable=false (verified 0 biddable); geo = TT Tier 1 9 states; schedule, language, 12 shared negative lists, 141 campaign negatives + 123 EM exact negatives, sitelinks/logo/images copied from EM Tier 1 Psych; call asset = DEFAULT EXT 804-429-2209.
 - Dropped "child psychiatrist" (blocked by "child" in Therapy Terms | Exclude Psych-only).
-- Open: exclude the 9 Tier 1 states from Region_PsychMedication_LC when Psych Phrase goes live.
+- 2026-12-29: Psych Phrase ENABLED (Tom). Tom: do not exclude the Tier 1 states from Region_PsychMedication_LC yet.
 
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.
