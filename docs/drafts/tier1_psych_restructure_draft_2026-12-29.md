@@ -15,7 +15,7 @@ Keywords: docs/drafts/tier1_psych_restructure_draft_2026-12-29.csv
 - 23 phrase groups / 271 kws: 8 service groups, 7 carrier groups (psychiatrist that accepts X / X psychiatrist), 8 state city groups (psychiatrist/psychiatry/psychiatrists {city}) from the EM city list.
 - All EM Tier 1 Psych exact kws as campaign exact negatives. Same shared negative lists as EM Tier 1 Psych (incl. Therapy Terms | Exclude Psych-only; NOT the Exclude Talk-Only psych list).
 - tCPA $200 on E1+E4 only (all standard goal categories biddable=false), $1,000/day, schedule like EM Tier 1 Psych, geo = TT Tier 1 states (FL, GA, MA, NJ, NC, PA, SC, TX, VA).
-- Ads copied from EM Tier 1 Psych (psychiatry-care / city LP). Tracking: DEFAULT numbers (waiting on CallRail ticket).
+- Ads copied from EM Tier 1 Psych (psychiatry-care / city LP). Tracking: default Google website swap; call asset = DEFAULT EXT 804-429-2209.
 
 ## Overlaps
 - Region_PsychMedication_LC ($4.3K/day; 62 broad, 24 phrase kws; 22 states incl. all 9 above) would compete with Psych Phrase. Option: exclude the 9 states from Region once Psych Phrase is live.

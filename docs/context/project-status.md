@@ -456,6 +456,7 @@ Basis: Dec 5-11 Bookings* CPB (bookings complete). Non-brand $251.7K / 803 / $31
 ## New-campaign call tracking: shared DEFAULT numbers (2026-12-16, Tom)
 - Tom: skip per-campaign NICE + CallRail setup. New campaigns use "Paid Search - GGL - DEFAULT - LP" 833-966-4286 and "- EXT" 833-966-4278 (NICE ID 10597447; already in Paid Search Mapping row 33). 18-number NICE ticket superseded, not submitted.
 - Plan (docs/drafts/new_campaign_tracking_default_2026-12-16.md): one CallRail website pool keyed on custom landing param `tw_pool=ggl_default` (forward 4286) + one Google Ads Assets EXT (forward 4278). New campaigns get a campaign tracking template = account template + `&tw_pool=ggl_default`, and the shared EXT as call asset. Mapping row per campaign with DEFAULT numbers.
+- **2026-12-29 (Tom, final): new campaigns use CallRail's default Google website swap (no custom pool or tw_pool tracking template needed). Call assets (and location/call assets) use the DEFAULT EXT 804-429-2209 ("Paid Search - GGL - DEFAULT - EXT", forwards to NICE 833-966-4278, recording on, texts off, source Google Ads Assets).**
 - 2026-12-16: Tom submitted the DEFAULT numbers to CallRail; waiting on CallRail to complete the ticket adding the swap numbers. Confirm the pool's landing param before building templates.
 
 ## Goal bug fixed: call categories still biddable on EM T1, EM T1 Psych, Massachusetts (2026-12-16)
