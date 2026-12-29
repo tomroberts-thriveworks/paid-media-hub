@@ -509,6 +509,16 @@ Mon Dec 14: $74.6K / 213 Bookings* vs ~$50K/day the week before (mostly the goal
 - Dropped "child psychiatrist" (blocked by "child" in Therapy Terms | Exclude Psych-only).
 - 2026-12-29: Psych Phrase ENABLED (Tom). Tom: do not exclude the Tier 1 states from Region_PsychMedication_LC yet.
 
+## Tier 2 replication (2026-12-29, Tom asked; partly built, API daily quota hit ~10am PT)
+- Geo: Tier 2 TalkTherapy = EM Tier 2 states minus SC (already in Tier 1 TT): AL, AR, CO, CT, IN, LA, MO, OH, TN. Tier 2 Psych = EM Tier 2 Psych states: AZ, AR, CO, CT, DE, DC, ID, IL, MI. Office cities from the CallRail/NICE sheet "K Working - GBP" tab (scratchpad t2/offices.json).
+- EM Tier 2 (23019175118) restructured to the EM Tier 1 group set: 25 new groups PAUSED w/ ads, 16 same-named groups reused (tightened: 127 kws paused, 35 re-enabled, 175 added), extra T2 performers (2+ bookings) added by theme, city kws into Loc - SC/AR/LA. Special - Men/Women/Parenting kept. Until the switch, 76 kws ($2.1K/6 bookings per 90d) sit only in the paused new groups.
+- EM Tier 2 Psych (23206449100): 11 new groups PAUSED (new EM Tier 1 Psych set, minus city groups), 72 kws; Spanish kept.
+- Switch checklist (all 3 exact campaigns): docs/drafts/exact_match_switch_checklist_2026-12-29.md.
+- New portfolios: "TW Non-brand | Tier 2 TalkTherapy | tCPA $250 | E1+E4 | $6 cap", "TW Non-brand | Tier 2 Psych Phrase | tCPA $200 | E1+E4 | $10 cap".
+- GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase (24680644754), PAUSED: settings, 12 lists, 483 criteria (incl. 259 EM Tier 2 exact negatives), assets + DEFAULT EXT, E1+E4 goal, 80 groups + 80 ads built (25 non-city copied from Tier 1 Phrase + 55 office-city groups). KEYWORDS NOT YET ADDED.
+- Not yet built: Tier 2 TalkTherapy Broad ($1,000), Virtual ($750, tCPA $500, 56 office cities excluded), Tier 2 Psych Phrase ($500). Builder resumes from scratchpad t2/new_state.json after the quota resets (midnight PT).
+- 34 of 55 city groups have no city landing page in the account; they use the state page or /find-help/individual-therapy/.
+
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.
 - CPB is flat across distance: $245-$273 in every band (Event 1-only CPB also flat, $760-$1,200, no trend). Same pattern for PMax and Search separately.
