@@ -530,6 +530,10 @@ Mon Dec 14: $74.6K / 213 Bookings* vs ~$50K/day the week before (mostly the goal
 - Tom (2026-12-30): add these after the next quota reset, before the Tier 2 Broad/Virtual/Psych Phrase builds.
 - Blocked by API quota: the Explorer limit (~2,880/day) counts READ requests as well as changes, and was exhausted ~4:50am PT (retry in ~17.7h). Keep reads lean on build days.
 
+## New-campaign SOP steps under the DEFAULT-number setup (2026-12-30)
+- SOP (Inbound/Online SOP doc, Paid Search Campaign Launch): with DEFAULT numbers, skip NICE ticket, CallRail pool/EXT, swap ticket and workflow branch. Still required: a Paid Search Mapping row per campaign (A-E only; F-K blank because each number may appear once and the DEFAULT numbers sit on the "Paid Search (Default)" row). Online Channel Mapping maps Google paid search at channel level (no per-campaign row); Marketing Channel tab already has the DEFAULT number names.
+- Added 2026-12-30 (Tom approved): rows 51-52 for GGL_NBD_GSE_Tier 1_Psych_Phrase (24680612147) and GGL_NBD_GSE_Tier 2_TalkTherapy_Phrase (24680644754). To add after tonight's build: Tier 2 TalkTherapy Broad, Virtual, Tier 2 Psych Phrase.
+
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.
 - CPB is flat across distance: $245-$273 in every band (Event 1-only CPB also flat, $760-$1,200, no trend). Same pattern for PMax and Search separately.
