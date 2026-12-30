@@ -524,6 +524,11 @@ Mon Dec 14: $74.6K / 213 Bookings* vs ~$50K/day the week before (mostly the goal
 - Tier 2 TalkTherapy Phrase (24680644754) build complete, still PAUSED: 776 phrase kws + 1,825 ad-group cross-negatives (copied from Tier 1 Phrase groups).
 - Quota note: the Explorer token's daily cap is ~2,880 operations (not request size). Day 2 used it on the switch + Phrase keywords/negatives. Still to build after the next reset: Tier 2 TalkTherapy Broad, Virtual, Tier 2 Psych Phrase (~1,500-2,000 ops, fits in one day).
 
+## Search-term review Dec 20-27 (2026-12-30, Tom approved negatives; NOT yet applied)
+- Visible non-brand $47.4K / 181 bookings ($262); ~84% on therapy/psychiatry intent. Zero-booking core terms = holiday noise, not blocked.
+- Approved: 14 practice names (incl. lyra; Tom: not in Lyra network) -> Competitor Terms list; gabapentin, propranolol, doxepin, psych -> Psychiatry Terms | Exclude Talk-Only; "independent health" on NY; "mediator"/"mediation" on Colorado; how to/how do/why/what are/what does on 3 PMax + Region Psych. 37 rows: docs/drafts/search_term_negatives_2026-12-30.csv.
+- Blocked by API quota: the Explorer limit (~2,880/day) counts READ requests as well as changes, and was exhausted ~4:50am PT (retry in ~17.7h). Keep reads lean on build days.
+
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.
 - CPB is flat across distance: $245-$273 in every band (Event 1-only CPB also flat, $760-$1,200, no trend). Same pattern for PMax and Search separately.
