@@ -519,6 +519,11 @@ Mon Dec 14: $74.6K / 213 Bookings* vs ~$50K/day the week before (mostly the goal
 - Not yet built: Tier 2 TalkTherapy Broad ($1,000), Virtual ($750, tCPA $500, 56 office cities excluded), Tier 2 Psych Phrase ($500). Builder resumes from scratchpad t2/new_state.json after the quota resets (midnight PT).
 - 34 of 55 city groups have no city landing page in the account; they use the state page or /find-help/individual-therapy/.
 
+## Tier 2 replication, day 2 (2026-12-30 ~4:30am PT)
+- All new ads approved. Exact switch done via API: EM Tier 1 Psych (18 new groups on; Service - Psychiatry + 35 city groups paused; 123 live kws), EM Tier 2 (28 on incl. 3 reused; 12 old paused; 273 live kws), EM Tier 2 Psych (11 on; Service - Psychiatry paused; 80 live kws).
+- Tier 2 TalkTherapy Phrase (24680644754) build complete, still PAUSED: 776 phrase kws + 1,825 ad-group cross-negatives (copied from Tier 1 Phrase groups).
+- Quota note: the Explorer token's daily cap is ~2,880 operations (not request size). Day 2 used it on the switch + Phrase keywords/negatives. Still to build after the next reset: Tier 2 TalkTherapy Broad, Virtual, Tier 2 Psych Phrase (~1,500-2,000 ops, fits in one day).
+
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.
 - CPB is flat across distance: $245-$273 in every band (Event 1-only CPB also flat, $760-$1,200, no trend). Same pattern for PMax and Search separately.
