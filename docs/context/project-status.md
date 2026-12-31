@@ -541,6 +541,11 @@ Mon Dec 14: $74.6K / 213 Bookings* vs ~$50K/day the week before (mostly the goal
 - Not in Microsoft: Broad, Virtual (Tom). Google still gets Tier 2 TT Broad + Virtual + Tier 2 Psych Phrase tonight (Tom).
 - Output: Microsoft bulk upload file for Tom to import.
 
+## Tier 2 builds finished + negatives applied (2026-12-31 ~4:30am PT)
+- 41 search-term negatives added (18 on shared lists, 23 campaign-level) as approved 2026-12-30.
+- Built PAUSED, verified (E1+E4 goal at campaign level, 0 biddable standard categories, call asset 804-429-2209): GGL_NBD_GSE_Tier 2_TalkTherapy_Broad (24692686009, $1,000, 18 groups, Tier 2 TT portfolio $250/$6 cap), GGL_NBD_GSE_Tier 2_TalkTherapy_Virtual (24681522366, $750, 20 groups, tCPA $500, 56 office cities excluded), GGL_NBD_GSE_Tier 2_Psych_Phrase (24681522687, $500, 24 groups, 246 kws, portfolio $200/$10 cap). Tier 2 TT Phrase (24680644754) was completed 2026-12-30. All four Tier 2 campaigns still paused, awaiting Tom.
+- Paid Search Mapping rows 53-55 added for Broad, Virtual, Psych Phrase.
+
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.
 - CPB is flat across distance: $245-$273 in every band (Event 1-only CPB also flat, $760-$1,200, no trend). Same pattern for PMax and Search separately.
