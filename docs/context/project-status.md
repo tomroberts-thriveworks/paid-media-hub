@@ -546,6 +546,12 @@ Mon Dec 14: $74.6K / 213 Bookings* vs ~$50K/day the week before (mostly the goal
 - Built PAUSED, verified (E1+E4 goal at campaign level, 0 biddable standard categories, call asset 804-429-2209): GGL_NBD_GSE_Tier 2_TalkTherapy_Broad (24692686009, $1,000, 18 groups, Tier 2 TT portfolio $250/$6 cap), GGL_NBD_GSE_Tier 2_TalkTherapy_Virtual (24681522366, $750, 20 groups, tCPA $500, 56 office cities excluded), GGL_NBD_GSE_Tier 2_Psych_Phrase (24681522687, $500, 24 groups, 246 kws, portfolio $200/$10 cap). Tier 2 TT Phrase (24680644754) was completed 2026-12-30. All four Tier 2 campaigns still paused, awaiting Tom.
 - Paid Search Mapping rows 53-55 added for Broad, Virtual, Psych Phrase.
 
+## Microsoft Ads bulk files built (2026-12-31)
+- docs/drafts/microsoft_ads_restructure_2026-12-31.zip: microsoft_ads_restructure_main.csv (21,988 rows) + microsoft_ads_restructure_switch.csv (12 rows). Microsoft bulk format (UTF-16 tab-delimited, Format Version 6.0, same columns as Tom's export); existing entities by their [ID], new ones by negative reference IDs.
+- Main: 4 new PAUSED campaigns (Tier 1 Psych Phrase $150/tCPA $200, Tier 2 TT Phrase $150/$250, Tier 2 Psych Phrase $100/$200, Geo New York $150/$250; MaxConversions; states 4080-4129 Microsoft IDs, NY=4116 inferred from the postal-code ID sequence; schedules from Google; negative-list associations copied from Bing EM Tier 1 (TT) / EM Tier 1 Psych (psych); new Call Ad Extension (855) 634-0967 = Bing default). 11 existing campaigns updated: 552 new groups + 552 RSAs, 6,398 kws, 10,769 ad-group negatives, 3,014 campaign negatives (Google negatives not already in Bing), 21 same-name groups reused, 242 old groups paused in the 9 paused campaigns. Campaign status/bids/geo/call extensions on existing campaigns untouched.
+- Switch file: pauses the 6 old groups in each live campaign (BNG_NBD_GSE_ExactMatch_Tier 1, BNG_NRD_BSE_National-Tier1); upload after the new ads pass editorial review.
+- Not set by the file: campaign conversion goal (set E1+E4 in the UI on the 4 new campaigns, matching the "ConvAction = E1E4" campaigns).
+
 ## Spend vs distance to offices (distance_view, Aug 19 - Nov 16, 2026; non-brand)
 - Distance from the user to the nearest location asset (cumulative buckets differenced): 41% of spend within 5 mi, 71% within 10 mi, 84% within 15 mi, 98% within 40 mi.
 - CPB is flat across distance: $245-$273 in every band (Event 1-only CPB also flat, $760-$1,200, no trend). Same pattern for PMax and Search separately.
