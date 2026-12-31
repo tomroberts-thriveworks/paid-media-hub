@@ -545,6 +545,7 @@ Mon Dec 14: $74.6K / 213 Bookings* vs ~$50K/day the week before (mostly the goal
 - 41 search-term negatives added (18 on shared lists, 23 campaign-level) as approved 2026-12-30.
 - Built PAUSED, verified (E1+E4 goal at campaign level, 0 biddable standard categories, call asset 804-429-2209): GGL_NBD_GSE_Tier 2_TalkTherapy_Broad (24692686009, $1,000, 18 groups, Tier 2 TT portfolio $250/$6 cap), GGL_NBD_GSE_Tier 2_TalkTherapy_Virtual (24681522366, $750, 20 groups, tCPA $500, 56 office cities excluded), GGL_NBD_GSE_Tier 2_Psych_Phrase (24681522687, $500, 24 groups, 246 kws, portfolio $200/$10 cap). Tier 2 TT Phrase (24680644754) was completed 2026-12-30. All four Tier 2 campaigns still paused, awaiting Tom.
 - Paid Search Mapping rows 53-55 added for Broad, Virtual, Psych Phrase.
+- 2026-12-31: Tom turned on all four Tier 2 campaigns (enabled via API). Tier 2 TT Phrase ads approved; Broad, Virtual, Psych Phrase ads still in review at enable time.
 
 ## Microsoft Ads bulk files built (2026-12-31)
 - docs/drafts/microsoft_ads_restructure_2026-12-31.zip: microsoft_ads_restructure_main.csv (21,988 rows) + microsoft_ads_restructure_switch.csv (12 rows). Microsoft bulk format (UTF-16 tab-delimited, Format Version 6.0, same columns as Tom's export); existing entities by their [ID], new ones by negative reference IDs.
